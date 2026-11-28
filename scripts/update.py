@@ -421,7 +421,8 @@ def askfred_api(token):
             "weapon": "saber" if FENCER["weapons"] == ["saber"] else "",
             "gender": "women_or_mixed" if FENCER["gender"] == "women" else "men_or_mixed",
             "age": ",".join(a.lower() for a in UPCOMING_FILTER.get("ages", [])) or "",
-            "start_date_gteq": (TODAY - dt.timedelta(days=3)).isoformat(), "per_page": 50}
+            "start_date_gteq": (TODAY - dt.timedelta(days=3)).isoformat(), "per_page": 50,
+            "status": "all"}  # include tournaments whose online registration already closed
     base = {k: v for k, v in base.items() if v != ""}
     raw, page = [], 1
     while page <= 10:
