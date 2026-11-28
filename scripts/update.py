@@ -373,6 +373,43 @@ def fred_api_events(t_id, token, included):
     return jsonapi_items(doc)
 
 
+GEOCODE_PATH = DATA / "geocode.json"
+
+
+def geocode(address):
+    """Venue address -> (lat, lon) via OpenStreetMap Nominatim, cached in data/geocode.json so each
+    venue is looked up once (Nominatim allows light use: 1 request/second, identifying user agent)."""
+    cache = json.loads(GEOCODE_PATH.read_text()) if GEOCODE_PATH.exists() else {}
+    if address in cache:
+        return cache[address]
+    clean = re.sub(r"\s+US$", "", address.strip())
+    tries = [clean, re.sub(r"^[^,]*,\s*", "", clean)]  # full address, then 'City, State ZIP'
+    found = None
+    for q in tries:
+        try:
+            res = json.loads(fetch("https://nominatim.openstreetmap.org/search?" + urllib.parse.urlencode(
+                {"format": "json", "limit": 1, "countrycodes": "us", "q": q}), headers=FRED_HEADERS, tries=2))
+        except Exception as e:  # noqa: BLE001
+            log(f"  geocode failed {q!r}: {e}")
+            res = []
+        time.sleep(1.1)
+        if res:
+            found = [float(res[0]["lat"]), float(res[0]["lon"])]
+            break
+    cache[address] = found
+    GEOCODE_PATH.write_text(json.dumps(cache, indent=1, sort_keys=True))
+    return found
+
+
+def miles_from_home(point):
+    if not point:
+        return None
+    import math
+    la1, lo1, la2, lo2 = map(math.radians, (HOME["latitude"], HOME["longitude"], point[0], point[1]))
+    a = math.sin((la2 - la1) / 2) ** 2 + math.cos(la1) * math.cos(la2) * math.sin((lo2 - lo1) / 2) ** 2
+    return round(3958.8 * 2 * math.asin(math.sqrt(a)))
+
+
 def to_date(v):
     return str(v)[:10] if v else ""
 
@@ -404,20 +441,24 @@ def askfred_api(token):
 
     tournaments = []
     for it, included in raw:
+        if it.get("is_cancelled"):
+            continue
         tid = str(it.get("id"))
         venue = it.get("venue") if isinstance(it.get("venue"), dict) else {}
         city = pick(it, "city", "venue_city", default=pick(venue, "city", default=""))
         state = pick(it, "state", "venue_state", "province", default=pick(venue, "state", "province", default=""))
-        address = pick(it, "address", "full_address", "location", default=pick(venue, "address", "full_address", default=""))
+        address = pick(it, "venue_address", "address", "full_address", "location",
+                       default=pick(venue, "address", "full_address", default=""))
         if isinstance(address, dict):
             address = ", ".join(str(v) for v in address.values() if v)
         place = f"{city}, {state}" if city and state else (place_from_address(address) if address else "")
         dist = pick(it, "distance", "distance_miles", "miles")
         events = []
         for e in fred_api_events(tid, token, included):
-            start = pick(e, "start_time", "starts_at", "start_at", "start", "close_of_reg", "date", default="")
+            # the API gives the check-in (registration) close time, not a separate start time
+            start = pick(e, "start_time", "starts_at", "close_of_registration", "close_of_reg", "date", default="")
             try:
-                when = dt.datetime.fromisoformat(str(start).replace("Z", "+00:00")).strftime("%b %-d %-I:%M%p") if "T" in str(start) or " " in str(start) else str(start)
+                when = dt.datetime.fromisoformat(str(start)[:19]).strftime("%b %-d %-I:%M%p") if "T" in str(start) or " " in str(start) else str(start)
             except ValueError:
                 when = str(start)
             events.append({
@@ -428,6 +469,12 @@ def askfred_api(token):
                 "start": str(start)[:16],
             })
         events.sort(key=lambda e: e["start"])
+        if dist is None and address:
+            dist = miles_from_home(geocode(address))
+        p_open, p_close = to_date(it.get("prereg_open")), to_date(it.get("prereg_close"))
+        reg_open = None
+        if p_open or p_close:
+            reg_open = (not p_open or p_open <= TODAY.isoformat()) and (not p_close or TODAY.isoformat() <= p_close)
         tournaments.append({
             "source": "askfred", "id": tid, "name": pick(it, "name", "title", default=""),
             "address": address or "", "venue": place or (address or ""),
@@ -437,7 +484,8 @@ def askfred_api(token):
             "url": pick(it, "url", "html_url", default=f"https://www.askfred.net/tournaments/{tid}"),
             "register_url": pick(it, "registration_url", default="") or "",
             "whos_coming_url": f"https://www.askfred.net/tournaments/{tid}/preregistrations",
-            "registration_open": True if pick(it, "registration_url") else None,
+            "registration_open": reg_open,
+            "prereg_close": p_close, "venue_name": it.get("venue_name") or "",
             "events": events,
         })
     missing = [k for k in ("name", "start") if not any(t[k] for t in tournaments)]
@@ -1013,12 +1061,15 @@ def render(profile, events_cache, up, circuit, nat, stale):
             for e in t["eligible"])
         tags = "".join(f'<span class="tag">{esc(x)}</span>' for x in t["tags"])
         if t.get("register_url") and t.get("registration_open"):
-            reg = f'<a class="btn" href="{esc(t["register_url"])}">Register</a>'
+            by = dt.date.fromisoformat(t["prereg_close"]).strftime(" by %b %-d") if t.get("prereg_close") else ""
+            reg = f'<a class="btn" href="{esc(t["register_url"])}">Register{by}</a>'
         elif t.get("registration_open") is False:
             reg = '<span class="btn btn-off">Registration closed</span>'
         else:
             reg = f'<a class="btn" href="{esc(t["url"])}">Details &amp; registration</a>'
         who = f'<a class="btn btn-ghost" href="{esc(t["whos_coming_url"])}">Who\'s coming</a>' if t.get("whos_coming_url") else ""
+        if t.get("register_url") and t["register_url"] != t["url"]:
+            who = f'<a class="btn btn-ghost" href="{esc(t["url"])}">AskFRED page</a>' + who
         dist = f'{t["distance"]} mi' if t["distance"] is not None else t.get("area", "")
         return f"""
 <article class="tcard{' hl' if t.get('hl') else ''}" id="t-{esc(t['id'])}" data-tier="{esc(t['tier'])}" data-circuit="{'1' if t['tags'] else '0'}">
