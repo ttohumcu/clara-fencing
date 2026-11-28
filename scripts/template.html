@@ -40,6 +40,7 @@ header.hero{background:linear-gradient(135deg,#0b2545 0%,#13315c 60%,#7a0b1d 100
 .hero .eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:12px;opacity:.8;font-weight:600}
 .hero h1{margin:6px 0 4px;font-size:clamp(28px,6vw,44px);font-weight:800;letter-spacing:-.02em}
 .hero .meta{opacity:.9}
+.hero .refreshed{display:inline-block;margin-top:10px;font-size:13px;font-weight:600;background:rgba(255,255,255,.14);border-radius:999px;padding:3px 12px}
 .hero .meta a{color:#fff;text-decoration:underline;text-underline-offset:3px}
 nav.sections{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
 nav.sections .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
@@ -87,6 +88,7 @@ tr.flash td{box-shadow:inset 0 0 0 9999px rgba(200,16,46,.12)}
   .layout{grid-template-columns:minmax(0,1fr) 250px}
   .col-top{grid-column:1;grid-row:1 / span 2}
   .col-rest{grid-column:1;grid-row:3}
+  .pub .col-rest{grid-row:1 / span 3}
   .side{grid-column:2}
   #soon{grid-row:1}
   .side-left{grid-row:2 / span 2}
@@ -96,6 +98,7 @@ tr.flash td{box-shadow:inset 0 0 0 9999px rgba(200,16,46,.12)}
   .layout{grid-template-columns:240px minmax(0,1fr) 250px}
   .col-top{grid-column:2;grid-row:1}
   .col-rest{grid-column:2;grid-row:2}
+  .pub .col-rest{grid-row:1 / span 2}
   .side{grid-row:1 / span 2}
   #soon{grid-column:3;grid-row:1 / span 2}
   .side-left{grid-column:1;grid-row:1 / span 2}
@@ -173,10 +176,12 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:13px}
     <!--PUBLIC--><div class="eyebrow">Y14 Women's Saber · {{SEASON}} season</div>
     <h1>Tournament finder</h1>
     <div class="meta">Local, {{HL_LABEL}} circuit and national events · updated daily</div>
+    <div class="refreshed">Last refreshed {{UPDATED}}</div>
     <div style="height:20px"></div><!--/PUBLIC-->
     <!--STATS--><div class="eyebrow">Women's Saber · {{SEASON}} season · private</div>
     <h1>{{NAME}}</h1>
     <div class="meta">Born {{BIRTH}} · <a href="{{CLUB_URL}}">{{CLUB}}</a> · <a href="{{PROFILE_URL}}">fencingtracker profile</a> · <a href="#" onclick="try{localStorage.removeItem('statsKey')}catch(e){};location.reload();return false">Lock</a></div>
+    <div class="refreshed">Last refreshed {{UPDATED}}</div>
     <div style="height:44px"></div><!--/STATS-->
   </div>
 </header>
@@ -187,9 +192,9 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:13px}
 </div></nav>
 
 <!--STATS--><p id="newbuild" hidden class="wrap stale" style="margin-top:12px">Newer data is available. <a href="" onclick="location.reload();return false">Reload</a> and enter the password.</p><!--/STATS-->
-<main class="wrap<!--PUBLIC--> layout<!--/PUBLIC-->">
-  <div class="col-top">
-  {{STALE}}
+<main class="wrap<!--PUBLIC--> layout pub<!--/PUBLIC-->">
+  <!--STATS--><div class="col-top">
+  {{STALE}}<!--/STATS-->
   <!--STATS-->
   <section id="results">
     <h2>Results</h2>
@@ -212,7 +217,7 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:13px}
     <div class="season-grid">{{SEASON_TABLES}}</div>
   </section>
   <!--/STATS-->
-  </div>
+  <!--STATS--></div><!--/STATS-->
   <!--PUBLIC-->
   <aside class="side" id="soon">
     <div class="side-inner">
@@ -229,6 +234,7 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:13px}
     </div>
   </aside>
   <div class="col-rest">
+  {{STALE}}
 
   <section id="upcoming">
     <div class="kicker k-loc">Local</div><h2>Upcoming Y14 women's saber</h2>

@@ -25,6 +25,7 @@ import urllib.parse
 import urllib.request
 import http.cookiejar
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -47,7 +48,7 @@ def log(*a):
     print(*a, file=sys.stderr, flush=True)
 
 
-def fetch(url, headers=None, tries=3):
+def fetch(url, headers=None, tries=3, backoff=2):
     h = {"User-Agent": UA, "Accept-Language": "en-US,en;q=0.9"}
     h.update(headers or {})
     last = None
@@ -57,7 +58,7 @@ def fetch(url, headers=None, tries=3):
                 return r.read().decode("utf-8", "replace")
         except Exception as e:  # noqa: BLE001
             last = e
-            time.sleep(2 * (i + 1))
+            time.sleep(backoff * (i + 1))
     raise RuntimeError(f"fetch failed {url}: {last}")
 
 
@@ -84,11 +85,25 @@ def tables(fragment):
     return out
 
 
+STATUS_PATH = DATA / "status.json"
+STATUS = json.loads(STATUS_PATH.read_text()) if STATUS_PATH.exists() else {}  # source -> last successful refresh
+ET = ZoneInfo("America/New_York")
+
+
+def fmt_et(when):
+    """UTC datetime or ISO string -> 'Nov 28, 2026, 1:05 PM ET' (EST/EDT handled)."""
+    if isinstance(when, str):
+        when = dt.datetime.fromisoformat(when)
+    return when.astimezone(ET).strftime("%b %-d, %Y, %-I:%M %p ET")
+
+
 def cached(name, producer):
     path = DATA / f"{name}.json"
     try:
         value = producer()
         path.write_text(json.dumps(value, indent=1, ensure_ascii=False))
+        STATUS[name] = NOW.isoformat()
+        STATUS_PATH.write_text(json.dumps(STATUS, indent=1))
         log(f"[ok] {name}")
         return value, False
     except Exception as e:  # noqa: BLE001
@@ -222,6 +237,8 @@ def ft_event(url):
 # --------------------------------------------------------------------------- AskFRED
 
 FRED = "https://www.askfred.net"
+FRED_HEADERS = {"User-Agent": "clara-fencing/1.0 (family tournament calendar; +https://fencing.claratohumcu.com)",
+                "Accept": "text/csv"}
 
 
 def fred_query(page, location, radius):
@@ -234,45 +251,85 @@ def fred_query(page, location, radius):
     })
 
 
-def askfred_search(location, radius, meta):
-    cards = []
-    page, pages = 1, 1
-    while page <= pages and page <= 40:
+def askfred_csv_rows(location, radius):
+    """All event rows from AskFRED's CSV export. The HTML list is behind a Cloudflare
+    bot check since Nov 2026; the CSV export is still served normally."""
+    out = []
+    for page in range(1, 41):
         q = fred_query(page, location, radius)
-        listing = fetch(f"{FRED}/tournaments?{q}")
-        m = re.search(r"(\d+) of (\d+) pages", listing)
-        pages = int(m.group(2)) if m else 1
-        cards.extend(listing.split('<div class="card p-2 p-md-3 my-2">')[1:])
-        # The CSV export carries structured age/rating limits. Its page size differs
-        # from the HTML list, so collect every page and join globally by name.
-        rows = list(csv.reader(io.StringIO(fetch(f"{FRED}/tournaments.csv?{q}"))))
-        cols = rows[0] if rows else []
+        # one request every few seconds; back off for a while if AskFRED rate-limits (403)
+        rows = list(csv.reader(io.StringIO(fetch(f"{FRED}/tournaments.csv?{q}", headers=FRED_HEADERS, tries=4, backoff=30))))
+        if len(rows) <= 1:
+            break
+        cols = rows[0]
         for row in rows[1:]:
             # tournament names with commas are not quoted, so fold the extras back in
             extra = len(row) - len(cols)
             if extra > 0:
                 row = [",".join(row[:extra + 1])] + row[extra + 1:]
-            r = dict(zip(cols, row))
-            meta[(html.unescape(r.get("Tournament", "")).strip(), html.unescape(r.get("Event", "")).strip())] = r
-        page += 1
-        time.sleep(1.0)
-    return cards
+            out.append({k: html.unescape(v).strip() for k, v in zip(cols, row)})
+        time.sleep(4.0)
+    return out
+
+
+def place_from_address(addr):
+    """'11130 State Bridge Rd, Johns Creek, GA 30022 US' -> 'Johns Creek, GA'."""
+    parts = [x.strip() for x in addr.split(",")]
+    if len(parts) >= 2:
+        state = re.match(r"([A-Za-z .]+?)(?:\s+\d{5}(?:-\d{4})?)?(?:\s+US)?$", parts[-1])
+        return f"{parts[-2]}, {state.group(1).strip() if state else parts[-1]}"
+    return addr
+
+
+def group_fred_rows(rows):
+    """Consecutive rows of one tournament -> one tournament; a gap of 4+ days starts a new one
+    (series like the ALLE cups reuse the same name)."""
+    tournaments = []
+    for r in rows:
+        when = r.get("Close of Reg", "")  # despite the header, this is the event start time
+        try:
+            t0 = dt.datetime.strptime(when[:19], "%Y-%m-%d %H:%M:%S")
+        except ValueError:
+            continue
+        name, addr = r.get("Tournament", ""), r.get("Location", "")
+        cur = tournaments[-1] if tournaments else None
+        if not cur or cur["name"] != name or cur["address"] != addr or abs((t0.date() - dt.date.fromisoformat(cur["end"])).days) > 3:
+            cur = {
+                "source": "askfred", "name": name, "address": addr, "venue": place_from_address(addr),
+                "start": t0.date().isoformat(), "end": t0.date().isoformat(),
+                "distance": int(float(r["Distance"])) if (r.get("Distance") or "").replace(".", "").isdigit() else None,
+                "url": f"{FRED}/tournaments?" + urllib.parse.urlencode({"name": name}),
+                "register_url": "", "whos_coming_url": "", "registration_open": None, "events": [],
+            }
+            tournaments.append(cur)
+        cur["start"] = min(cur["start"], t0.date().isoformat())
+        cur["end"] = max(cur["end"], t0.date().isoformat())
+        cur["events"].append({
+            "name": r.get("Event", ""), "when": t0.strftime("%b %-d %-I:%M%p"), "estimate": "",
+            "weapon": (r.get("Weapon") or "").lower(), "gender": (r.get("Gender") or "").lower(),
+            "age": r.get("Age Limit") or "", "rating_limit": r.get("Rating Limit") or "", "start": when[:16],
+        })
+    for t in tournaments:
+        t["id"] = hashlib.sha1(f'{t["name"]}|{t["start"]}|{t["address"]}'.encode()).hexdigest()[:12]
+        t["events"].sort(key=lambda e: e["start"])
+    return tournaments
 
 
 def askfred():
     """Home-radius search, plus extra areas (e.g. Florida) whose distances aren't from home."""
-    meta, seen, tournaments = {}, set(), []
+    seen, tournaments = set(), []
     searches = [(HOME["location"], HOME["askfred_radius_miles"], "")]
     searches += [(x["location"], x.get("radius_miles", 300), x["label"]) for x in HOME.get("extra_searches", [])]
     for location, radius, label in searches:
-        cards = askfred_search(location, radius, meta)
-        for card in cards:
-            t = parse_fred_card(card, meta)
-            if t and t["id"] not in seen:
-                seen.add(t["id"])
-                if label:
-                    t["distance"], t["area"] = None, label
-                tournaments.append(t)
+        for t in group_fred_rows(askfred_csv_rows(location, radius)):
+            if t["id"] in seen:
+                continue
+            seen.add(t["id"])
+            if label:
+                t["distance"], t["area"] = None, label
+            tournaments.append(t)
+    if not tournaments:
+        raise RuntimeError("AskFRED CSV returned no tournaments")
     return tournaments
 
 
@@ -391,9 +448,11 @@ AIRTABLE_SHARES = [
 
 def airtable_view(share):
     page = fetch(share)
-    u = re.search(r'urlWithParams:\s*"([^"]+)"', page).group(1)
+    u = re.search(r'urlWithParams\s*[:=]\s*"([^"]+)"', page).group(1)
     u = u.encode().decode("unicode_escape")
-    app = re.search(r"airtable\.com/(app[A-Za-z0-9]+)/", share).group(1)
+    # Since Nov 2026 the page asks for msgpack; drop that flag so the response stays JSON.
+    u = u.replace("%2C%22allowMsgpackOfResult%22%3Atrue", "")
+    app =re.search(r"airtable\.com/(app[A-Za-z0-9]+)/", share).group(1)
     raw = fetch("https://airtable.com" + u, headers={
         "x-airtable-application-id": app, "x-requested-with": "XMLHttpRequest",
         "x-time-zone": "America/New_York", "x-user-locale": "en", "Referer": share})
@@ -653,7 +712,7 @@ def build_upcoming(fred, regional, national, profile):
             # same state and same dates, plus a shared name word or the same city
             if venue_state(t["venue"]) != r["state"] or not r["state"]:
                 continue
-            if t["start"] == r["start"] or t["end"] == r["end"]:
+            if t["start"] <= (r["end"] or r["start"]) and r["start"] <= t["end"]:  # date ranges overlap
                 city = r["city"].lower().strip()
                 if rt & tokens(t["name"]) or (city and city in t["venue"].lower()):
                     item["askfred"] = t["url"]
@@ -816,8 +875,13 @@ def render(profile, events_cache, up, circuit, nat, stale):
             f'{(" <span class=muted>· est. " + esc(e["estimate"]) + "</span>") if e["estimate"] else ""}</li>'
             for e in t["eligible"])
         tags = "".join(f'<span class="tag">{esc(x)}</span>' for x in t["tags"])
-        reg = (f'<a class="btn" href="{esc(t["register_url"])}">Register</a>' if t["registration_open"] and t["register_url"]
-               else '<span class="btn btn-off">Registration closed</span>')
+        if t.get("register_url") and t.get("registration_open"):
+            reg = f'<a class="btn" href="{esc(t["register_url"])}">Register</a>'
+        elif t.get("registration_open") is False:
+            reg = '<span class="btn btn-off">Registration closed</span>'
+        else:
+            reg = f'<a class="btn" href="{esc(t["url"])}">Details &amp; registration</a>'
+        who = f'<a class="btn btn-ghost" href="{esc(t["whos_coming_url"])}">Who\'s coming</a>' if t.get("whos_coming_url") else ""
         dist = f'{t["distance"]} mi' if t["distance"] is not None else t.get("area", "")
         return f"""
 <article class="tcard{' hl' if t.get('hl') else ''}" id="t-{esc(t['id'])}" data-tier="{esc(t['tier'])}" data-circuit="{'1' if t['tags'] else '0'}">
@@ -827,7 +891,7 @@ def render(profile, events_cache, up, circuit, nat, stale):
     <div class="muted">{esc(fmt_range(t['start'], t['end']))} · {esc(t['venue'])}{(' · <b>' + esc(dist) + '</b>') if dist else ''}</div>
     <div class="tags">{tags}{('<span class="tag tag-region">' + esc(t['usaf_region']) + '</span>') if t.get('usaf_region') else ''}</div>
     <ul class="evs">{evs}</ul>
-    <div class="actions">{reg}<a class="btn btn-ghost" href="{esc(t['whos_coming_url'])}">Who's coming</a></div>
+    <div class="actions">{reg}{who}</div>
   </div>
 </article>"""
 
@@ -887,8 +951,12 @@ def render(profile, events_cache, up, circuit, nat, stale):
     series = p.get("strength_series", {}).get("S", {"pool": [], "de": []})
     stale_note = ""
     if stale:
-        stale_note = f'<p class="stale">Some sources could not be refreshed today and show the last saved data: {esc(", ".join(stale))}.</p>'
-    updated = NOW.astimezone(dt.timezone(dt.timedelta(hours=-4))).strftime("%b %-d, %Y at %-I:%M %p ET")
+        keys = {"fencingtracker": "fencingtracker", "AskFRED": "askfred",
+                "USA Fencing national": "usaf_national", "USA Fencing regional": "usaf_regional"}
+        parts = [f'{esc(n)} (last updated {esc(fmt_et(STATUS[keys[n]]))})' if STATUS.get(keys.get(n, "")) else esc(n)
+                 for n in stale]
+        stale_note = f'<p class="stale">Could not refresh today, showing the last saved data: {"; ".join(parts)}.</p>'
+    updated = fmt_et(NOW)
 
     page = TEMPLATE
     for k, v in {
@@ -921,12 +989,24 @@ def render(profile, events_cache, up, circuit, nat, stale):
     }.items():
         page = page.replace("{{" + k + "}}", v)
     SITE.mkdir(exist_ok=True)
-    (SITE / "index.html").write_text(variant(page, keep="PUBLIC", drop="STATS"))
+    public = variant(page, keep="PUBLIC", drop="STATS")
+    check_public(public, p)
+    (SITE / "index.html").write_text(public)
     (SITE / ".nojekyll").write_text("")
     (SITE / "build.txt").write_text(BUILD_ID + "\n")
     stats_dir = SITE / "stats"
     stats_dir.mkdir(exist_ok=True)
     (stats_dir / "index.html").write_text(locked_page(variant(page, keep="STATS", drop="PUBLIC")))
+
+
+def check_public(public_html, profile):
+    """Refuse to publish if anything from the private stats leaked onto the public page."""
+    words = {FENCER["name"], FENCER["name"].split()[-1], (profile or {}).get("club", "")}
+    for c in (profile or {}).get("competitions", []):
+        words.update(b["opponent"] for b in c["bouts"])
+    leaks = sorted(w for w in words if w and len(w) > 3 and re.search(r"\b" + re.escape(w) + r"\b", public_html, re.I))
+    if leaks:
+        raise SystemExit(f"public page would expose private stats: {leaks[:5]}")
 
 
 def variant(page, keep, drop):
