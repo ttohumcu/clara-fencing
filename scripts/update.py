@@ -357,6 +357,8 @@ def describe_shape(label, doc):
     log(f"  [shape] {label}: top={sorted(doc)} meta={sorted((doc.get('meta') or doc.get('metadata') or {}))} "
         f"n={len(items)} fields={sorted(k for k in first if not k.startswith('_'))} "
         f"rels={sorted(first.get('_relationships', {}))} included={sorted({i.get('type') for i in doc.get('included', []) if isinstance(i, dict)})}")
+    if first:  # public tournament data, handy when AskFRED changes its beta format
+        log(f"  [sample] {label}: " + json.dumps({k: v for k, v in first.items() if not k.startswith('_')}, default=str)[:900])
 
 
 def fred_api_events(t_id, token, included):
