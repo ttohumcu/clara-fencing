@@ -14,7 +14,9 @@
     "location": "Sarasota, FL",
     "askfred_radius_miles": 500,
     "local_miles": 75,
-    "extra_searches": []
+    "extra_searches": [],
+    "latitude": 27.3364,
+    "longitude": -82.5307
   },
   "upcoming_filter": {
     "ages": [

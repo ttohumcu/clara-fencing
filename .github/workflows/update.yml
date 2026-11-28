@@ -34,6 +34,8 @@ jobs:
           TZ: America/New_York
           # Encrypts the private stats page; set with: gh secret set STATS_PASSWORD
           STATS_PASSWORD: ${{ secrets.STATS_PASSWORD }}
+          # AskFRED API token (Settings -> API on askfred.net); GitHub's servers can't use the CSV export
+          ASKFRED_TOKEN: ${{ secrets.ASKFRED_TOKEN }}
         run: python scripts/update.py
       - name: Commit refreshed data
         run: |

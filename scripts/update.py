@@ -315,8 +315,143 @@ def group_fred_rows(rows):
     return tournaments
 
 
+FRED_API = "https://www.askfred.net/api/v1"
+
+
+def fred_api_get(path, params, token):
+    url = f"{FRED_API}{path}?" + urllib.parse.urlencode(params)
+    return json.loads(fetch(url, headers={"Authorization": f"Bearer {token}", "Accept": "application/json",
+                                          "User-Agent": FRED_HEADERS["User-Agent"]}, tries=3, backoff=20))
+
+
+def pick(d, *keys, default=None):
+    """First present, non-empty value among several possible field names (the API shape is still in beta)."""
+    for k in keys:
+        v = d.get(k) if isinstance(d, dict) else None
+        if v not in (None, "", []):
+            return v
+    return default
+
+
+def jsonapi_items(doc):
+    """Records from a JSON-API style document, flattened to plain dicts with 'id'."""
+    data = pick(doc, "data", "tournaments", "events", "results", default=[]) if isinstance(doc, dict) else doc
+    if isinstance(data, dict):
+        data = [data]
+    out = []
+    for item in data or []:
+        attrs = dict(item.get("attributes") or {})
+        flat = {**{k: v for k, v in item.items() if k not in ("attributes", "relationships", "links")}, **attrs}
+        flat["_relationships"] = item.get("relationships") or {}
+        out.append(flat)
+    return out
+
+
+def describe_shape(label, doc):
+    """Log field names (never values) so changes in the beta API are easy to spot in the Actions log."""
+    if not isinstance(doc, dict):
+        log(f"  [shape] {label}: {type(doc).__name__}")
+        return
+    items = jsonapi_items(doc)
+    first = items[0] if items else {}
+    log(f"  [shape] {label}: top={sorted(doc)} meta={sorted((doc.get('meta') or doc.get('metadata') or {}))} "
+        f"n={len(items)} fields={sorted(k for k in first if not k.startswith('_'))} "
+        f"rels={sorted(first.get('_relationships', {}))} included={sorted({i.get('type') for i in doc.get('included', []) if isinstance(i, dict)})}")
+
+
+def fred_api_events(t_id, token, included):
+    events = [i for i in included if i.get("tournament_id") == t_id]
+    if events:
+        return events
+    doc = fred_api_get(f"/tournaments/{t_id}/events", {"per_page": 50}, token)
+    if not hasattr(fred_api_events, "logged"):
+        describe_shape("events", doc)
+        fred_api_events.logged = True
+    time.sleep(1.5)  # stay far under AskFRED's per-IP ceiling (60/min, 300/hour)
+    return jsonapi_items(doc)
+
+
+def to_date(v):
+    return str(v)[:10] if v else ""
+
+
+def askfred_api(token):
+    """Official AskFRED API (Bearer token). Needs ASKFRED_TOKEN; free for personal use."""
+    lat, lon = HOME["latitude"], HOME["longitude"]
+    base = {"latitude": lat, "longitude": lon, "radius_miles": HOME["askfred_radius_miles"],
+            "weapon": "saber" if FENCER["weapons"] == ["saber"] else "",
+            "gender": "women_or_mixed" if FENCER["gender"] == "women" else "men_or_mixed",
+            "age": ",".join(a.lower() for a in UPCOMING_FILTER.get("ages", [])) or "",
+            "start_date_gteq": (TODAY - dt.timedelta(days=3)).isoformat(), "per_page": 50}
+    base = {k: v for k, v in base.items() if v != ""}
+    raw, page = [], 1
+    while page <= 10:
+        doc = fred_api_get("/tournaments", {**base, "page": page}, token)
+        if page == 1:
+            describe_shape("tournaments", doc)
+        items = jsonapi_items(doc)
+        included = [dict(i.get("attributes") or {}, id=i.get("id"), type=i.get("type")) for i in doc.get("included", [])] \
+            if isinstance(doc, dict) else []
+        raw.extend((it, included) for it in items)
+        meta = (doc.get("meta") or doc.get("metadata") or {}) if isinstance(doc, dict) else {}
+        total_pages = pick(meta, "total_pages", "pages", "page_count", default=None)
+        if not items or (total_pages and page >= int(total_pages)) or len(items) < 50:
+            break
+        page += 1
+        time.sleep(1.5)
+
+    tournaments = []
+    for it, included in raw:
+        tid = str(it.get("id"))
+        venue = it.get("venue") if isinstance(it.get("venue"), dict) else {}
+        city = pick(it, "city", "venue_city", default=pick(venue, "city", default=""))
+        state = pick(it, "state", "venue_state", "province", default=pick(venue, "state", "province", default=""))
+        address = pick(it, "address", "full_address", "location", default=pick(venue, "address", "full_address", default=""))
+        if isinstance(address, dict):
+            address = ", ".join(str(v) for v in address.values() if v)
+        place = f"{city}, {state}" if city and state else (place_from_address(address) if address else "")
+        dist = pick(it, "distance", "distance_miles", "miles")
+        events = []
+        for e in fred_api_events(tid, token, included):
+            start = pick(e, "start_time", "starts_at", "start_at", "start", "close_of_reg", "date", default="")
+            try:
+                when = dt.datetime.fromisoformat(str(start).replace("Z", "+00:00")).strftime("%b %-d %-I:%M%p") if "T" in str(start) or " " in str(start) else str(start)
+            except ValueError:
+                when = str(start)
+            events.append({
+                "name": pick(e, "full_name", "name", "description", "title", default=""),
+                "when": when, "estimate": str(pick(e, "rating_prediction", "predicted_rating", "usfa_event_rating", "rating", default="") or ""),
+                "weapon": str(pick(e, "weapon", default="")).lower(), "gender": str(pick(e, "gender", default="")).lower(),
+                "age": str(pick(e, "age_limit", "age", default="")), "rating_limit": str(pick(e, "rating_limit", default="")),
+                "start": str(start)[:16],
+            })
+        events.sort(key=lambda e: e["start"])
+        tournaments.append({
+            "source": "askfred", "id": tid, "name": pick(it, "name", "title", default=""),
+            "address": address or "", "venue": place or (address or ""),
+            "start": to_date(pick(it, "start_date", "starts_on", "start")),
+            "end": to_date(pick(it, "end_date", "ends_on", "end", "start_date")),
+            "distance": int(float(dist)) if isinstance(dist, (int, float)) or (isinstance(dist, str) and dist.replace(".", "").isdigit()) else None,
+            "url": pick(it, "url", "html_url", default=f"https://www.askfred.net/tournaments/{tid}"),
+            "register_url": pick(it, "registration_url", default="") or "",
+            "whos_coming_url": f"https://www.askfred.net/tournaments/{tid}/preregistrations",
+            "registration_open": True if pick(it, "registration_url") else None,
+            "events": events,
+        })
+    missing = [k for k in ("name", "start") if not any(t[k] for t in tournaments)]
+    if tournaments and missing:
+        raise RuntimeError(f"AskFRED API fields not recognised: {missing}")
+    return tournaments
+
+
 def askfred():
-    """Home-radius search, plus extra areas (e.g. Florida) whose distances aren't from home."""
+    """AskFRED tournaments: the official API when ASKFRED_TOKEN is set (works from GitHub),
+    otherwise the CSV export (blocked for GitHub's servers since Nov 2026)."""
+    token = os.environ.get("ASKFRED_TOKEN", "").strip()
+    if token:
+        tournaments = askfred_api(token)
+        log(f"  askfred api: {len(tournaments)} tournaments")
+        return tournaments
     seen, tournaments = set(), []
     searches = [(HOME["location"], HOME["askfred_radius_miles"], "")]
     searches += [(x["location"], x.get("radius_miles", 300), x["label"]) for x in HOME.get("extra_searches", [])]
