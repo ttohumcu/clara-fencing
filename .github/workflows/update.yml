@@ -44,7 +44,8 @@ jobs:
           git add data
           git diff --cached --quiet || git commit -m "Daily data refresh $(date +%F)"
           # another run may have saved first; replay this run's data on top and retry
-          for i in 1 2 3; do git push && break; git pull --rebase -X theirs; done
+          for i in 1 2 3; do git push && exit 0; sleep 10; git pull --rebase -X theirs; done
+          echo "::warning::Could not save refreshed data to the repo (the site itself still deploys)"
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:
