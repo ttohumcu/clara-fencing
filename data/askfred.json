@@ -1,3126 +1,1636 @@
 [
  {
   "source": "askfred",
-  "name": "Alpha Saber Challenge 2",
-  "address": "11130 State Bridge Rd, Johns Creek, GA 30022 US",
-  "venue": "Johns Creek, GA",
-  "start": "2026-11-28",
-  "end": "2026-11-28",
-  "distance": 475,
-  "url": "https://www.askfred.net/tournaments?name=Alpha+Saber+Challenge+2",
-  "register_url": "",
-  "whos_coming_url": "",
-  "registration_open": null,
+  "id": "46c95f71-9162-4f5b-aa83-0508b0b84369",
+  "name": "USF Green and Gold RYC",
+  "address": "",
+  "venue": "",
+  "start": "2027-02-06",
+  "end": "2027-02-07",
+  "distance": null,
+  "url": "https://www.askfred.net/tournaments/46c95f71-9162-4f5b-aa83-0508b0b84369",
+  "register_url": "https://member.usafencing.org/details/tournaments/12253",
+  "whos_coming_url": "https://www.askfred.net/tournaments/46c95f71-9162-4f5b-aa83-0508b0b84369/preregistrations",
+  "registration_open": true,
   "events": [
    {
-    "name": "Y12 Mixed Saber",
-    "when": "Nov 28 9:00AM",
+    "name": "Y12 Women's Foil",
+    "when": "",
     "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
+    "weapon": "foil",
+    "gender": "women",
     "age": "Y12",
     "rating_limit": "Open",
-    "start": "2026-11-28 09:00"
+    "start": ""
    },
    {
+    "name": "Y10 Women's Foil",
+    "when": "",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "women",
+    "age": "Y10",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y8 Women's Foil",
+    "when": "",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "women",
+    "age": "Y8",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y12 Men's Epee",
+    "when": "",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "men",
+    "age": "Y12",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y14 Women's Epee",
+    "when": "",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "women",
+    "age": "Y14",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y8 Men's Saber",
+    "when": "",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "men",
+    "age": "Y8",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y10 Women's Saber",
+    "when": "",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "women",
+    "age": "Y10",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y14 Women's Foil",
+    "when": "",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "women",
+    "age": "Y14",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y14 Men's Foil",
+    "when": "",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "men",
+    "age": "Y14",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y14 Men's Saber",
+    "when": "",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "men",
+    "age": "Y14",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y12 Men's Saber",
+    "when": "",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "men",
+    "age": "Y12",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y10 Men's Foil",
+    "when": "",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "men",
+    "age": "Y10",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y12 Women's Saber",
+    "when": "",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "women",
+    "age": "Y12",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y10 Women's Epee",
+    "when": "",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "women",
+    "age": "Y10",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y12 Women's Epee",
+    "when": "",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "women",
+    "age": "Y12",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y8 Men's Epee",
+    "when": "",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "men",
+    "age": "Y8",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y12 Men's Foil",
+    "when": "",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "men",
+    "age": "Y12",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y8 Men's Foil",
+    "when": "",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "men",
+    "age": "Y8",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y8 Women's Epee",
+    "when": "",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "women",
+    "age": "Y8",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y14 Women's Saber",
+    "when": "",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "women",
+    "age": "Y14",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y8 Women's Saber",
+    "when": "",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "women",
+    "age": "Y8",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y10 Men's Saber",
+    "when": "",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "men",
+    "age": "Y10",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y10 Men's Epee",
+    "when": "",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "men",
+    "age": "Y10",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y14 Men's Epee",
+    "when": "",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "men",
+    "age": "Y14",
+    "rating_limit": "Open",
+    "start": ""
+   }
+  ]
+ },
+ {
+  "source": "askfred",
+  "id": "1cc1eaf5-3229-4a65-ade5-e7670252e647",
+  "name": "ALLE Spring Saber Cup'27 (Y-8 Mx, Y-10 Mx, Y-12 Mx, Y-14 Mx)",
+  "address": "",
+  "venue": "",
+  "start": "2027-05-23",
+  "end": "2027-05-23",
+  "distance": null,
+  "url": "https://www.askfred.net/tournaments/1cc1eaf5-3229-4a65-ade5-e7670252e647",
+  "register_url": "https://www.askfred.net/tournaments/1cc1eaf5-3229-4a65-ade5-e7670252e647/preregister",
+  "whos_coming_url": "https://www.askfred.net/tournaments/1cc1eaf5-3229-4a65-ade5-e7670252e647/preregistrations",
+  "registration_open": true,
+  "events": [
+   {
     "name": "Y10 Mixed Saber",
-    "when": "Nov 28 10:30AM",
+    "when": "",
     "estimate": "",
     "weapon": "saber",
     "gender": "mixed",
     "age": "Y10",
     "rating_limit": "Open",
-    "start": "2026-11-28 10:30"
+    "start": ""
    },
    {
-    "name": "Senior Mixed Saber",
-    "when": "Nov 28 12:00PM",
+    "name": "Y12 Mixed Saber",
+    "when": "",
     "estimate": "",
     "weapon": "saber",
     "gender": "mixed",
-    "age": "Senior",
+    "age": "Y12",
     "rating_limit": "Open",
-    "start": "2026-11-28 12:00"
+    "start": ""
    },
-   {
-    "name": "D & Under (Div 3) Senior Men's Saber",
-    "when": "Nov 28 3:00PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "men",
-    "age": "Senior",
-    "rating_limit": "Div3",
-    "start": "2026-11-28 15:00"
-   },
-   {
-    "name": "D & Under (Div 3) Senior Women's Saber",
-    "when": "Nov 28 3:00PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "women",
-    "age": "Senior",
-    "rating_limit": "Div3",
-    "start": "2026-11-28 15:00"
-   }
-  ],
-  "id": "96dfe0d98793"
- },
- {
-  "source": "askfred",
-  "name": "ALLE Fall Saber Cup'26 (Y-8 Mx, Y-10 Mx, Y-12 Mx, Y-14 Mx)",
-  "address": "5402 NW 36th Ave, Fort Lauderdale, FL 33309 US",
-  "venue": "Fort Lauderdale, FL",
-  "start": "2026-11-29",
-  "end": "2026-11-29",
-  "distance": 164,
-  "url": "https://www.askfred.net/tournaments?name=ALLE+Fall+Saber+Cup%2726+%28Y-8+Mx%2C+Y-10+Mx%2C+Y-12+Mx%2C+Y-14+Mx%29",
-  "register_url": "",
-  "whos_coming_url": "",
-  "registration_open": null,
-  "events": [
    {
     "name": "Y8 Mixed Saber",
-    "when": "Nov 29 9:00AM",
+    "when": "",
     "estimate": "",
     "weapon": "saber",
     "gender": "mixed",
     "age": "Y8",
     "rating_limit": "Open",
-    "start": "2026-11-29 09:00"
-   },
-   {
-    "name": "Y10 Mixed Saber",
-    "when": "Nov 29 11:00AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
-    "age": "Y10",
-    "rating_limit": "Open",
-    "start": "2026-11-29 11:00"
-   },
-   {
-    "name": "Y12 Mixed Saber",
-    "when": "Nov 29 1:00PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
-    "age": "Y12",
-    "rating_limit": "Open",
-    "start": "2026-11-29 13:00"
+    "start": ""
    },
    {
     "name": "Y14 Mixed Saber",
-    "when": "Nov 29 3:00PM",
+    "when": "",
     "estimate": "",
     "weapon": "saber",
     "gender": "mixed",
     "age": "Y14",
     "rating_limit": "Open",
-    "start": "2026-11-29 15:00"
+    "start": ""
    }
-  ],
-  "id": "168c43861495"
+  ]
  },
  {
   "source": "askfred",
-  "name": "Santa Fe Fall Fight",
-  "address": "3000 NW 83 St, Gainesville, FL 32606 US",
-  "venue": "Gainesville, FL",
-  "start": "2026-11-30",
-  "end": "2026-11-30",
-  "distance": 162,
-  "url": "https://www.askfred.net/tournaments?name=Santa+Fe+Fall+Fight",
-  "register_url": "",
-  "whos_coming_url": "",
-  "registration_open": null,
+  "id": "4b865dee-953a-406a-9475-c3fe8872f8c6",
+  "name": "ALLE Spring Saber Cup'27 (Y-8 Mx, Y-10 Mx, Y-12 Mx, Y-14 Mx)",
+  "address": "",
+  "venue": "",
+  "start": "2027-04-18",
+  "end": "2027-04-18",
+  "distance": null,
+  "url": "https://www.askfred.net/tournaments/4b865dee-953a-406a-9475-c3fe8872f8c6",
+  "register_url": "https://www.askfred.net/tournaments/4b865dee-953a-406a-9475-c3fe8872f8c6/preregister",
+  "whos_coming_url": "https://www.askfred.net/tournaments/4b865dee-953a-406a-9475-c3fe8872f8c6/preregistrations",
+  "registration_open": true,
   "events": [
    {
-    "name": "Unrated Senior Mixed Saber",
-    "when": "Nov 30 6:30PM",
+    "name": "Y10 Mixed Saber",
+    "when": "",
     "estimate": "",
     "weapon": "saber",
     "gender": "mixed",
-    "age": "Senior",
-    "rating_limit": "Unrated",
-    "start": "2026-11-30 18:30"
-   },
-   {
-    "name": "Unrated Senior Mixed Epee",
-    "when": "Nov 30 6:30PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "mixed",
-    "age": "Senior",
-    "rating_limit": "Unrated",
-    "start": "2026-11-30 18:30"
-   }
-  ],
-  "id": "e332f1bbcbdc"
- },
- {
-  "source": "askfred",
-  "name": "USF 14th Annual Fall Tournament",
-  "address": "12301 USF Genshaft Dr, Tampa, FL 33620 USA",
-  "venue": "Tampa, FL 33620 USA",
-  "start": "2026-12-05",
-  "end": "2026-12-06",
-  "distance": 51,
-  "url": "https://www.askfred.net/tournaments?name=USF+14th+Annual+Fall+Tournament",
-  "register_url": "",
-  "whos_coming_url": "",
-  "registration_open": null,
-  "events": [
-   {
-    "name": "Div 1A Senior Mixed Epee",
-    "when": "Dec 5 8:45AM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "mixed",
-    "age": "Senior",
-    "rating_limit": "Div1A",
-    "start": "2026-12-05 08:45"
-   },
-   {
-    "name": "Div 1A Senior Women's Epee",
-    "when": "Dec 5 10:15AM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "women",
-    "age": "Senior",
-    "rating_limit": "Div1A",
-    "start": "2026-12-05 10:15"
-   },
-   {
-    "name": "C & Under (Div 2) Senior Mixed Epee",
-    "when": "Dec 5 2:15PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "mixed",
-    "age": "Senior",
-    "rating_limit": "Div2",
-    "start": "2026-12-05 14:15"
-   },
-   {
-    "name": "Div 1A Senior Mixed Foil",
-    "when": "Dec 6 8:45AM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "mixed",
-    "age": "Senior",
-    "rating_limit": "Div1A",
-    "start": "2026-12-06 08:45"
-   },
-   {
-    "name": "Div 1A Senior Mixed Saber",
-    "when": "Dec 6 10:15AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
-    "age": "Senior",
-    "rating_limit": "Div1A",
-    "start": "2026-12-06 10:15"
-   },
-   {
-    "name": "C & Under (Div 2) Senior Mixed Foil",
-    "when": "Dec 6 1:45PM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "mixed",
-    "age": "Senior",
-    "rating_limit": "Div2",
-    "start": "2026-12-06 13:45"
-   },
-   {
-    "name": "D & Under (Div 3) Senior Mixed Saber",
-    "when": "Dec 6 2:45PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
-    "age": "Senior",
-    "rating_limit": "Div3",
-    "start": "2026-12-06 14:45"
-   }
-  ],
-  "id": "c9325bd55b71"
- },
- {
-  "source": "askfred",
-  "name": "****NFFC CLUB MEMBERS ONLY****NFFC CUP I 2026-2027",
-  "address": "190 Thomas Industry Wy  St. Augustine, FL 32095, Si. Augustine, FL 32095 US",
-  "venue": "Si. Augustine, FL",
-  "start": "2026-12-06",
-  "end": "2026-12-06",
-  "distance": 197,
-  "url": "https://www.askfred.net/tournaments?name=%2A%2A%2A%2ANFFC+CLUB+MEMBERS+ONLY%2A%2A%2A%2ANFFC+CUP+I+2026-2027",
-  "register_url": "",
-  "whos_coming_url": "",
-  "registration_open": null,
-  "events": [
-   {
-    "name": "Unsanctioned Y8 Mixed Saber",
-    "when": "Dec 6 9:00AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
-    "age": "Y8",
+    "age": "Y10",
     "rating_limit": "Open",
-    "start": "2026-12-06 09:00"
+    "start": ""
    },
    {
-    "name": "Unsanctioned Y12 Mixed Saber",
-    "when": "Dec 6 9:00AM",
+    "name": "Y12 Mixed Saber",
+    "when": "",
     "estimate": "",
     "weapon": "saber",
     "gender": "mixed",
     "age": "Y12",
     "rating_limit": "Open",
-    "start": "2026-12-06 09:00"
+    "start": ""
    },
    {
-    "name": "Unsanctioned Senior Mixed Saber",
-    "when": "Dec 6 10:30AM",
+    "name": "Y14 Mixed Saber",
+    "when": "",
     "estimate": "",
     "weapon": "saber",
     "gender": "mixed",
-    "age": "Senior",
+    "age": "Y14",
     "rating_limit": "Open",
-    "start": "2026-12-06 10:30"
+    "start": ""
+   },
+   {
+    "name": "Y8 Mixed Saber",
+    "when": "",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Y8",
+    "rating_limit": "Open",
+    "start": ""
+   }
+  ]
+ },
+ {
+  "source": "askfred",
+  "id": "321e801d-fc0b-48fb-958a-d916377d9df9",
+  "name": "ALLE Winter Saber Cup'27 (Y-8 Mx, Y-10 Mx, Y-12 Mx, Y-14 Mx)",
+  "address": "",
+  "venue": "",
+  "start": "2027-02-21",
+  "end": "2027-02-21",
+  "distance": null,
+  "url": "https://www.askfred.net/tournaments/321e801d-fc0b-48fb-958a-d916377d9df9",
+  "register_url": "https://www.askfred.net/tournaments/321e801d-fc0b-48fb-958a-d916377d9df9/preregister",
+  "whos_coming_url": "https://www.askfred.net/tournaments/321e801d-fc0b-48fb-958a-d916377d9df9/preregistrations",
+  "registration_open": true,
+  "events": [
+   {
+    "name": "Y8 Mixed Saber",
+    "when": "",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Y8",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y12 Mixed Saber",
+    "when": "",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Y12",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y14 Mixed Saber",
+    "when": "",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Y14",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y10 Mixed Saber",
+    "when": "",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Y10",
+    "rating_limit": "Open",
+    "start": ""
+   }
+  ]
+ },
+ {
+  "source": "askfred",
+  "id": "7e5c7a16-04a1-4d3a-8e82-195e1144d487",
+  "name": "ALLE Fall Saber Cup'26 (Y-8 Mx, Y-10 Mx, Y-12 Mx, Y-14 Mx)",
+  "address": "",
+  "venue": "",
+  "start": "2026-12-06",
+  "end": "2026-12-06",
+  "distance": null,
+  "url": "https://www.askfred.net/tournaments/7e5c7a16-04a1-4d3a-8e82-195e1144d487",
+  "register_url": "https://www.askfred.net/tournaments/7e5c7a16-04a1-4d3a-8e82-195e1144d487/preregister",
+  "whos_coming_url": "https://www.askfred.net/tournaments/7e5c7a16-04a1-4d3a-8e82-195e1144d487/preregistrations",
+  "registration_open": true,
+  "events": [
+   {
+    "name": "Y14 Mixed Saber",
+    "when": "",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Y14",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y8 Mixed Saber",
+    "when": "",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Y8",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y10 Mixed Saber",
+    "when": "",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Y10",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y12 Mixed Saber",
+    "when": "",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Y12",
+    "rating_limit": "Open",
+    "start": ""
+   }
+  ]
+ },
+ {
+  "source": "askfred",
+  "id": "546829f5-71db-48bf-aa1a-2a3d0f3bc35c",
+  "name": "ALLE Fall Saber Cup'26 (Y-8 Mx, Y-10 Mx, Y-12 Mx, Y-14 Mx)",
+  "address": "",
+  "venue": "",
+  "start": "2026-11-29",
+  "end": "2026-11-29",
+  "distance": null,
+  "url": "https://www.askfred.net/tournaments/546829f5-71db-48bf-aa1a-2a3d0f3bc35c",
+  "register_url": "",
+  "whos_coming_url": "https://www.askfred.net/tournaments/546829f5-71db-48bf-aa1a-2a3d0f3bc35c/preregistrations",
+  "registration_open": null,
+  "events": [
+   {
+    "name": "Y14 Mixed Saber",
+    "when": "",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Y14",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y8 Mixed Saber",
+    "when": "",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Y8",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y10 Mixed Saber",
+    "when": "",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Y10",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y12 Mixed Saber",
+    "when": "",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Y12",
+    "rating_limit": "Open",
+    "start": ""
+   }
+  ]
+ },
+ {
+  "source": "askfred",
+  "id": "c04347e4-62b7-45d9-a0e4-608fda886687",
+  "name": "****NFFC CLUB MEMBERS ONLY****NFFC CUP I 2026-2027",
+  "address": "",
+  "venue": "",
+  "start": "2026-12-06",
+  "end": "2026-12-06",
+  "distance": null,
+  "url": "https://www.askfred.net/tournaments/c04347e4-62b7-45d9-a0e4-608fda886687",
+  "register_url": "https://www.askfred.net/tournaments/c04347e4-62b7-45d9-a0e4-608fda886687/preregister",
+  "whos_coming_url": "https://www.askfred.net/tournaments/c04347e4-62b7-45d9-a0e4-608fda886687/preregistrations",
+  "registration_open": true,
+  "events": [
+   {
+    "name": "Unsanctioned Y14 Mixed Saber",
+    "when": "",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Y14",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Unsanctioned Y8 Mixed Saber",
+    "when": "",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Y8",
+    "rating_limit": "Open",
+    "start": ""
    },
    {
     "name": "Unsanctioned Y10 Mixed Saber",
-    "when": "Dec 6 10:30AM",
+    "when": "",
     "estimate": "",
     "weapon": "saber",
     "gender": "mixed",
     "age": "Y10",
     "rating_limit": "Open",
-    "start": "2026-12-06 10:30"
-   },
-   {
-    "name": "Unsanctioned Y14 Mixed Saber",
-    "when": "Dec 6 10:30AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
-    "age": "Y14",
-    "rating_limit": "Open",
-    "start": "2026-12-06 10:30"
-   }
-  ],
-  "id": "4cdd7bce3cd4"
- },
- {
-  "source": "askfred",
-  "name": "ALLE Fall Saber Cup'26 (Y-8 Mx, Y-10 Mx, Y-12 Mx, Y-14 Mx)",
-  "address": "5402 NW 36th Ave, Fort Lauderdale, FL 33309 US",
-  "venue": "Fort Lauderdale, FL",
-  "start": "2026-12-06",
-  "end": "2026-12-06",
-  "distance": 164,
-  "url": "https://www.askfred.net/tournaments?name=ALLE+Fall+Saber+Cup%2726+%28Y-8+Mx%2C+Y-10+Mx%2C+Y-12+Mx%2C+Y-14+Mx%29",
-  "register_url": "",
-  "whos_coming_url": "",
-  "registration_open": null,
-  "events": [
-   {
-    "name": "Y8 Mixed Saber",
-    "when": "Dec 6 9:00AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
-    "age": "Y8",
-    "rating_limit": "Open",
-    "start": "2026-12-06 09:00"
-   },
-   {
-    "name": "Y10 Mixed Saber",
-    "when": "Dec 6 11:00AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
-    "age": "Y10",
-    "rating_limit": "Open",
-    "start": "2026-12-06 11:00"
-   },
-   {
-    "name": "Y12 Mixed Saber",
-    "when": "Dec 6 1:00PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
-    "age": "Y12",
-    "rating_limit": "Open",
-    "start": "2026-12-06 13:00"
-   },
-   {
-    "name": "Y14 Mixed Saber",
-    "when": "Dec 6 3:00PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
-    "age": "Y14",
-    "rating_limit": "Open",
-    "start": "2026-12-06 15:00"
-   }
-  ],
-  "id": "ffe123d51764"
- },
- {
-  "source": "askfred",
-  "name": "The Southern Y8/RYC/RJCC/ROC (VET/D1A/DV2)/RPC/TEAM",
-  "address": "2115 Sports Center Way, Myrtle Beach, South Carolina 29577 US",
-  "venue": "Myrtle Beach, South Carolina",
-  "start": "2026-12-11",
-  "end": "2026-12-13",
-  "distance": 491,
-  "url": "https://www.askfred.net/tournaments?name=The+Southern+Y8%2FRYC%2FRJCC%2FROC+%28VET%2FD1A%2FDV2%29%2FRPC%2FTEAM",
-  "register_url": "",
-  "whos_coming_url": "",
-  "registration_open": null,
-  "events": [
-   {
-    "name": "Y14 Men's Epee",
-    "when": "Dec 11 10:00AM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "men",
-    "age": "Y14",
-    "rating_limit": "Open",
-    "start": "2026-12-11 10:00"
-   },
-   {
-    "name": "Cadet Women's Saber",
-    "when": "Dec 11 10:00AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "women",
-    "age": "Cadet",
-    "rating_limit": "Open",
-    "start": "2026-12-11 10:00"
-   },
-   {
-    "name": "Junior Women's Epee",
-    "when": "Dec 11 10:00AM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "women",
-    "age": "Junior",
-    "rating_limit": "Open",
-    "start": "2026-12-11 10:00"
-   },
-   {
-    "name": "Vet Combined Men's Epee",
-    "when": "Dec 11 10:00AM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "men",
-    "age": "VetCombined",
-    "rating_limit": "Open",
-    "start": "2026-12-11 10:00"
-   },
-   {
-    "name": "Division II Women’s Foil",
-    "when": "Dec 11 10:00AM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "women",
-    "age": "Senior",
-    "rating_limit": "Div2",
-    "start": "2026-12-11 10:00"
-   },
-   {
-    "name": "Division II Men’s Saber",
-    "when": "Dec 11 10:00AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "men",
-    "age": "Senior",
-    "rating_limit": "Div2",
-    "start": "2026-12-11 10:00"
-   },
-   {
-    "name": "Division IA Men’s Foil",
-    "when": "Dec 11 10:00AM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "men",
-    "age": "Senior",
-    "rating_limit": "Div1A",
-    "start": "2026-12-11 10:00"
-   },
-   {
-    "name": "Y8 Women's Foil",
-    "when": "Dec 11 10:00AM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "women",
-    "age": "Y8",
-    "rating_limit": "Open",
-    "start": "2026-12-11 10:00"
-   },
-   {
-    "name": "Y8 Men's Foil",
-    "when": "Dec 11 10:00AM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "men",
-    "age": "Y8",
-    "rating_limit": "Open",
-    "start": "2026-12-11 10:00"
-   },
-   {
-    "name": "Y12 Men's Saber",
-    "when": "Dec 11 10:00AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "men",
-    "age": "Y12",
-    "rating_limit": "Open",
-    "start": "2026-12-11 10:00"
-   },
-   {
-    "name": "Parafencing Senior Men's Saber",
-    "when": "Dec 11 11:00AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "men",
-    "age": "Senior",
-    "rating_limit": "Open",
-    "start": "2026-12-11 11:00"
-   },
-   {
-    "name": "Vet Combined Women's Foil",
-    "when": "Dec 11 1:00PM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "women",
-    "age": "VetCombined",
-    "rating_limit": "Open",
-    "start": "2026-12-11 13:00"
-   },
-   {
-    "name": "Y8 Men's Epee",
-    "when": "Dec 11 1:00PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "men",
-    "age": "Y8",
-    "rating_limit": "Open",
-    "start": "2026-12-11 13:00"
-   },
-   {
-    "name": "Y8 Women's Epee",
-    "when": "Dec 11 1:00PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "women",
-    "age": "Y8",
-    "rating_limit": "Open",
-    "start": "2026-12-11 13:00"
-   },
-   {
-    "name": "Y12 Women's Foil",
-    "when": "Dec 11 2:00PM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "women",
-    "age": "Y12",
-    "rating_limit": "Open",
-    "start": "2026-12-11 14:00"
-   },
-   {
-    "name": "Parafencing Senior Women's Saber",
-    "when": "Dec 11 2:00PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "women",
-    "age": "Senior",
-    "rating_limit": "Open",
-    "start": "2026-12-11 14:00"
-   },
-   {
-    "name": "Division II Men’s Epee",
-    "when": "Dec 11 2:30PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "men",
-    "age": "Senior",
-    "rating_limit": "Div2",
-    "start": "2026-12-11 14:30"
-   },
-   {
-    "name": "Division II Women’s Epee",
-    "when": "Dec 11 2:30PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "women",
-    "age": "Senior",
-    "rating_limit": "Div2",
-    "start": "2026-12-11 14:30"
-   },
-   {
-    "name": "Y14 Men's Foil",
-    "when": "Dec 11 2:30PM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "men",
-    "age": "Y14",
-    "rating_limit": "Open",
-    "start": "2026-12-11 14:30"
-   },
-   {
-    "name": "Y12 Women's Epee",
-    "when": "Dec 11 2:30PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "women",
-    "age": "Y12",
-    "rating_limit": "Open",
-    "start": "2026-12-11 14:30"
-   },
-   {
-    "name": "Division IA Team Men’s Epee",
-    "when": "Dec 11 4:00PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "men",
-    "age": "Senior",
-    "rating_limit": "Div1",
-    "start": "2026-12-11 16:00"
-   },
-   {
-    "name": "Division IA Team Women’s Foil",
-    "when": "Dec 11 4:00PM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "women",
-    "age": "Senior",
-    "rating_limit": "Div1",
-    "start": "2026-12-11 16:00"
-   },
-   {
-    "name": "Y14 Women's Saber",
-    "when": "Dec 12 8:00AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "women",
-    "age": "Y14",
-    "rating_limit": "Open",
-    "start": "2026-12-12 08:00"
-   },
-   {
-    "name": "Division IA Women’s Foil",
-    "when": "Dec 12 8:00AM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "women",
-    "age": "Senior",
-    "rating_limit": "Div1A",
-    "start": "2026-12-12 08:00"
-   },
-   {
-    "name": "Cadet Men's Foil",
-    "when": "Dec 12 8:00AM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "men",
-    "age": "Cadet",
-    "rating_limit": "Open",
-    "start": "2026-12-12 08:00"
-   },
-   {
-    "name": "Cadet Men's Epee",
-    "when": "Dec 12 8:00AM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "men",
-    "age": "Cadet",
-    "rating_limit": "Open",
-    "start": "2026-12-12 08:00"
-   },
-   {
-    "name": "Parafencing Senior Women's Foil",
-    "when": "Dec 12 9:00AM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "women",
-    "age": "Senior",
-    "rating_limit": "Open",
-    "start": "2026-12-12 09:00"
-   },
-   {
-    "name": "Y14 Women's Epee",
-    "when": "Dec 12 9:00AM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "women",
-    "age": "Y14",
-    "rating_limit": "Open",
-    "start": "2026-12-12 09:00"
-   },
-   {
-    "name": "Junior Men's Saber",
-    "when": "Dec 12 9:00AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "men",
-    "age": "Junior",
-    "rating_limit": "Open",
-    "start": "2026-12-12 09:00"
-   },
-   {
-    "name": "Y10 Men's Foil",
-    "when": "Dec 12 11:00AM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "men",
-    "age": "Y10",
-    "rating_limit": "Open",
-    "start": "2026-12-12 11:00"
-   },
-   {
-    "name": "Y10 Women's Foil",
-    "when": "Dec 12 11:00AM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "women",
-    "age": "Y10",
-    "rating_limit": "Open",
-    "start": "2026-12-12 11:00"
-   },
-   {
-    "name": "Y10 Men's Saber",
-    "when": "Dec 12 12:00PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "men",
-    "age": "Y10",
-    "rating_limit": "Open",
-    "start": "2026-12-12 12:00"
-   },
-   {
-    "name": "Y10 Women's Saber",
-    "when": "Dec 12 12:00PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "women",
-    "age": "Y10",
-    "rating_limit": "Open",
-    "start": "2026-12-12 12:00"
-   },
-   {
-    "name": "Vet Combined Women's Saber",
-    "when": "Dec 12 12:30PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "women",
-    "age": "VetCombined",
-    "rating_limit": "Open",
-    "start": "2026-12-12 12:30"
-   },
-   {
-    "name": "Vet Combined Women's Epee",
-    "when": "Dec 12 12:30PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "women",
-    "age": "VetCombined",
-    "rating_limit": "Open",
-    "start": "2026-12-12 12:30"
-   },
-   {
-    "name": "Vet Combined Men's Saber",
-    "when": "Dec 12 12:30PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "men",
-    "age": "VetCombined",
-    "rating_limit": "Open",
-    "start": "2026-12-12 12:30"
-   },
-   {
-    "name": "Division IA Men’s Epee",
-    "when": "Dec 12 1:00PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "men",
-    "age": "Senior",
-    "rating_limit": "Div1A",
-    "start": "2026-12-12 13:00"
-   },
-   {
-    "name": "Y14 Men's Saber",
-    "when": "Dec 12 1:00PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "men",
-    "age": "Y14",
-    "rating_limit": "Open",
-    "start": "2026-12-12 13:00"
-   },
-   {
-    "name": "Parafencing Senior Men's Foil",
-    "when": "Dec 12 1:00PM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "men",
-    "age": "Senior",
-    "rating_limit": "Open",
-    "start": "2026-12-12 13:00"
-   },
-   {
-    "name": "Y14 Women's Foil",
-    "when": "Dec 12 3:00PM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "women",
-    "age": "Y14",
-    "rating_limit": "Open",
-    "start": "2026-12-12 15:00"
-   },
-   {
-    "name": "Y12 Men's Epee",
-    "when": "Dec 12 3:00PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "men",
-    "age": "Y12",
-    "rating_limit": "Open",
-    "start": "2026-12-12 15:00"
-   },
-   {
-    "name": "Division IA Women’s Saber",
-    "when": "Dec 12 3:00PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "women",
-    "age": "Senior",
-    "rating_limit": "Div1A",
-    "start": "2026-12-12 15:00"
-   },
-   {
-    "name": "Division IA Team Men’s Foil",
-    "when": "Dec 12 4:00PM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "men",
-    "age": "Senior",
-    "rating_limit": "Div1",
-    "start": "2026-12-12 16:00"
-   },
-   {
-    "name": "Division IA Team Women’s Epee",
-    "when": "Dec 12 4:00PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "women",
-    "age": "Senior",
-    "rating_limit": "Div1",
-    "start": "2026-12-12 16:00"
-   },
-   {
-    "name": "Division IA Team Men’s Saber",
-    "when": "Dec 12 4:00PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "men",
-    "age": "Senior",
-    "rating_limit": "Div1",
-    "start": "2026-12-12 16:00"
-   },
-   {
-    "name": "Cadet Men's Saber",
-    "when": "Dec 13 8:00AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "men",
-    "age": "Cadet",
-    "rating_limit": "Open",
-    "start": "2026-12-13 08:00"
-   },
-   {
-    "name": "Division IA Women’s Epee",
-    "when": "Dec 13 8:00AM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "women",
-    "age": "Senior",
-    "rating_limit": "Div1A",
-    "start": "2026-12-13 08:00"
-   },
-   {
-    "name": "Junior Women's Saber",
-    "when": "Dec 13 8:00AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "women",
-    "age": "Junior",
-    "rating_limit": "Open",
-    "start": "2026-12-13 08:00"
-   },
-   {
-    "name": "Junior Women's Foil",
-    "when": "Dec 13 8:00AM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "women",
-    "age": "Junior",
-    "rating_limit": "Open",
-    "start": "2026-12-13 08:00"
-   },
-   {
-    "name": "Junior Men's Epee",
-    "when": "Dec 13 8:00AM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "men",
-    "age": "Junior",
-    "rating_limit": "Open",
-    "start": "2026-12-13 08:00"
-   },
-   {
-    "name": "Junior Men's Foil",
-    "when": "Dec 13 8:00AM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "men",
-    "age": "Junior",
-    "rating_limit": "Open",
-    "start": "2026-12-13 08:00"
-   },
-   {
-    "name": "Parafencing Senior Men's Epee",
-    "when": "Dec 13 9:00AM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "men",
-    "age": "Senior",
-    "rating_limit": "Open",
-    "start": "2026-12-13 09:00"
-   },
-   {
-    "name": "Vet Combined Men's Foil",
-    "when": "Dec 13 10:00AM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "men",
-    "age": "VetCombined",
-    "rating_limit": "Open",
-    "start": "2026-12-13 10:00"
-   },
-   {
-    "name": "Y12 Women's Saber",
-    "when": "Dec 13 12:00PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "women",
-    "age": "Y12",
-    "rating_limit": "Open",
-    "start": "2026-12-13 12:00"
-   },
-   {
-    "name": "Y8 Women's Saber",
-    "when": "Dec 13 12:00PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "women",
-    "age": "Y8",
-    "rating_limit": "Open",
-    "start": "2026-12-13 12:00"
-   },
-   {
-    "name": "Y8 Men's Saber",
-    "when": "Dec 13 12:00PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "men",
-    "age": "Y8",
-    "rating_limit": "Open",
-    "start": "2026-12-13 12:00"
-   },
-   {
-    "name": "Parafencing Senior Women's Epee",
-    "when": "Dec 13 12:00PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "women",
-    "age": "Senior",
-    "rating_limit": "Open",
-    "start": "2026-12-13 12:00"
-   },
-   {
-    "name": "Division II Women’s Saber",
-    "when": "Dec 13 12:00PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "women",
-    "age": "Senior",
-    "rating_limit": "Div2",
-    "start": "2026-12-13 12:00"
-   },
-   {
-    "name": "Y12 Men's Foil",
-    "when": "Dec 13 1:00PM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "men",
-    "age": "Y12",
-    "rating_limit": "Open",
-    "start": "2026-12-13 13:00"
-   },
-   {
-    "name": "Cadet Women's Foil",
-    "when": "Dec 13 1:00PM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "women",
-    "age": "Cadet",
-    "rating_limit": "Open",
-    "start": "2026-12-13 13:00"
-   },
-   {
-    "name": "Y10 Women's Epee",
-    "when": "Dec 13 1:00PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "women",
-    "age": "Y10",
-    "rating_limit": "Open",
-    "start": "2026-12-13 13:00"
-   },
-   {
-    "name": "Y10 Men's Epee",
-    "when": "Dec 13 1:00PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "men",
-    "age": "Y10",
-    "rating_limit": "Open",
-    "start": "2026-12-13 13:00"
-   },
-   {
-    "name": "Cadet Women's Epee",
-    "when": "Dec 13 2:00PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "women",
-    "age": "Cadet",
-    "rating_limit": "Open",
-    "start": "2026-12-13 14:00"
-   },
-   {
-    "name": "Division II Men’s Foil",
-    "when": "Dec 13 2:00PM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "men",
-    "age": "Senior",
-    "rating_limit": "Div2",
-    "start": "2026-12-13 14:00"
-   },
-   {
-    "name": "Division IA Men’s Saber",
-    "when": "Dec 13 3:00PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "men",
-    "age": "Senior",
-    "rating_limit": "Div1A",
-    "start": "2026-12-13 15:00"
-   },
-   {
-    "name": "Division IA Team Women’s Saber",
-    "when": "Dec 13 3:00PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "women",
-    "age": "Senior",
-    "rating_limit": "Div1",
-    "start": "2026-12-13 15:00"
-   }
-  ],
-  "id": "ddec9d7d097c"
- },
- {
-  "source": "askfred",
-  "name": "The Rudolph Memorial Youth 3 Weapon Demo",
-  "address": "2340 Severn Ave, Metairie, LA 70001 US",
-  "venue": "Metairie, LA",
-  "start": "2026-12-19",
-  "end": "2026-12-19",
-  "distance": 498,
-  "url": "https://www.askfred.net/tournaments?name=The+Rudolph+Memorial+Youth+3+Weapon+Demo",
-  "register_url": "",
-  "whos_coming_url": "",
-  "registration_open": null,
-  "events": [
-   {
-    "name": "Unsanctioned Y12 Mixed Epee",
-    "when": "Dec 19 8:15AM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "mixed",
-    "age": "Y12",
-    "rating_limit": "Open",
-    "start": "2026-12-19 08:15"
-   },
-   {
-    "name": "Unsanctioned Y12 Mixed Foil",
-    "when": "Dec 19 8:30AM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "mixed",
-    "age": "Y12",
-    "rating_limit": "Open",
-    "start": "2026-12-19 08:30"
+    "start": ""
    },
    {
     "name": "Unsanctioned Y12 Mixed Saber",
-    "when": "Dec 19 11:00AM",
+    "when": "",
     "estimate": "",
     "weapon": "saber",
     "gender": "mixed",
     "age": "Y12",
     "rating_limit": "Open",
-    "start": "2026-12-19 11:00"
+    "start": ""
+   },
+   {
+    "name": "Unsanctioned Senior Mixed Saber",
+    "when": "",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Senior",
+    "rating_limit": "Open",
+    "start": ""
    }
-  ],
-  "id": "907307e47cfd"
+  ]
  },
  {
   "source": "askfred",
-  "name": "LA Div: Rodolph Memorial 3 weapon Open w/ U rated epee",
-  "address": "2340 Severn Ave, Metairie, LA 70001 US",
-  "venue": "Metairie, LA",
-  "start": "2026-12-19",
-  "end": "2026-12-19",
-  "distance": 498,
-  "url": "https://www.askfred.net/tournaments?name=LA+Div%3A+Rodolph+Memorial+3+weapon+Open+w%2F+U+rated+epee",
-  "register_url": "",
-  "whos_coming_url": "",
-  "registration_open": null,
-  "events": [
-   {
-    "name": "Senior Mixed Saber",
-    "when": "Dec 19 9:00AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
-    "age": "Senior",
-    "rating_limit": "Open",
-    "start": "2026-12-19 09:00"
-   },
-   {
-    "name": "Senior Mixed Foil",
-    "when": "Dec 19 9:45AM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "mixed",
-    "age": "Senior",
-    "rating_limit": "Open",
-    "start": "2026-12-19 09:45"
-   },
-   {
-    "name": "Senior Mixed Epee",
-    "when": "Dec 19 11:45AM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "mixed",
-    "age": "Senior",
-    "rating_limit": "Open",
-    "start": "2026-12-19 11:45"
-   },
-   {
-    "name": "Unrated Senior Mixed Epee",
-    "when": "Dec 19 1:15PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "mixed",
-    "age": "Senior",
-    "rating_limit": "Unrated",
-    "start": "2026-12-19 13:15"
-   }
-  ],
-  "id": "37ac3ab379c2"
- },
- {
-  "source": "askfred",
-  "name": "7th ANNUAL SWORD MASTER CUP \"Holiday Cheer\" 2026",
-  "address": "1915 S. Dean Rd., Orlando, Florida 32825 US",
-  "venue": "Orlando, Florida",
-  "start": "2026-12-19",
-  "end": "2026-12-20",
-  "distance": 114,
-  "url": "https://www.askfred.net/tournaments?name=7th+ANNUAL+SWORD+MASTER+CUP+%22Holiday+Cheer%22+2026",
-  "register_url": "",
-  "whos_coming_url": "",
-  "registration_open": null,
-  "events": [
-   {
-    "name": "Cadet Mixed Epee",
-    "when": "Dec 19 1:00PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "mixed",
-    "age": "Cadet",
-    "rating_limit": "Open",
-    "start": "2026-12-19 13:00"
-   },
-   {
-    "name": "Junior Mixed Epee",
-    "when": "Dec 19 3:00PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "mixed",
-    "age": "Junior",
-    "rating_limit": "Open",
-    "start": "2026-12-19 15:00"
-   },
-   {
-    "name": "Senior Mixed Epee",
-    "when": "Dec 19 5:00PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "mixed",
-    "age": "Senior",
-    "rating_limit": "Open",
-    "start": "2026-12-19 17:00"
-   },
-   {
-    "name": "Mixed Epee",
-    "when": "Dec 20 9:00AM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "mixed",
-    "age": "None",
-    "rating_limit": "Open",
-    "start": "2026-12-20 09:00"
-   },
-   {
-    "name": "Vet Combined Women's Epee",
-    "when": "Dec 20 9:00AM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "women",
-    "age": "VetCombined",
-    "rating_limit": "Open",
-    "start": "2026-12-20 09:00"
-   },
-   {
-    "name": "Vet Combined Men's Epee",
-    "when": "Dec 20 9:00AM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "men",
-    "age": "VetCombined",
-    "rating_limit": "Open",
-    "start": "2026-12-20 09:00"
-   },
-   {
-    "name": "Y8 Mixed Epee",
-    "when": "Dec 20 11:00AM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "mixed",
-    "age": "Y8",
-    "rating_limit": "Open",
-    "start": "2026-12-20 11:00"
-   },
-   {
-    "name": "Senior Mixed Saber",
-    "when": "Dec 20 11:00AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
-    "age": "Senior",
-    "rating_limit": "Open",
-    "start": "2026-12-20 11:00"
-   },
-   {
-    "name": "Y10 Mixed Epee",
-    "when": "Dec 20 1:00PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "mixed",
-    "age": "Y10",
-    "rating_limit": "Open",
-    "start": "2026-12-20 13:00"
-   },
-   {
-    "name": "Y12 Mixed Epee",
-    "when": "Dec 20 3:00PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "mixed",
-    "age": "Y12",
-    "rating_limit": "Open",
-    "start": "2026-12-20 15:00"
-   },
-   {
-    "name": "Y14 Mixed Epee",
-    "when": "Dec 20 5:00PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "mixed",
-    "age": "Y14",
-    "rating_limit": "Open",
-    "start": "2026-12-20 17:00"
-   }
-  ],
-  "id": "9a3f9474ee1a"
- },
- {
-  "source": "askfred",
-  "name": "UFA Road to \"A\" Ranking Unrated Tournament",
-  "address": "7141 N 9th Ave, Pensacola, FL 32504 US",
-  "venue": "Pensacola, FL",
-  "start": "2027-01-16",
-  "end": "2027-01-16",
-  "distance": 356,
-  "url": "https://www.askfred.net/tournaments?name=UFA+Road+to+%22A%22+Ranking+Unrated+Tournament",
-  "register_url": "",
-  "whos_coming_url": "",
-  "registration_open": null,
-  "events": [
-   {
-    "name": "Unsanctioned Unrated Senior Mixed Foil",
-    "when": "Jan 16 9:30AM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "mixed",
-    "age": "Senior",
-    "rating_limit": "Unrated",
-    "start": "2027-01-16 09:30"
-   },
-   {
-    "name": "Unsanctioned Y14 Mixed Epee",
-    "when": "Jan 16 9:30AM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "mixed",
-    "age": "Y14",
-    "rating_limit": "Open",
-    "start": "2027-01-16 09:30"
-   },
-   {
-    "name": "Unsanctioned Unrated Mixed Epee",
-    "when": "Jan 16 12:00PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "mixed",
-    "age": "None",
-    "rating_limit": "Unrated",
-    "start": "2027-01-16 12:00"
-   },
-   {
-    "name": "Unsanctioned Y14 Mixed Foil",
-    "when": "Jan 16 3:30PM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "mixed",
-    "age": "Y14",
-    "rating_limit": "Open",
-    "start": "2027-01-16 15:30"
-   },
-   {
-    "name": "Unsanctioned Unrated Senior Mixed Saber",
-    "when": "Jan 16 3:30PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
-    "age": "Senior",
-    "rating_limit": "Unrated",
-    "start": "2027-01-16 15:30"
-   }
-  ],
-  "id": "de766e17f1b9"
- },
- {
-  "source": "askfred",
-  "name": "ALLE Winter Saber Cup'27 (CDT- Mx, JNR- Mx, Senior Mx, E & Under senior Mx)",
-  "address": "5402 NW 36th Ave, Fort Lauderdale, FL 33309 US",
-  "venue": "Fort Lauderdale, FL",
-  "start": "2027-01-20",
-  "end": "2027-01-20",
-  "distance": 164,
-  "url": "https://www.askfred.net/tournaments?name=ALLE+Winter+Saber+Cup%2727+%28CDT-+Mx%2C+JNR-+Mx%2C+Senior+Mx%2C+E+%26+Under+senior+Mx%29",
-  "register_url": "",
-  "whos_coming_url": "",
-  "registration_open": null,
-  "events": [
-   {
-    "name": "Cadet Mixed Saber",
-    "when": "Jan 20 9:00AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
-    "age": "Cadet",
-    "rating_limit": "Open",
-    "start": "2027-01-20 09:00"
-   },
-   {
-    "name": "Junior Mixed Saber",
-    "when": "Jan 20 11:00AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
-    "age": "Junior",
-    "rating_limit": "Open",
-    "start": "2027-01-20 11:00"
-   },
-   {
-    "name": "Senior Mixed Saber",
-    "when": "Jan 20 1:00PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
-    "age": "Senior",
-    "rating_limit": "Open",
-    "start": "2027-01-20 13:00"
-   },
-   {
-    "name": "E & Under Senior Mixed Saber",
-    "when": "Jan 20 3:00PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
-    "age": "Senior",
-    "rating_limit": "EUnder",
-    "start": "2027-01-20 15:00"
-   }
-  ],
-  "id": "2314c9635dd2"
- },
- {
-  "source": "askfred",
+  "id": "3041587e-cabc-4c31-a054-6a9fefd56f20",
   "name": "Battle At The Beach 5",
-  "address": "13601 Normandy Boulevard, Jacksonville, Florida 32221 US",
-  "venue": "Jacksonville, Florida",
+  "address": "",
+  "venue": "",
   "start": "2027-01-29",
   "end": "2027-01-31",
-  "distance": 205,
-  "url": "https://www.askfred.net/tournaments?name=Battle+At+The+Beach+5",
-  "register_url": "",
-  "whos_coming_url": "",
-  "registration_open": null,
+  "distance": null,
+  "url": "https://www.askfred.net/tournaments/3041587e-cabc-4c31-a054-6a9fefd56f20",
+  "register_url": "https://member.usafencing.org/details/tournaments/12241",
+  "whos_coming_url": "https://www.askfred.net/tournaments/3041587e-cabc-4c31-a054-6a9fefd56f20/preregistrations",
+  "registration_open": true,
   "events": [
    {
-    "name": "Y12 Men's Foil",
-    "when": "Jan 29 8:00AM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "men",
-    "age": "Y12",
-    "rating_limit": "Open",
-    "start": "2027-01-29 08:00"
-   },
-   {
-    "name": "Y8 Women's Saber",
-    "when": "Jan 29 8:00AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "women",
-    "age": "Y8",
-    "rating_limit": "Open",
-    "start": "2027-01-29 08:00"
-   },
-   {
-    "name": "Y8 Women's Epee",
-    "when": "Jan 29 8:00AM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "women",
-    "age": "Y8",
-    "rating_limit": "Open",
-    "start": "2027-01-29 08:00"
-   },
-   {
-    "name": "Division III Men’s Foil",
-    "when": "Jan 29 8:00AM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "men",
-    "age": "Senior",
-    "rating_limit": "Div3",
-    "start": "2027-01-29 08:00"
-   },
-   {
-    "name": "Cadet Men's Saber",
-    "when": "Jan 29 8:30AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "men",
-    "age": "Cadet",
-    "rating_limit": "Open",
-    "start": "2027-01-29 08:30"
-   },
-   {
-    "name": "Division IA Women’s Foil",
-    "when": "Jan 29 12:00PM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "women",
-    "age": "Senior",
-    "rating_limit": "Div1A",
-    "start": "2027-01-29 12:00"
-   },
-   {
-    "name": "Cadet Women's Saber",
-    "when": "Jan 29 12:00PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "women",
-    "age": "Cadet",
-    "rating_limit": "Open",
-    "start": "2027-01-29 12:00"
-   },
-   {
-    "name": "Junior Men's Foil",
-    "when": "Jan 29 12:00PM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "men",
-    "age": "Junior",
-    "rating_limit": "Open",
-    "start": "2027-01-29 12:00"
-   },
-   {
-    "name": "Y8 Men's Epee",
-    "when": "Jan 29 12:00PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "men",
-    "age": "Y8",
-    "rating_limit": "Open",
-    "start": "2027-01-29 12:00"
-   },
-   {
-    "name": "Division III Women’s Epee",
-    "when": "Jan 29 12:00PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "women",
-    "age": "Senior",
-    "rating_limit": "Div3",
-    "start": "2027-01-29 12:00"
-   },
-   {
-    "name": "Y8 Men's Saber",
-    "when": "Jan 29 12:30PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "men",
-    "age": "Y8",
-    "rating_limit": "Open",
-    "start": "2027-01-29 12:30"
-   },
-   {
-    "name": "Y14 Men's Saber",
-    "when": "Jan 29 3:30PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "men",
-    "age": "Y14",
-    "rating_limit": "Open",
-    "start": "2027-01-29 15:30"
-   },
-   {
-    "name": "Division II Women’s Saber",
-    "when": "Jan 29 3:30PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "women",
-    "age": "Senior",
-    "rating_limit": "Div2",
-    "start": "2027-01-29 15:30"
-   },
-   {
-    "name": "Vet Combined Women's Epee",
-    "when": "Jan 29 4:00PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "women",
-    "age": "VetCombined",
-    "rating_limit": "Open",
-    "start": "2027-01-29 16:00"
-   },
-   {
-    "name": "Division II Men’s Foil",
-    "when": "Jan 29 4:00PM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "men",
-    "age": "Senior",
-    "rating_limit": "Div2",
-    "start": "2027-01-29 16:00"
-   },
-   {
-    "name": "Division II Men’s Epee",
-    "when": "Jan 29 4:00PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "men",
-    "age": "Senior",
-    "rating_limit": "Div2",
-    "start": "2027-01-29 16:00"
-   },
-   {
-    "name": "Y10 Women's Epee",
-    "when": "Jan 29 4:00PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "women",
-    "age": "Y10",
-    "rating_limit": "Open",
-    "start": "2027-01-29 16:00"
-   },
-   {
-    "name": "Y12 Women's Epee",
-    "when": "Jan 30 8:00AM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "women",
-    "age": "Y12",
-    "rating_limit": "Open",
-    "start": "2027-01-30 08:00"
-   },
-   {
-    "name": "Division IA Men’s Foil",
-    "when": "Jan 30 8:00AM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "men",
-    "age": "Senior",
-    "rating_limit": "Div1A",
-    "start": "2027-01-30 08:00"
-   },
-   {
-    "name": "Division II Women’s Epee",
-    "when": "Jan 30 8:00AM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "women",
-    "age": "Senior",
-    "rating_limit": "Div2",
-    "start": "2027-01-30 08:00"
-   },
-   {
-    "name": "Y14 Women's Foil",
-    "when": "Jan 30 8:00AM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "women",
-    "age": "Y14",
-    "rating_limit": "Open",
-    "start": "2027-01-30 08:00"
-   },
-   {
-    "name": "Junior Women's Epee",
-    "when": "Jan 30 8:00AM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "women",
-    "age": "Junior",
-    "rating_limit": "Open",
-    "start": "2027-01-30 08:00"
-   },
-   {
-    "name": "Parafencing Senior Women's Saber",
-    "when": "Jan 30 8:00AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "women",
-    "age": "Senior",
-    "rating_limit": "Open",
-    "start": "2027-01-30 08:00"
-   },
-   {
-    "name": "Y12 Men's Epee",
-    "when": "Jan 30 8:00AM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "men",
-    "age": "Y12",
-    "rating_limit": "Open",
-    "start": "2027-01-30 08:00"
-   },
-   {
-    "name": "Y8 Men's Foil",
-    "when": "Jan 30 8:00AM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "men",
-    "age": "Y8",
-    "rating_limit": "Open",
-    "start": "2027-01-30 08:00"
-   },
-   {
-    "name": "Y10 Women's Saber",
-    "when": "Jan 30 8:30AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "women",
-    "age": "Y10",
-    "rating_limit": "Open",
-    "start": "2027-01-30 08:30"
-   },
-   {
-    "name": "Division II Men’s Saber",
-    "when": "Jan 30 8:30AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "men",
-    "age": "Senior",
-    "rating_limit": "Div2",
-    "start": "2027-01-30 08:30"
-   },
-   {
-    "name": "Y10 Men's Epee",
-    "when": "Jan 30 12:00PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "men",
-    "age": "Y10",
-    "rating_limit": "Open",
-    "start": "2027-01-30 12:00"
-   },
-   {
-    "name": "Cadet Women's Foil",
-    "when": "Jan 30 12:00PM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "women",
-    "age": "Cadet",
-    "rating_limit": "Open",
-    "start": "2027-01-30 12:00"
-   },
-   {
     "name": "Vet Combined Women's Foil",
-    "when": "Jan 30 12:00PM",
+    "when": "",
     "estimate": "",
     "weapon": "foil",
     "gender": "women",
     "age": "VetCombined",
     "rating_limit": "Open",
-    "start": "2027-01-30 12:00"
-   },
-   {
-    "name": "Y14 Men's Foil",
-    "when": "Jan 30 12:00PM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "men",
-    "age": "Y14",
-    "rating_limit": "Open",
-    "start": "2027-01-30 12:00"
-   },
-   {
-    "name": "Junior Men's Epee",
-    "when": "Jan 30 12:00PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "men",
-    "age": "Junior",
-    "rating_limit": "Open",
-    "start": "2027-01-30 12:00"
-   },
-   {
-    "name": "Junior Women's Saber",
-    "when": "Jan 30 12:30PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "women",
-    "age": "Junior",
-    "rating_limit": "Open",
-    "start": "2027-01-30 12:30"
+    "start": ""
    },
    {
     "name": "Junior Men's Saber",
-    "when": "Jan 30 12:30PM",
+    "when": "",
     "estimate": "",
     "weapon": "saber",
     "gender": "men",
     "age": "Junior",
     "rating_limit": "Open",
-    "start": "2027-01-30 12:30"
-   },
-   {
-    "name": "Y12 Men's Saber",
-    "when": "Jan 30 12:30PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "men",
-    "age": "Y12",
-    "rating_limit": "Open",
-    "start": "2027-01-30 12:30"
-   },
-   {
-    "name": "Parafencing Senior Women's Epee",
-    "when": "Jan 30 12:30PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "women",
-    "age": "Senior",
-    "rating_limit": "Open",
-    "start": "2027-01-30 12:30"
-   },
-   {
-    "name": "Vet Combined Men's Foil",
-    "when": "Jan 30 4:00PM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "men",
-    "age": "VetCombined",
-    "rating_limit": "Open",
-    "start": "2027-01-30 16:00"
-   },
-   {
-    "name": "Cadet Men's Foil",
-    "when": "Jan 30 4:00PM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "men",
-    "age": "Cadet",
-    "rating_limit": "Open",
-    "start": "2027-01-30 16:00"
-   },
-   {
-    "name": "Y14 Women's Saber",
-    "when": "Jan 30 4:00PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "women",
-    "age": "Y14",
-    "rating_limit": "Open",
-    "start": "2027-01-30 16:00"
-   },
-   {
-    "name": "Vet Combined Women's Saber",
-    "when": "Jan 30 4:00PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "women",
-    "age": "VetCombined",
-    "rating_limit": "Open",
-    "start": "2027-01-30 16:00"
-   },
-   {
-    "name": "Division III Men’s Saber",
-    "when": "Jan 30 4:00PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "men",
-    "age": "Senior",
-    "rating_limit": "Div3",
-    "start": "2027-01-30 16:00"
-   },
-   {
-    "name": "Cadet Women's Epee",
-    "when": "Jan 30 4:00PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "women",
-    "age": "Cadet",
-    "rating_limit": "Open",
-    "start": "2027-01-30 16:00"
-   },
-   {
-    "name": "Y10 Women's Foil",
-    "when": "Jan 30 4:00PM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "women",
-    "age": "Y10",
-    "rating_limit": "Open",
-    "start": "2027-01-30 16:00"
-   },
-   {
-    "name": "Parafencing Senior Women's Foil",
-    "when": "Jan 30 4:00PM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "women",
-    "age": "Senior",
-    "rating_limit": "Open",
-    "start": "2027-01-30 16:00"
-   },
-   {
-    "name": "Division IA Men’s Epee",
-    "when": "Jan 30 4:00PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "men",
-    "age": "Senior",
-    "rating_limit": "Div1A",
-    "start": "2027-01-30 16:00"
-   },
-   {
-    "name": "Vet Combined Men's Epee",
-    "when": "Jan 31 8:00AM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "men",
-    "age": "VetCombined",
-    "rating_limit": "Open",
-    "start": "2027-01-31 08:00"
-   },
-   {
-    "name": "Y12 Women's Saber",
-    "when": "Jan 31 8:00AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "women",
-    "age": "Y12",
-    "rating_limit": "Open",
-    "start": "2027-01-31 08:00"
-   },
-   {
-    "name": "Division III Women’s Foil",
-    "when": "Jan 31 8:00AM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "women",
-    "age": "Senior",
-    "rating_limit": "Div3",
-    "start": "2027-01-31 08:00"
-   },
-   {
-    "name": "Parafencing Senior Men's Saber",
-    "when": "Jan 31 8:00AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "men",
-    "age": "Senior",
-    "rating_limit": "Open",
-    "start": "2027-01-31 08:00"
-   },
-   {
-    "name": "Y10 Men's Foil",
-    "when": "Jan 31 8:00AM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "men",
-    "age": "Y10",
-    "rating_limit": "Open",
-    "start": "2027-01-31 08:00"
-   },
-   {
-    "name": "Y14 Women's Epee",
-    "when": "Jan 31 8:00AM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "women",
-    "age": "Y14",
-    "rating_limit": "Open",
-    "start": "2027-01-31 08:00"
-   },
-   {
-    "name": "Division IA Men’s Saber",
-    "when": "Jan 31 8:00AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "men",
-    "age": "Senior",
-    "rating_limit": "Div1A",
-    "start": "2027-01-31 08:00"
-   },
-   {
-    "name": "Parafencing Senior Men's Epee",
-    "when": "Jan 31 12:00PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "men",
-    "age": "Senior",
-    "rating_limit": "Open",
-    "start": "2027-01-31 12:00"
-   },
-   {
-    "name": "Y14 Men's Epee",
-    "when": "Jan 31 12:00PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "men",
-    "age": "Y14",
-    "rating_limit": "Open",
-    "start": "2027-01-31 12:00"
-   },
-   {
-    "name": "Junior Women's Foil",
-    "when": "Jan 31 12:00PM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "women",
-    "age": "Junior",
-    "rating_limit": "Open",
-    "start": "2027-01-31 12:00"
-   },
-   {
-    "name": "Division III Women’s Saber",
-    "when": "Jan 31 12:00PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "women",
-    "age": "Senior",
-    "rating_limit": "Div3",
-    "start": "2027-01-31 12:00"
-   },
-   {
-    "name": "Division III Men’s Epee",
-    "when": "Jan 31 12:00PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "men",
-    "age": "Senior",
-    "rating_limit": "Div3",
-    "start": "2027-01-31 12:00"
-   },
-   {
-    "name": "Y8 Women's Foil",
-    "when": "Jan 31 12:00PM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "women",
-    "age": "Y8",
-    "rating_limit": "Open",
-    "start": "2027-01-31 12:00"
-   },
-   {
-    "name": "Y10 Men's Saber",
-    "when": "Jan 31 12:00PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "men",
-    "age": "Y10",
-    "rating_limit": "Open",
-    "start": "2027-01-31 12:00"
-   },
-   {
-    "name": "Cadet Men's Epee",
-    "when": "Jan 31 4:00PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "men",
-    "age": "Cadet",
-    "rating_limit": "Open",
-    "start": "2027-01-31 16:00"
-   },
-   {
-    "name": "Vet Combined Men's Saber",
-    "when": "Jan 31 4:00PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "men",
-    "age": "VetCombined",
-    "rating_limit": "Open",
-    "start": "2027-01-31 16:00"
+    "start": ""
    },
    {
     "name": "Division II Women’s Foil",
-    "when": "Jan 31 4:00PM",
+    "when": "",
     "estimate": "",
     "weapon": "foil",
     "gender": "women",
     "age": "Senior",
     "rating_limit": "Div2",
-    "start": "2027-01-31 16:00"
+    "start": ""
    },
    {
-    "name": "Parafencing Senior Men's Foil",
-    "when": "Jan 31 4:00PM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "men",
-    "age": "Senior",
-    "rating_limit": "Open",
-    "start": "2027-01-31 16:00"
-   },
-   {
-    "name": "Division IA Women’s Saber",
-    "when": "Jan 31 4:00PM",
+    "name": "Parafencing Senior Women's Saber",
+    "when": "",
     "estimate": "",
     "weapon": "saber",
     "gender": "women",
     "age": "Senior",
-    "rating_limit": "Div1A",
-    "start": "2027-01-31 16:00"
+    "rating_limit": "Open",
+    "start": ""
    },
    {
-    "name": "Division IA Women’s Epee",
-    "when": "Jan 31 4:00PM",
+    "name": "Division III Women’s Epee",
+    "when": "",
     "estimate": "",
     "weapon": "epee",
     "gender": "women",
     "age": "Senior",
-    "rating_limit": "Div1A",
-    "start": "2027-01-31 16:00"
-   },
-   {
-    "name": "Y12 Women's Foil",
-    "when": "Jan 31 4:00PM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "women",
-    "age": "Y12",
-    "rating_limit": "Open",
-    "start": "2027-01-31 16:00"
-   }
-  ],
-  "id": "36ae60fdd918"
- },
- {
-  "source": "askfred",
-  "name": "SIFA Championships 2027 (College only)",
-  "address": "3700 Atlanta Hwy, Athens, GA 30606 US",
-  "venue": "Athens, GA",
-  "start": "2027-01-30",
-  "end": "2027-01-31",
-  "distance": 460,
-  "url": "https://www.askfred.net/tournaments?name=SIFA+Championships+2027+%28College+only%29",
-  "register_url": "",
-  "whos_coming_url": "",
-  "registration_open": null,
-  "events": [
-   {
-    "name": "Unsanctioned Men's Epee Team",
-    "when": "Jan 30 6:00AM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "men",
-    "age": "None",
-    "rating_limit": "Open",
-    "start": "2027-01-30 06:00"
-   },
-   {
-    "name": "Unsanctioned Women's Foil Team",
-    "when": "Jan 30 6:00AM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "women",
-    "age": "None",
-    "rating_limit": "Open",
-    "start": "2027-01-30 06:00"
-   },
-   {
-    "name": "Unsanctioned Men's Epee",
-    "when": "Jan 30 6:00AM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "men",
-    "age": "None",
-    "rating_limit": "Open",
-    "start": "2027-01-30 06:00"
-   },
-   {
-    "name": "Unsanctioned Men's Saber Team",
-    "when": "Jan 30 6:00AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "men",
-    "age": "None",
-    "rating_limit": "Open",
-    "start": "2027-01-30 06:00"
-   },
-   {
-    "name": "Unsanctioned Men's Saber",
-    "when": "Jan 30 6:00AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "men",
-    "age": "None",
-    "rating_limit": "Open",
-    "start": "2027-01-30 06:00"
-   },
-   {
-    "name": "Unsanctioned Women's Foil",
-    "when": "Jan 30 6:00AM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "women",
-    "age": "None",
-    "rating_limit": "Open",
-    "start": "2027-01-30 06:00"
-   },
-   {
-    "name": "Unsanctioned Men's Foil",
-    "when": "Jan 31 6:00AM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "men",
-    "age": "None",
-    "rating_limit": "Open",
-    "start": "2027-01-31 06:00"
-   },
-   {
-    "name": "Unsanctioned Women's Saber",
-    "when": "Jan 31 6:00AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "women",
-    "age": "None",
-    "rating_limit": "Open",
-    "start": "2027-01-31 06:00"
-   },
-   {
-    "name": "Unsanctioned Men's Foil Team",
-    "when": "Jan 31 6:00AM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "men",
-    "age": "None",
-    "rating_limit": "Open",
-    "start": "2027-01-31 06:00"
-   },
-   {
-    "name": "Unsanctioned Women's Saber Team",
-    "when": "Jan 31 6:00AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "women",
-    "age": "None",
-    "rating_limit": "Open",
-    "start": "2027-01-31 06:00"
-   },
-   {
-    "name": "Unsanctioned Women's Epee Team",
-    "when": "Jan 31 6:00AM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "women",
-    "age": "None",
-    "rating_limit": "Open",
-    "start": "2027-01-31 06:00"
-   },
-   {
-    "name": "Unsanctioned Women's Epee",
-    "when": "Jan 31 6:00AM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "women",
-    "age": "None",
-    "rating_limit": "Open",
-    "start": "2027-01-31 06:00"
-   }
-  ],
-  "id": "4041a1e64288"
- },
- {
-  "source": "askfred",
-  "name": "USF Green and Gold RYC",
-  "address": "12301 USF Genshaft Drive, Tampa, Florida 33620 US",
-  "venue": "Tampa, Florida",
-  "start": "2027-02-06",
-  "end": "2027-02-07",
-  "distance": 51,
-  "url": "https://www.askfred.net/tournaments?name=USF+Green+and+Gold+RYC",
-  "register_url": "",
-  "whos_coming_url": "",
-  "registration_open": null,
-  "events": [
-   {
-    "name": "Y14 Men's Epee",
-    "when": "Feb 6 8:30AM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "men",
-    "age": "Y14",
-    "rating_limit": "Open",
-    "start": "2027-02-06 08:30"
-   },
-   {
-    "name": "Y14 Men's Saber",
-    "when": "Feb 6 8:30AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "men",
-    "age": "Y14",
-    "rating_limit": "Open",
-    "start": "2027-02-06 08:30"
-   },
-   {
-    "name": "Y12 Men's Foil",
-    "when": "Feb 6 8:30AM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "men",
-    "age": "Y12",
-    "rating_limit": "Open",
-    "start": "2027-02-06 08:30"
-   },
-   {
-    "name": "Y10 Women's Epee",
-    "when": "Feb 6 8:30AM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "women",
-    "age": "Y10",
-    "rating_limit": "Open",
-    "start": "2027-02-06 08:30"
-   },
-   {
-    "name": "Y10 Women's Saber",
-    "when": "Feb 6 11:00AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "women",
-    "age": "Y10",
-    "rating_limit": "Open",
-    "start": "2027-02-06 11:00"
+    "rating_limit": "Div3",
+    "start": ""
    },
    {
     "name": "Y8 Women's Foil",
-    "when": "Feb 6 12:00PM",
+    "when": "",
     "estimate": "",
     "weapon": "foil",
     "gender": "women",
     "age": "Y8",
     "rating_limit": "Open",
-    "start": "2027-02-06 12:00"
+    "start": ""
    },
    {
-    "name": "Y8 Men's Foil",
-    "when": "Feb 6 12:00PM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "men",
-    "age": "Y8",
-    "rating_limit": "Open",
-    "start": "2027-02-06 12:00"
-   },
-   {
-    "name": "Y10 Men's Saber",
-    "when": "Feb 6 1:00PM",
+    "name": "Vet Combined Women's Saber",
+    "when": "",
     "estimate": "",
     "weapon": "saber",
-    "gender": "men",
-    "age": "Y10",
-    "rating_limit": "Open",
-    "start": "2027-02-06 13:00"
-   },
-   {
-    "name": "Y14 Women's Epee",
-    "when": "Feb 6 1:30PM",
-    "estimate": "",
-    "weapon": "epee",
     "gender": "women",
-    "age": "Y14",
+    "age": "VetCombined",
     "rating_limit": "Open",
-    "start": "2027-02-06 13:30"
-   },
-   {
-    "name": "Y12 Women's Foil",
-    "when": "Feb 6 1:30PM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "women",
-    "age": "Y12",
-    "rating_limit": "Open",
-    "start": "2027-02-06 13:30"
+    "start": ""
    },
    {
     "name": "Y10 Men's Epee",
-    "when": "Feb 6 1:30PM",
+    "when": "",
     "estimate": "",
     "weapon": "epee",
     "gender": "men",
     "age": "Y10",
     "rating_limit": "Open",
-    "start": "2027-02-06 13:30"
+    "start": ""
    },
    {
-    "name": "Y14 Women's Saber",
-    "when": "Feb 6 3:30PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "women",
-    "age": "Y14",
-    "rating_limit": "Open",
-    "start": "2027-02-06 15:30"
-   },
-   {
-    "name": "Y10 Men's Foil",
-    "when": "Feb 7 8:30AM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "men",
-    "age": "Y10",
-    "rating_limit": "Open",
-    "start": "2027-02-07 08:30"
-   },
-   {
-    "name": "Y8 Women's Epee",
-    "when": "Feb 7 8:30AM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "women",
-    "age": "Y8",
-    "rating_limit": "Open",
-    "start": "2027-02-07 08:30"
-   },
-   {
-    "name": "Y12 Men's Saber",
-    "when": "Feb 7 8:30AM",
+    "name": "Division II Men’s Saber",
+    "when": "",
     "estimate": "",
     "weapon": "saber",
     "gender": "men",
-    "age": "Y12",
-    "rating_limit": "Open",
-    "start": "2027-02-07 08:30"
+    "age": "Senior",
+    "rating_limit": "Div2",
+    "start": ""
    },
    {
-    "name": "Y12 Men's Epee",
-    "when": "Feb 7 8:30AM",
+    "name": "Junior Men's Epee",
+    "when": "",
     "estimate": "",
     "weapon": "epee",
     "gender": "men",
-    "age": "Y12",
+    "age": "Junior",
     "rating_limit": "Open",
-    "start": "2027-02-07 08:30"
+    "start": ""
    },
    {
-    "name": "Y14 Women's Foil",
-    "when": "Feb 7 8:30AM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "women",
-    "age": "Y14",
-    "rating_limit": "Open",
-    "start": "2027-02-07 08:30"
-   },
-   {
-    "name": "Y12 Women's Saber",
-    "when": "Feb 7 11:00AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "women",
-    "age": "Y12",
-    "rating_limit": "Open",
-    "start": "2027-02-07 11:00"
-   },
-   {
-    "name": "Y14 Men's Foil",
-    "when": "Feb 7 1:30PM",
+    "name": "Junior Men's Foil",
+    "when": "",
     "estimate": "",
     "weapon": "foil",
     "gender": "men",
+    "age": "Junior",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y14 Women's Epee",
+    "when": "",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "women",
     "age": "Y14",
     "rating_limit": "Open",
-    "start": "2027-02-07 13:30"
+    "start": ""
+   },
+   {
+    "name": "Cadet Men's Foil",
+    "when": "",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "men",
+    "age": "Cadet",
+    "rating_limit": "Open",
+    "start": ""
    },
    {
     "name": "Y10 Women's Foil",
-    "when": "Feb 7 1:30PM",
+    "when": "",
     "estimate": "",
     "weapon": "foil",
     "gender": "women",
     "age": "Y10",
     "rating_limit": "Open",
-    "start": "2027-02-07 13:30"
-   },
-   {
-    "name": "Y12 Women's Epee",
-    "when": "Feb 7 1:30PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "women",
-    "age": "Y12",
-    "rating_limit": "Open",
-    "start": "2027-02-07 13:30"
+    "start": ""
    },
    {
     "name": "Y8 Men's Epee",
-    "when": "Feb 7 1:30PM",
+    "when": "",
     "estimate": "",
     "weapon": "epee",
     "gender": "men",
     "age": "Y8",
     "rating_limit": "Open",
-    "start": "2027-02-07 13:30"
+    "start": ""
    },
    {
-    "name": "Y8 Men's Saber",
-    "when": "Feb 7 2:00PM",
+    "name": "Y10 Women's Saber",
+    "when": "",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "women",
+    "age": "Y10",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Division III Women’s Foil",
+    "when": "",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "women",
+    "age": "Senior",
+    "rating_limit": "Div3",
+    "start": ""
+   },
+   {
+    "name": "Vet Combined Men's Saber",
+    "when": "",
     "estimate": "",
     "weapon": "saber",
     "gender": "men",
-    "age": "Y8",
+    "age": "VetCombined",
     "rating_limit": "Open",
-    "start": "2027-02-07 14:00"
+    "start": ""
+   },
+   {
+    "name": "Cadet Men's Epee",
+    "when": "",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "men",
+    "age": "Cadet",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y14 Women's Foil",
+    "when": "",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "women",
+    "age": "Y14",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Division II Men’s Foil",
+    "when": "",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "men",
+    "age": "Senior",
+    "rating_limit": "Div2",
+    "start": ""
+   },
+   {
+    "name": "Vet Combined Women's Epee",
+    "when": "",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "women",
+    "age": "VetCombined",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Junior Women's Epee",
+    "when": "",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "women",
+    "age": "Junior",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y12 Men's Foil",
+    "when": "",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "men",
+    "age": "Y12",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Cadet Men's Saber",
+    "when": "",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "men",
+    "age": "Cadet",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y10 Women's Epee",
+    "when": "",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "women",
+    "age": "Y10",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Division IA Men’s Foil",
+    "when": "",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "men",
+    "age": "Senior",
+    "rating_limit": "Div1A",
+    "start": ""
+   },
+   {
+    "name": "Vet Combined Men's Epee",
+    "when": "",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "men",
+    "age": "VetCombined",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Parafencing Senior Women's Epee",
+    "when": "",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "women",
+    "age": "Senior",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Parafencing Senior Men's Foil",
+    "when": "",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "men",
+    "age": "Senior",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y14 Men's Saber",
+    "when": "",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "men",
+    "age": "Y14",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Cadet Women's Foil",
+    "when": "",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "women",
+    "age": "Cadet",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Junior Women's Saber",
+    "when": "",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "women",
+    "age": "Junior",
+    "rating_limit": "Open",
+    "start": ""
    },
    {
     "name": "Y8 Women's Saber",
-    "when": "Feb 7 2:00PM",
+    "when": "",
     "estimate": "",
     "weapon": "saber",
     "gender": "women",
     "age": "Y8",
     "rating_limit": "Open",
-    "start": "2027-02-07 14:00"
-   }
-  ],
-  "id": "9f027c7dce5d"
- },
- {
-  "source": "askfred",
-  "name": "8th Annual Connor Porter Memorial Tournament (3 Weapons)",
-  "address": "520 S Clara Ave, Deland, FL 32720",
-  "venue": "Deland, FL",
-  "start": "2027-02-20",
-  "end": "2027-02-21",
-  "distance": 138,
-  "url": "https://www.askfred.net/tournaments?name=8th+Annual+Connor+Porter+Memorial+Tournament+%283+Weapons%29",
-  "register_url": "",
-  "whos_coming_url": "",
-  "registration_open": null,
-  "events": [
+    "start": ""
+   },
    {
-    "name": "Senior Mixed Foil",
-    "when": "Feb 20 9:00AM",
+    "name": "Division IA Women’s Foil",
+    "when": "",
     "estimate": "",
     "weapon": "foil",
-    "gender": "mixed",
+    "gender": "women",
     "age": "Senior",
-    "rating_limit": "Open",
-    "start": "2027-02-20 09:00"
+    "rating_limit": "Div1A",
+    "start": ""
    },
    {
-    "name": "Y10 Mixed Foil",
-    "when": "Feb 20 9:00AM",
+    "name": "Division II Women’s Epee",
+    "when": "",
     "estimate": "",
-    "weapon": "foil",
-    "gender": "mixed",
-    "age": "Y10",
-    "rating_limit": "Open",
-    "start": "2027-02-20 09:00"
-   },
-   {
-    "name": "Y14 Mixed Foil",
-    "when": "Feb 20 9:00AM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "mixed",
-    "age": "Y14",
-    "rating_limit": "Open",
-    "start": "2027-02-20 09:00"
-   },
-   {
-    "name": "C & Under (Div 2) Senior Mixed Foil",
-    "when": "Feb 20 1:00PM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "mixed",
+    "weapon": "epee",
+    "gender": "women",
     "age": "Senior",
     "rating_limit": "Div2",
-    "start": "2027-02-20 13:00"
+    "start": ""
    },
    {
-    "name": "Y12 Mixed Foil",
-    "when": "Feb 20 1:00PM",
+    "name": "Y12 Women's Saber",
+    "when": "",
     "estimate": "",
-    "weapon": "foil",
-    "gender": "mixed",
+    "weapon": "saber",
+    "gender": "women",
     "age": "Y12",
     "rating_limit": "Open",
-    "start": "2027-02-20 13:00"
+    "start": ""
    },
    {
-    "name": "Senior Mixed Saber",
-    "when": "Feb 21 9:00AM",
+    "name": "Y8 Men's Foil",
+    "when": "",
     "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
-    "age": "Senior",
-    "rating_limit": "Open",
-    "start": "2027-02-21 09:00"
-   },
-   {
-    "name": "Senior Mixed Epee",
-    "when": "Feb 21 9:00AM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "mixed",
-    "age": "Senior",
-    "rating_limit": "Open",
-    "start": "2027-02-21 09:00"
-   },
-   {
-    "name": "Y12 Mixed Epee",
-    "when": "Feb 21 9:00AM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "mixed",
-    "age": "Y12",
-    "rating_limit": "Open",
-    "start": "2027-02-21 09:00"
-   },
-   {
-    "name": "Y14 Mixed Epee",
-    "when": "Feb 21 1:00PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "mixed",
-    "age": "Y14",
-    "rating_limit": "Open",
-    "start": "2027-02-21 13:00"
-   },
-   {
-    "name": "C & Under (Div 2) Senior Mixed Epee",
-    "when": "Feb 21 1:00PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "mixed",
-    "age": "Senior",
-    "rating_limit": "Div2",
-    "start": "2027-02-21 13:00"
-   },
-   {
-    "name": "C & Under (Div 2) Senior Mixed Saber",
-    "when": "Feb 21 1:00PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
-    "age": "Senior",
-    "rating_limit": "Div2",
-    "start": "2027-02-21 13:00"
-   }
-  ],
-  "id": "13ddfc6877e7"
- },
- {
-  "source": "askfred",
-  "name": "ALLE Winter Saber Cup'27 (Y-8 Mx, Y-10 Mx, Y-12 Mx, Y-14 Mx)",
-  "address": "5402 NW 36th Ave, Fort Lauderdale, FL 33309 US",
-  "venue": "Fort Lauderdale, FL",
-  "start": "2027-02-21",
-  "end": "2027-02-21",
-  "distance": 164,
-  "url": "https://www.askfred.net/tournaments?name=ALLE+Winter+Saber+Cup%2727+%28Y-8+Mx%2C+Y-10+Mx%2C+Y-12+Mx%2C+Y-14+Mx%29",
-  "register_url": "",
-  "whos_coming_url": "",
-  "registration_open": null,
-  "events": [
-   {
-    "name": "Y8 Mixed Saber",
-    "when": "Feb 21 9:00AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
+    "weapon": "foil",
+    "gender": "men",
     "age": "Y8",
     "rating_limit": "Open",
-    "start": "2027-02-21 09:00"
+    "start": ""
    },
    {
-    "name": "Y10 Mixed Saber",
-    "when": "Feb 21 11:00AM",
+    "name": "Y12 Women's Foil",
+    "when": "",
     "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
-    "age": "Y10",
-    "rating_limit": "Open",
-    "start": "2027-02-21 11:00"
-   },
-   {
-    "name": "Y12 Mixed Saber",
-    "when": "Feb 21 1:00PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
+    "weapon": "foil",
+    "gender": "women",
     "age": "Y12",
     "rating_limit": "Open",
-    "start": "2027-02-21 13:00"
+    "start": ""
    },
    {
-    "name": "Y14 Mixed Saber",
-    "when": "Feb 21 3:00PM",
+    "name": "Y12 Men's Saber",
+    "when": "",
     "estimate": "",
     "weapon": "saber",
-    "gender": "mixed",
-    "age": "Y14",
-    "rating_limit": "Open",
-    "start": "2027-02-21 15:00"
-   }
-  ],
-  "id": "e8224e6d922f"
- },
- {
-  "source": "askfred",
-  "name": "ALLE Spring Saber Cup'27 (CDT- Mx, JNR- Mx, Senior Mx, E & Under senior Mx)",
-  "address": "5402 NW 36th Ave, Fort Lauderdale, FL 33309 US",
-  "venue": "Fort Lauderdale, FL",
-  "start": "2027-03-14",
-  "end": "2027-03-14",
-  "distance": 164,
-  "url": "https://www.askfred.net/tournaments?name=ALLE+Spring+Saber+Cup%2727+%28CDT-+Mx%2C+JNR-+Mx%2C+Senior+Mx%2C+E+%26+Under+senior+Mx%29",
-  "register_url": "",
-  "whos_coming_url": "",
-  "registration_open": null,
-  "events": [
-   {
-    "name": "Cadet Mixed Saber",
-    "when": "Mar 14 9:00AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
-    "age": "Cadet",
-    "rating_limit": "Open",
-    "start": "2027-03-14 09:00"
-   },
-   {
-    "name": "Junior Mixed Saber",
-    "when": "Mar 14 11:00AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
-    "age": "Junior",
-    "rating_limit": "Open",
-    "start": "2027-03-14 11:00"
-   },
-   {
-    "name": "Senior Mixed Saber",
-    "when": "Mar 14 1:00PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
-    "age": "Senior",
-    "rating_limit": "Open",
-    "start": "2027-03-14 13:00"
-   },
-   {
-    "name": "E & Under Senior Mixed Saber",
-    "when": "Mar 14 3:00PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
-    "age": "Senior",
-    "rating_limit": "EUnder",
-    "start": "2027-03-14 15:00"
-   }
-  ],
-  "id": "2b5408f2a73c"
- },
- {
-  "source": "askfred",
-  "name": "Deland Open 2027",
-  "address": "520 S Clara Ave, Deland, FL 32720",
-  "venue": "Deland, FL",
-  "start": "2027-03-27",
-  "end": "2027-03-28",
-  "distance": 138,
-  "url": "https://www.askfred.net/tournaments?name=Deland+Open+2027",
-  "register_url": "",
-  "whos_coming_url": "",
-  "registration_open": null,
-  "events": [
-   {
-    "name": "Y10 Mixed Foil",
-    "when": "Mar 27 9:00AM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "mixed",
-    "age": "Y10",
-    "rating_limit": "Open",
-    "start": "2027-03-27 09:00"
-   },
-   {
-    "name": "Y14 Mixed Foil",
-    "when": "Mar 27 9:00AM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "mixed",
-    "age": "Y14",
-    "rating_limit": "Open",
-    "start": "2027-03-27 09:00"
-   },
-   {
-    "name": "Senior Mixed Foil",
-    "when": "Mar 27 9:00AM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "mixed",
-    "age": "Senior",
-    "rating_limit": "Open",
-    "start": "2027-03-27 09:00"
-   },
-   {
-    "name": "Y12 Mixed Foil",
-    "when": "Mar 27 1:00PM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "mixed",
+    "gender": "men",
     "age": "Y12",
     "rating_limit": "Open",
-    "start": "2027-03-27 13:00"
+    "start": ""
    },
    {
-    "name": "C & Under (Div 2) Senior Mixed Foil",
-    "when": "Mar 27 1:00PM",
+    "name": "Division III Men’s Foil",
+    "when": "",
     "estimate": "",
     "weapon": "foil",
-    "gender": "mixed",
+    "gender": "men",
     "age": "Senior",
-    "rating_limit": "Div2",
-    "start": "2027-03-27 13:00"
+    "rating_limit": "Div3",
+    "start": ""
    },
    {
-    "name": "Senior Mixed Epee",
-    "when": "Mar 28 9:00AM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "mixed",
-    "age": "Senior",
-    "rating_limit": "Open",
-    "start": "2027-03-28 09:00"
-   },
-   {
-    "name": "Senior Mixed Saber",
-    "when": "Mar 28 9:00AM",
+    "name": "Y8 Men's Saber",
+    "when": "",
     "estimate": "",
     "weapon": "saber",
-    "gender": "mixed",
-    "age": "Senior",
-    "rating_limit": "Open",
-    "start": "2027-03-28 09:00"
-   },
-   {
-    "name": "C & Under (Div 2) Senior Mixed Epee",
-    "when": "Mar 28 1:00PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "mixed",
-    "age": "Senior",
-    "rating_limit": "Div2",
-    "start": "2027-03-28 13:00"
-   },
-   {
-    "name": "C & Under (Div 2) Senior Mixed Saber",
-    "when": "Mar 28 1:00PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
-    "age": "Senior",
-    "rating_limit": "Div2",
-    "start": "2027-03-28 13:00"
-   }
-  ],
-  "id": "9f4c9ecccaa3"
- },
- {
-  "source": "askfred",
-  "name": "Spring Fling",
-  "address": "464b Greene St, Augusta, GA 30901 US",
-  "venue": "Augusta, GA",
-  "start": "2027-04-17",
-  "end": "2027-04-18",
-  "distance": 425,
-  "url": "https://www.askfred.net/tournaments?name=Spring+Fling",
-  "register_url": "",
-  "whos_coming_url": "",
-  "registration_open": null,
-  "events": [
-   {
-    "name": "E & Under Mixed Foil",
-    "when": "Apr 17 9:00AM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "mixed",
-    "age": "None",
-    "rating_limit": "EUnder",
-    "start": "2027-04-17 09:00"
-   },
-   {
-    "name": "Mixed Saber",
-    "when": "Apr 17 10:00AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
-    "age": "None",
-    "rating_limit": "Open",
-    "start": "2027-04-17 10:00"
-   },
-   {
-    "name": "Y12 Mixed Foil",
-    "when": "Apr 17 12:00PM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "mixed",
-    "age": "Y12",
-    "rating_limit": "Open",
-    "start": "2027-04-17 12:00"
-   },
-   {
-    "name": "Y12 Mixed Saber",
-    "when": "Apr 17 1:30PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
-    "age": "Y12",
-    "rating_limit": "Open",
-    "start": "2027-04-17 13:30"
-   },
-   {
-    "name": "Mixed Foil",
-    "when": "Apr 17 2:00PM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "mixed",
-    "age": "None",
-    "rating_limit": "Open",
-    "start": "2027-04-17 14:00"
-   },
-   {
-    "name": "E & Under Mixed Epee",
-    "when": "Apr 18 9:30AM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "mixed",
-    "age": "None",
-    "rating_limit": "EUnder",
-    "start": "2027-04-18 09:30"
-   },
-   {
-    "name": "Mixed Epee",
-    "when": "Apr 18 12:30PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "mixed",
-    "age": "None",
-    "rating_limit": "Open",
-    "start": "2027-04-18 12:30"
-   },
-   {
-    "name": "Y12 Mixed Epee",
-    "when": "Apr 18 3:00PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "mixed",
-    "age": "Y12",
-    "rating_limit": "Open",
-    "start": "2027-04-18 15:00"
-   }
-  ],
-  "id": "02d59528e4d7"
- },
- {
-  "source": "askfred",
-  "name": "ALLE Spring Saber Cup'27 (Y-8 Mx, Y-10 Mx, Y-12 Mx, Y-14 Mx)",
-  "address": "5402 NW 36th Ave, Fort Lauderdale, FL 33309 US",
-  "venue": "Fort Lauderdale, FL",
-  "start": "2027-04-18",
-  "end": "2027-04-18",
-  "distance": 164,
-  "url": "https://www.askfred.net/tournaments?name=ALLE+Spring+Saber+Cup%2727+%28Y-8+Mx%2C+Y-10+Mx%2C+Y-12+Mx%2C+Y-14+Mx%29",
-  "register_url": "",
-  "whos_coming_url": "",
-  "registration_open": null,
-  "events": [
-   {
-    "name": "Y8 Mixed Saber",
-    "when": "Apr 18 9:00AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
+    "gender": "men",
     "age": "Y8",
     "rating_limit": "Open",
-    "start": "2027-04-18 09:00"
+    "start": ""
    },
    {
-    "name": "Y10 Mixed Saber",
-    "when": "Apr 18 11:00AM",
+    "name": "Division IA Men’s Saber",
+    "when": "",
     "estimate": "",
     "weapon": "saber",
-    "gender": "mixed",
-    "age": "Y10",
-    "rating_limit": "Open",
-    "start": "2027-04-18 11:00"
+    "gender": "men",
+    "age": "Senior",
+    "rating_limit": "Div1A",
+    "start": ""
    },
    {
-    "name": "Y12 Mixed Saber",
-    "when": "Apr 18 1:00PM",
+    "name": "Division III Men’s Epee",
+    "when": "",
     "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
-    "age": "Y12",
-    "rating_limit": "Open",
-    "start": "2027-04-18 13:00"
+    "weapon": "epee",
+    "gender": "men",
+    "age": "Senior",
+    "rating_limit": "Div3",
+    "start": ""
    },
    {
-    "name": "Y14 Mixed Saber",
-    "when": "Apr 18 3:00PM",
+    "name": "Parafencing Senior Men's Epee",
+    "when": "",
     "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
-    "age": "Y14",
+    "weapon": "epee",
+    "gender": "men",
+    "age": "Senior",
     "rating_limit": "Open",
-    "start": "2027-04-18 15:00"
-   }
-  ],
-  "id": "f0fa919b9f52"
- },
- {
-  "source": "askfred",
-  "name": "ALLE Spring Saber Cup'27 (CDT- Mx, JNR- Mx, Senior Mx, E & Under senior Mx)",
-  "address": "5402 NW 36th Ave, Fort Lauderdale, FL 33309 US",
-  "venue": "Fort Lauderdale, FL",
-  "start": "2027-05-02",
-  "end": "2027-05-02",
-  "distance": 164,
-  "url": "https://www.askfred.net/tournaments?name=ALLE+Spring+Saber+Cup%2727+%28CDT-+Mx%2C+JNR-+Mx%2C+Senior+Mx%2C+E+%26+Under+senior+Mx%29",
-  "register_url": "",
-  "whos_coming_url": "",
-  "registration_open": null,
-  "events": [
-   {
-    "name": "Cadet Mixed Saber",
-    "when": "May 2 9:00AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
-    "age": "Cadet",
-    "rating_limit": "Open",
-    "start": "2027-05-02 09:00"
+    "start": ""
    },
    {
-    "name": "Junior Mixed Saber",
-    "when": "May 2 11:00AM",
+    "name": "Junior Women's Foil",
+    "when": "",
     "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
+    "weapon": "foil",
+    "gender": "women",
     "age": "Junior",
     "rating_limit": "Open",
-    "start": "2027-05-02 11:00"
+    "start": ""
    },
    {
-    "name": "Senior Mixed Saber",
-    "when": "May 2 1:00PM",
+    "name": "Division III Women’s Saber",
+    "when": "",
     "estimate": "",
     "weapon": "saber",
-    "gender": "mixed",
+    "gender": "women",
+    "age": "Senior",
+    "rating_limit": "Div3",
+    "start": ""
+   },
+   {
+    "name": "Division III Men’s Saber",
+    "when": "",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "men",
+    "age": "Senior",
+    "rating_limit": "Div3",
+    "start": ""
+   },
+   {
+    "name": "Parafencing Senior Men's Saber",
+    "when": "",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "men",
     "age": "Senior",
     "rating_limit": "Open",
-    "start": "2027-05-02 13:00"
+    "start": ""
    },
    {
-    "name": "E & Under Senior Mixed Saber",
-    "when": "May 2 3:00PM",
+    "name": "Parafencing Senior Women's Foil",
+    "when": "",
     "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
+    "weapon": "foil",
+    "gender": "women",
     "age": "Senior",
-    "rating_limit": "EUnder",
-    "start": "2027-05-02 15:00"
+    "rating_limit": "Open",
+    "start": ""
    }
-  ],
-  "id": "00e84f04d1c2"
+  ]
  },
  {
   "source": "askfred",
-  "name": "ALLE Spring Saber Cup'27 (Y-8 Mx, Y-10 Mx, Y-12 Mx, Y-14 Mx)",
-  "address": "5402 NW 36th Ave, Fort Lauderdale, FL 33309 US",
-  "venue": "Fort Lauderdale, FL",
-  "start": "2027-05-23",
-  "end": "2027-05-23",
-  "distance": 164,
-  "url": "https://www.askfred.net/tournaments?name=ALLE+Spring+Saber+Cup%2727+%28Y-8+Mx%2C+Y-10+Mx%2C+Y-12+Mx%2C+Y-14+Mx%29",
-  "register_url": "",
-  "whos_coming_url": "",
-  "registration_open": null,
+  "id": "dc4dcb0a-bfa3-49c0-a8c5-96cfd16fc96d",
+  "name": "The Southern Y8/RYC/RJCC/ROC (VET/D1A/DV2)/RPC/TEAM",
+  "address": "",
+  "venue": "",
+  "start": "2026-12-11",
+  "end": "2026-12-13",
+  "distance": null,
+  "url": "https://www.askfred.net/tournaments/dc4dcb0a-bfa3-49c0-a8c5-96cfd16fc96d",
+  "register_url": "https://member.usafencing.org/details/tournaments/12145",
+  "whos_coming_url": "https://www.askfred.net/tournaments/dc4dcb0a-bfa3-49c0-a8c5-96cfd16fc96d/preregistrations",
+  "registration_open": true,
   "events": [
    {
-    "name": "Y8 Mixed Saber",
-    "when": "May 23 9:00AM",
+    "name": "Parafencing Senior Men's Saber",
+    "when": "",
     "estimate": "",
     "weapon": "saber",
-    "gender": "mixed",
+    "gender": "men",
+    "age": "Senior",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y10 Men's Saber",
+    "when": "",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "men",
+    "age": "Y10",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y12 Women's Saber",
+    "when": "",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "women",
+    "age": "Y12",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y8 Women's Saber",
+    "when": "",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "women",
     "age": "Y8",
     "rating_limit": "Open",
-    "start": "2027-05-23 09:00"
+    "start": ""
    },
    {
-    "name": "Y10 Mixed Saber",
-    "when": "May 23 11:00AM",
+    "name": "Vet Combined Men's Foil",
+    "when": "",
     "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
-    "age": "Y10",
+    "weapon": "foil",
+    "gender": "men",
+    "age": "VetCombined",
     "rating_limit": "Open",
-    "start": "2027-05-23 11:00"
+    "start": ""
    },
    {
-    "name": "Y12 Mixed Saber",
-    "when": "May 23 1:00PM",
+    "name": "Division II Women’s Epee",
+    "when": "",
     "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
-    "age": "Y12",
-    "rating_limit": "Open",
-    "start": "2027-05-23 13:00"
+    "weapon": "epee",
+    "gender": "women",
+    "age": "Senior",
+    "rating_limit": "Div2",
+    "start": ""
    },
    {
-    "name": "Y14 Mixed Saber",
-    "when": "May 23 3:00PM",
+    "name": "Y14 Women's Foil",
+    "when": "",
     "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
+    "weapon": "foil",
+    "gender": "women",
     "age": "Y14",
     "rating_limit": "Open",
-    "start": "2027-05-23 15:00"
-   }
-  ],
-  "id": "9377149c100f"
- },
- {
-  "source": "askfred",
-  "name": "ALLE Spring Saber Cup'27 (CDT- Mx, JNR- Mx, Senior Mx, E & Under senior Mx)",
-  "address": "5402 NW 36th Ave, Fort Lauderdale, FL 33309 US",
-  "venue": "Fort Lauderdale, FL",
-  "start": "2027-06-13",
-  "end": "2027-06-13",
-  "distance": 164,
-  "url": "https://www.askfred.net/tournaments?name=ALLE+Spring+Saber+Cup%2727+%28CDT-+Mx%2C+JNR-+Mx%2C+Senior+Mx%2C+E+%26+Under+senior+Mx%29",
-  "register_url": "",
-  "whos_coming_url": "",
-  "registration_open": null,
-  "events": [
+    "start": ""
+   },
    {
-    "name": "Cadet Mixed Saber",
-    "when": "Jun 13 9:00AM",
+    "name": "Y8 Men's Saber",
+    "when": "",
     "estimate": "",
     "weapon": "saber",
-    "gender": "mixed",
+    "gender": "men",
+    "age": "Y8",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Cadet Women's Epee",
+    "when": "",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "women",
     "age": "Cadet",
     "rating_limit": "Open",
-    "start": "2027-06-13 09:00"
+    "start": ""
    },
    {
-    "name": "Junior Mixed Saber",
-    "when": "Jun 13 11:00AM",
+    "name": "Y8 Men's Foil",
+    "when": "",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "men",
+    "age": "Y8",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Division IA Men’s Foil",
+    "when": "",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "men",
+    "age": "Senior",
+    "rating_limit": "Div1A",
+    "start": ""
+   },
+   {
+    "name": "Y12 Men's Epee",
+    "when": "",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "men",
+    "age": "Y12",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y10 Men's Foil",
+    "when": "",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "men",
+    "age": "Y10",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Vet Combined Men's Saber",
+    "when": "",
     "estimate": "",
     "weapon": "saber",
-    "gender": "mixed",
+    "gender": "men",
+    "age": "VetCombined",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Parafencing Senior Men's Foil",
+    "when": "",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "men",
+    "age": "Senior",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Junior Men's Saber",
+    "when": "",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "men",
     "age": "Junior",
     "rating_limit": "Open",
-    "start": "2027-06-13 11:00"
+    "start": ""
    },
    {
-    "name": "Senior Mixed Saber",
-    "when": "Jun 13 1:00PM",
+    "name": "Y14 Women's Saber",
+    "when": "",
     "estimate": "",
     "weapon": "saber",
-    "gender": "mixed",
+    "gender": "women",
+    "age": "Y14",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Junior Women's Epee",
+    "when": "",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "women",
+    "age": "Junior",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Cadet Men's Foil",
+    "when": "",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "men",
+    "age": "Cadet",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y12 Men's Saber",
+    "when": "",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "men",
+    "age": "Y12",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y10 Women's Foil",
+    "when": "",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "women",
+    "age": "Y10",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y12 Women's Epee",
+    "when": "",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "women",
+    "age": "Y12",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Vet Combined Women's Foil",
+    "when": "",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "women",
+    "age": "VetCombined",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Division IA Team Men’s Foil",
+    "when": "",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "men",
+    "age": "Senior",
+    "rating_limit": "Div1",
+    "start": ""
+   },
+   {
+    "name": "Junior Women's Foil",
+    "when": "",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "women",
+    "age": "Junior",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Vet Combined Women's Saber",
+    "when": "",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "women",
+    "age": "VetCombined",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y8 Women's Epee",
+    "when": "",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "women",
+    "age": "Y8",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Cadet Men's Saber",
+    "when": "",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "men",
+    "age": "Cadet",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Division IA Team Men’s Saber",
+    "when": "",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "men",
+    "age": "Senior",
+    "rating_limit": "Div1",
+    "start": ""
+   },
+   {
+    "name": "Y10 Women's Epee",
+    "when": "",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "women",
+    "age": "Y10",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Vet Combined Women's Epee",
+    "when": "",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "women",
+    "age": "VetCombined",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Division II Men’s Saber",
+    "when": "",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "men",
+    "age": "Senior",
+    "rating_limit": "Div2",
+    "start": ""
+   },
+   {
+    "name": "Y14 Men's Foil",
+    "when": "",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "men",
+    "age": "Y14",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y8 Women's Foil",
+    "when": "",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "women",
+    "age": "Y8",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y14 Women's Epee",
+    "when": "",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "women",
+    "age": "Y14",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Division IA Team Women’s Saber",
+    "when": "",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "women",
+    "age": "Senior",
+    "rating_limit": "Div1",
+    "start": ""
+   },
+   {
+    "name": "Division IA Women’s Epee",
+    "when": "",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "women",
+    "age": "Senior",
+    "rating_limit": "Div1A",
+    "start": ""
+   },
+   {
+    "name": "Junior Men's Foil",
+    "when": "",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "men",
+    "age": "Junior",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Cadet Men's Epee",
+    "when": "",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "men",
+    "age": "Cadet",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Cadet Women's Saber",
+    "when": "",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "women",
+    "age": "Cadet",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Division IA Men’s Epee",
+    "when": "",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "men",
+    "age": "Senior",
+    "rating_limit": "Div1A",
+    "start": ""
+   },
+   {
+    "name": "Parafencing Senior Women's Saber",
+    "when": "",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "women",
     "age": "Senior",
     "rating_limit": "Open",
-    "start": "2027-06-13 13:00"
+    "start": ""
    },
    {
-    "name": "E & Under Senior Mixed Saber",
-    "when": "Jun 13 3:00PM",
+    "name": "Vet Combined Men's Epee",
+    "when": "",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "men",
+    "age": "VetCombined",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Cadet Women's Foil",
+    "when": "",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "women",
+    "age": "Cadet",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Junior Men's Epee",
+    "when": "",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "men",
+    "age": "Junior",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y12 Men's Foil",
+    "when": "",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "men",
+    "age": "Y12",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Y14 Men's Saber",
+    "when": "",
     "estimate": "",
     "weapon": "saber",
-    "gender": "mixed",
+    "gender": "men",
+    "age": "Y14",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Parafencing Senior Women's Foil",
+    "when": "",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "women",
     "age": "Senior",
-    "rating_limit": "EUnder",
-    "start": "2027-06-13 15:00"
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
+    "name": "Division IA Men’s Saber",
+    "when": "",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "men",
+    "age": "Senior",
+    "rating_limit": "Div1A",
+    "start": ""
+   },
+   {
+    "name": "Division II Men’s Foil",
+    "when": "",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "men",
+    "age": "Senior",
+    "rating_limit": "Div2",
+    "start": ""
    }
-  ],
-  "id": "e8494771a7ce"
+  ]
  }
 ]
