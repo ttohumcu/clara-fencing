@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T18:40:48.387479+00:00",
+ "generated": "2026-11-30T22:51:32.167458+00:00",
  "askfred": [
   {
    "source": "askfred",
@@ -704,6 +704,129 @@
   },
   {
    "source": "askfred",
+   "id": "1a0876f7-13fd-44e6-9748-7257105f8b49",
+   "name": "Super Hero Showdown",
+   "address": "360 N State Rd 434, Altamonte Springs, FL 32714 US",
+   "venue": "Altamonte Springs, FL",
+   "start": "2027-01-16",
+   "end": "2027-01-17",
+   "distance": 115,
+   "url": "https://www.askfred.net/tournaments/1a0876f7-13fd-44e6-9748-7257105f8b49",
+   "register_url": "https://www.askfred.net/tournaments/1a0876f7-13fd-44e6-9748-7257105f8b49/preregister",
+   "whos_coming_url": "https://www.askfred.net/tournaments/1a0876f7-13fd-44e6-9748-7257105f8b49/preregistrations",
+   "registration_open": true,
+   "prereg_close": "2027-01-15",
+   "venue_name": "Stoccata Fencing Academy",
+   "events": [
+    {
+     "name": "Senior Mixed Epee",
+     "when": "Jan 16 9:00AM",
+     "estimate": "",
+     "weapon": "epee",
+     "gender": "mixed",
+     "age": "Senior",
+     "rating_limit": "Open",
+     "start": "2027-01-16T09:00"
+    },
+    {
+     "name": "Unrated Y14 Mixed Saber",
+     "when": "Jan 16 12:00PM",
+     "estimate": "",
+     "weapon": "saber",
+     "gender": "mixed",
+     "age": "Y14",
+     "rating_limit": "Unrated",
+     "start": "2027-01-16T12:00"
+    },
+    {
+     "name": "Senior Women's Epee",
+     "when": "Jan 16 12:00PM",
+     "estimate": "",
+     "weapon": "epee",
+     "gender": "women",
+     "age": "Senior",
+     "rating_limit": "Open",
+     "start": "2027-01-16T12:00"
+    },
+    {
+     "name": "Senior Mixed Saber",
+     "when": "Jan 16 2:30PM",
+     "estimate": "",
+     "weapon": "saber",
+     "gender": "mixed",
+     "age": "Senior",
+     "rating_limit": "Open",
+     "start": "2027-01-16T14:30"
+    },
+    {
+     "name": "Senior Women's Foil",
+     "when": "Jan 17 9:00AM",
+     "estimate": "",
+     "weapon": "foil",
+     "gender": "women",
+     "age": "Senior",
+     "rating_limit": "Open",
+     "start": "2027-01-17T09:00"
+    },
+    {
+     "name": "Y10 Mixed Foil",
+     "when": "Jan 17 9:00AM",
+     "estimate": "",
+     "weapon": "foil",
+     "gender": "mixed",
+     "age": "Y10",
+     "rating_limit": "Open",
+     "start": "2027-01-17T09:00"
+    },
+    {
+     "name": "Y12 Mixed Foil",
+     "when": "Jan 17 11:30AM",
+     "estimate": "",
+     "weapon": "foil",
+     "gender": "mixed",
+     "age": "Y12",
+     "rating_limit": "Open",
+     "start": "2027-01-17T11:30"
+    },
+    {
+     "name": "Unrated Senior Mixed Foil",
+     "when": "Jan 17 12:00PM",
+     "estimate": "",
+     "weapon": "foil",
+     "gender": "mixed",
+     "age": "Senior",
+     "rating_limit": "Unrated",
+     "start": "2027-01-17T12:00"
+    },
+    {
+     "name": "Senior Mixed Foil",
+     "when": "Jan 17 2:30PM",
+     "estimate": "",
+     "weapon": "foil",
+     "gender": "mixed",
+     "age": "Senior",
+     "rating_limit": "Open",
+     "start": "2027-01-17T14:30"
+    }
+   ],
+   "eligible": [
+    {
+     "name": "Unrated Y14 Mixed Saber",
+     "when": "Jan 16 12:00PM",
+     "estimate": "",
+     "weapon": "saber",
+     "gender": "mixed",
+     "age": "Y14",
+     "rating_limit": "Unrated",
+     "start": "2027-01-16T12:00"
+    }
+   ],
+   "tags": [],
+   "tier": "regional",
+   "hl": true
+  },
+  {
+   "source": "askfred",
    "id": "46c95f71-9162-4f5b-aa83-0508b0b84369",
    "name": "USF Green and Gold RYC",
    "address": "12301 USF Genshaft Drive, Tampa, Florida 33620 US",
@@ -1202,34 +1325,6 @@
   }
  ],
  "circuit": [
-  {
-   "source": "usaf-regional",
-   "name": "Cobra Challenge SYC/RCC",
-   "start": "2026-11-27",
-   "end": "2026-11-29",
-   "region": "Region 3",
-   "circuits": [
-    "SYC",
-    "RCC"
-   ],
-   "contested": [
-    "Y14",
-    "Y12",
-    "Y10",
-    "CDT"
-   ],
-   "other": "",
-   "city": "Secaucus",
-   "state": "NJ",
-   "notes": "",
-   "eligible_codes": [
-    "Y14",
-    "CDT"
-   ],
-   "own_region": false,
-   "notes_extra": [],
-   "askfred": null
-  },
   {
    "source": "usaf-regional",
    "name": "December SJCC",
