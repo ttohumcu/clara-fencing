@@ -2,7 +2,11 @@ name: Update and deploy
 
 on:
   schedule:
-    - cron: "17 10 * * *"   # daily, ~6:17am ET
+    # GitHub runs schedules "best effort" and sometimes skips one, so refresh three times a day
+    # (about 5am, 11am and 5pm ET). Each run makes ~10 AskFRED API calls, far under its limits.
+    - cron: "17 10 * * *"
+    - cron: "17 16 * * *"
+    - cron: "17 22 * * *"
   push:
     branches: [main]
   workflow_dispatch:
