@@ -712,6 +712,16 @@
     "start": "2027-01-29T08:00"
    },
    {
+    "name": "Y8 Women's Epee",
+    "when": "Jan 29 8:00AM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "women",
+    "age": "Y8",
+    "rating_limit": "Open",
+    "start": "2027-01-29T08:00"
+   },
+   {
     "name": "Cadet Men's Saber",
     "when": "Jan 29 8:30AM",
     "estimate": "",
@@ -762,6 +772,16 @@
     "start": "2027-01-29T12:00"
    },
    {
+    "name": "Cadet Women's Saber",
+    "when": "Jan 29 12:00PM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "women",
+    "age": "Cadet",
+    "rating_limit": "Open",
+    "start": "2027-01-29T12:00"
+   },
+   {
     "name": "Y8 Men's Saber",
     "when": "Jan 29 12:30PM",
     "estimate": "",
@@ -779,6 +799,16 @@
     "gender": "men",
     "age": "Y14",
     "rating_limit": "Open",
+    "start": "2027-01-29T15:30"
+   },
+   {
+    "name": "Division II Women’s Saber",
+    "when": "Jan 29 3:30PM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "women",
+    "age": "Senior",
+    "rating_limit": "Div2",
     "start": "2027-01-29T15:30"
    },
    {
@@ -809,6 +839,16 @@
     "gender": "women",
     "age": "Y10",
     "rating_limit": "Open",
+    "start": "2027-01-29T16:00"
+   },
+   {
+    "name": "Division II Men’s Epee",
+    "when": "Jan 29 4:00PM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "men",
+    "age": "Senior",
+    "rating_limit": "Div2",
     "start": "2027-01-29T16:00"
    },
    {
@@ -872,6 +912,26 @@
     "start": "2027-01-30T08:00"
    },
    {
+    "name": "Y12 Women's Epee",
+    "when": "Jan 30 8:00AM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "women",
+    "age": "Y12",
+    "rating_limit": "Open",
+    "start": "2027-01-30T08:00"
+   },
+   {
+    "name": "Y12 Men's Epee",
+    "when": "Jan 30 8:00AM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "men",
+    "age": "Y12",
+    "rating_limit": "Open",
+    "start": "2027-01-30T08:00"
+   },
+   {
     "name": "Division II Men’s Saber",
     "when": "Jan 30 8:30AM",
     "estimate": "",
@@ -928,6 +988,16 @@
     "weapon": "foil",
     "gender": "women",
     "age": "Cadet",
+    "rating_limit": "Open",
+    "start": "2027-01-30T12:00"
+   },
+   {
+    "name": "Y14 Men's Foil",
+    "when": "Jan 30 12:00PM",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "men",
+    "age": "Y14",
     "rating_limit": "Open",
     "start": "2027-01-30T12:00"
    },
@@ -1022,6 +1092,46 @@
     "start": "2027-01-30T16:00"
    },
    {
+    "name": "Vet Combined Men's Foil",
+    "when": "Jan 30 4:00PM",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "men",
+    "age": "VetCombined",
+    "rating_limit": "Open",
+    "start": "2027-01-30T16:00"
+   },
+   {
+    "name": "Y14 Women's Saber",
+    "when": "Jan 30 4:00PM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "women",
+    "age": "Y14",
+    "rating_limit": "Open",
+    "start": "2027-01-30T16:00"
+   },
+   {
+    "name": "Division IA Men’s Epee",
+    "when": "Jan 30 4:00PM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "men",
+    "age": "Senior",
+    "rating_limit": "Div1A",
+    "start": "2027-01-30T16:00"
+   },
+   {
+    "name": "Cadet Women's Epee",
+    "when": "Jan 30 4:00PM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "women",
+    "age": "Cadet",
+    "rating_limit": "Open",
+    "start": "2027-01-30T16:00"
+   },
+   {
     "name": "Y14 Women's Epee",
     "when": "Jan 31 8:00AM",
     "estimate": "",
@@ -1070,116 +1180,6 @@
     "age": "Senior",
     "rating_limit": "Div1A",
     "start": "2027-01-31T08:00"
-   },
-   {
-    "name": "Parafencing Senior Men's Saber",
-    "when": "Jan 31 8:00AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "men",
-    "age": "Senior",
-    "rating_limit": "Open",
-    "start": "2027-01-31T08:00"
-   },
-   {
-    "name": "Y8 Women's Foil",
-    "when": "Jan 31 12:00PM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "women",
-    "age": "Y8",
-    "rating_limit": "Open",
-    "start": "2027-01-31T12:00"
-   },
-   {
-    "name": "Division III Men’s Epee",
-    "when": "Jan 31 12:00PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "men",
-    "age": "Senior",
-    "rating_limit": "Div3",
-    "start": "2027-01-31T12:00"
-   },
-   {
-    "name": "Parafencing Senior Men's Epee",
-    "when": "Jan 31 12:00PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "men",
-    "age": "Senior",
-    "rating_limit": "Open",
-    "start": "2027-01-31T12:00"
-   },
-   {
-    "name": "Junior Women's Foil",
-    "when": "Jan 31 12:00PM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "women",
-    "age": "Junior",
-    "rating_limit": "Open",
-    "start": "2027-01-31T12:00"
-   },
-   {
-    "name": "Division III Women’s Saber",
-    "when": "Jan 31 12:00PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "women",
-    "age": "Senior",
-    "rating_limit": "Div3",
-    "start": "2027-01-31T12:00"
-   },
-   {
-    "name": "Division II Women’s Foil",
-    "when": "Jan 31 4:00PM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "women",
-    "age": "Senior",
-    "rating_limit": "Div2",
-    "start": "2027-01-31T16:00"
-   },
-   {
-    "name": "Vet Combined Men's Saber",
-    "when": "Jan 31 4:00PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "men",
-    "age": "VetCombined",
-    "rating_limit": "Open",
-    "start": "2027-01-31T16:00"
-   },
-   {
-    "name": "Cadet Men's Epee",
-    "when": "Jan 31 4:00PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "men",
-    "age": "Cadet",
-    "rating_limit": "Open",
-    "start": "2027-01-31T16:00"
-   },
-   {
-    "name": "Parafencing Senior Men's Foil",
-    "when": "Jan 31 4:00PM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "men",
-    "age": "Senior",
-    "rating_limit": "Open",
-    "start": "2027-01-31T16:00"
-   },
-   {
-    "name": "Y12 Women's Foil",
-    "when": "Jan 31 4:00PM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "women",
-    "age": "Y12",
-    "rating_limit": "Open",
-    "start": "2027-01-31T16:00"
    }
   ]
  },
@@ -1280,6 +1280,26 @@
     "start": "2026-12-11T10:00"
    },
    {
+    "name": "Division II Women’s Foil",
+    "when": "Dec 11 10:00AM",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "women",
+    "age": "Senior",
+    "rating_limit": "Div2",
+    "start": "2026-12-11T10:00"
+   },
+   {
+    "name": "Y14 Men's Epee",
+    "when": "Dec 11 10:00AM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "men",
+    "age": "Y14",
+    "rating_limit": "Open",
+    "start": "2026-12-11T10:00"
+   },
+   {
     "name": "Parafencing Senior Men's Saber",
     "when": "Dec 11 11:00AM",
     "estimate": "",
@@ -1310,12 +1330,32 @@
     "start": "2026-12-11T13:00"
    },
    {
+    "name": "Y8 Men's Epee",
+    "when": "Dec 11 1:00PM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "men",
+    "age": "Y8",
+    "rating_limit": "Open",
+    "start": "2026-12-11T13:00"
+   },
+   {
     "name": "Parafencing Senior Women's Saber",
     "when": "Dec 11 2:00PM",
     "estimate": "",
     "weapon": "saber",
     "gender": "women",
     "age": "Senior",
+    "rating_limit": "Open",
+    "start": "2026-12-11T14:00"
+   },
+   {
+    "name": "Y12 Women's Foil",
+    "when": "Dec 11 2:00PM",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "women",
+    "age": "Y12",
     "rating_limit": "Open",
     "start": "2026-12-11T14:00"
    },
@@ -1350,6 +1390,36 @@
     "start": "2026-12-11T14:30"
    },
    {
+    "name": "Division II Men’s Epee",
+    "when": "Dec 11 2:30PM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "men",
+    "age": "Senior",
+    "rating_limit": "Div2",
+    "start": "2026-12-11T14:30"
+   },
+   {
+    "name": "Division IA Team Women’s Foil",
+    "when": "Dec 11 4:00PM",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "women",
+    "age": "Senior",
+    "rating_limit": "Div1",
+    "start": "2026-12-11T16:00"
+   },
+   {
+    "name": "Division IA Team Men’s Epee",
+    "when": "Dec 11 4:00PM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "men",
+    "age": "Senior",
+    "rating_limit": "Div1",
+    "start": "2026-12-11T16:00"
+   },
+   {
     "name": "Y14 Women's Saber",
     "when": "Dec 12 8:00AM",
     "estimate": "",
@@ -1377,6 +1447,16 @@
     "gender": "men",
     "age": "Cadet",
     "rating_limit": "Open",
+    "start": "2026-12-12T08:00"
+   },
+   {
+    "name": "Division IA Women’s Foil",
+    "when": "Dec 12 8:00AM",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "women",
+    "age": "Senior",
+    "rating_limit": "Div1A",
     "start": "2026-12-12T08:00"
    },
    {
@@ -1435,6 +1515,16 @@
     "estimate": "",
     "weapon": "saber",
     "gender": "men",
+    "age": "Y10",
+    "rating_limit": "Open",
+    "start": "2026-12-12T12:00"
+   },
+   {
+    "name": "Y10 Women's Saber",
+    "when": "Dec 12 12:00PM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "women",
     "age": "Y10",
     "rating_limit": "Open",
     "start": "2026-12-12T12:00"
@@ -1520,6 +1610,16 @@
     "start": "2026-12-12T15:00"
    },
    {
+    "name": "Division IA Women’s Saber",
+    "when": "Dec 12 3:00PM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "women",
+    "age": "Senior",
+    "rating_limit": "Div1A",
+    "start": "2026-12-12T15:00"
+   },
+   {
     "name": "Division IA Team Men’s Foil",
     "when": "Dec 12 4:00PM",
     "estimate": "",
@@ -1535,6 +1635,16 @@
     "estimate": "",
     "weapon": "saber",
     "gender": "men",
+    "age": "Senior",
+    "rating_limit": "Div1",
+    "start": "2026-12-12T16:00"
+   },
+   {
+    "name": "Division IA Team Women’s Epee",
+    "when": "Dec 12 4:00PM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "women",
     "age": "Senior",
     "rating_limit": "Div1",
     "start": "2026-12-12T16:00"
@@ -1588,116 +1698,6 @@
     "age": "Junior",
     "rating_limit": "Open",
     "start": "2026-12-13T08:00"
-   },
-   {
-    "name": "Vet Combined Men's Foil",
-    "when": "Dec 13 10:00AM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "men",
-    "age": "VetCombined",
-    "rating_limit": "Open",
-    "start": "2026-12-13T10:00"
-   },
-   {
-    "name": "Y12 Women's Saber",
-    "when": "Dec 13 12:00PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "women",
-    "age": "Y12",
-    "rating_limit": "Open",
-    "start": "2026-12-13T12:00"
-   },
-   {
-    "name": "Y8 Women's Saber",
-    "when": "Dec 13 12:00PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "women",
-    "age": "Y8",
-    "rating_limit": "Open",
-    "start": "2026-12-13T12:00"
-   },
-   {
-    "name": "Y8 Men's Saber",
-    "when": "Dec 13 12:00PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "men",
-    "age": "Y8",
-    "rating_limit": "Open",
-    "start": "2026-12-13T12:00"
-   },
-   {
-    "name": "Y10 Women's Epee",
-    "when": "Dec 13 1:00PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "women",
-    "age": "Y10",
-    "rating_limit": "Open",
-    "start": "2026-12-13T13:00"
-   },
-   {
-    "name": "Cadet Women's Foil",
-    "when": "Dec 13 1:00PM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "women",
-    "age": "Cadet",
-    "rating_limit": "Open",
-    "start": "2026-12-13T13:00"
-   },
-   {
-    "name": "Y12 Men's Foil",
-    "when": "Dec 13 1:00PM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "men",
-    "age": "Y12",
-    "rating_limit": "Open",
-    "start": "2026-12-13T13:00"
-   },
-   {
-    "name": "Cadet Women's Epee",
-    "when": "Dec 13 2:00PM",
-    "estimate": "",
-    "weapon": "epee",
-    "gender": "women",
-    "age": "Cadet",
-    "rating_limit": "Open",
-    "start": "2026-12-13T14:00"
-   },
-   {
-    "name": "Division II Men’s Foil",
-    "when": "Dec 13 2:00PM",
-    "estimate": "",
-    "weapon": "foil",
-    "gender": "men",
-    "age": "Senior",
-    "rating_limit": "Div2",
-    "start": "2026-12-13T14:00"
-   },
-   {
-    "name": "Division IA Team Women’s Saber",
-    "when": "Dec 13 3:00PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "women",
-    "age": "Senior",
-    "rating_limit": "Div1",
-    "start": "2026-12-13T15:00"
-   },
-   {
-    "name": "Division IA Men’s Saber",
-    "when": "Dec 13 3:00PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "men",
-    "age": "Senior",
-    "rating_limit": "Div1A",
-    "start": "2026-12-13T15:00"
    }
   ]
  }

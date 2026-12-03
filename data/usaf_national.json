@@ -119,5 +119,27 @@
   "categories": "All weapons, all age categories",
   "notes": [],
   "url": "https://www.usafencing.org/2027-summer-nationals-july-challenge"
+ },
+ {
+  "source": "usaf",
+  "name": "October 2027 North American Cup",
+  "when": "Oct. 29–Nov. 1, 2027",
+  "location": "New Orleans",
+  "start": "2027-10-29",
+  "end": "2027-11-01",
+  "categories": "New Orleans Ernest N. Morial Convention Center",
+  "notes": [],
+  "url": ""
+ },
+ {
+  "source": "usaf",
+  "name": "November 2027 North American Cup",
+  "when": "Nov. 12–15, 2027",
+  "location": "Las Vegas",
+  "start": "2027-11-12",
+  "end": "2027-11-15",
+  "categories": "Las Vegas Convention Center",
+  "notes": [],
+  "url": ""
  }
 ]
