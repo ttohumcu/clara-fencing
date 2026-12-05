@@ -1,4 +1,8 @@
 {
+ "12301 USF Genshaft Dr, Tampa, FL 33620 USA": [
+  28.0636526,
+  -82.40808
+ ],
  "12301 USF Genshaft Drive, Tampa, Florida 33620 US": [
   28.0636526,
   -82.40808
@@ -7,17 +11,53 @@
   30.2417734,
   -81.8996189
  ],
+ "1422 San Marco Blvd, Jacksonville, FL 32207 US": [
+  30.3116745,
+  -81.660636
+ ],
+ "15400 Peggy Rd, Alachua, FL 32615 US": [
+  29.780653,
+  -82.5109308
+ ],
  "190 Thomas Industry Wy  St. Augustine, FL 32095, Si. Augustine, FL 32095 US": null,
+ "1915 S. Dean Rd., Orlando, Florida 32825 US": [
+  28.5421218,
+  -81.379045
+ ],
  "2115 Sports Center Way, Myrtle Beach, South Carolina 29577 US": [
   33.7098536,
   -78.8746483
+ ],
+ "2340 Severn Ave, Metairie, LA 70001 US": [
+  29.9957528,
+  -90.1602607
  ],
  "360 N State Rd 434, Altamonte Springs, FL 32714 US": [
   28.6619154,
   -81.3885899
  ],
+ "3700 Atlanta Hwy, Athens, GA 30606 US": [
+  33.9438061,
+  -83.4656107
+ ],
+ "464b Greene St, Augusta, GA 30901 US": [
+  33.4784156,
+  -81.9820009
+ ],
+ "520 S Clara Ave, Deland, FL 32720": [
+  29.0199493,
+  -81.3077317
+ ],
  "5402 NW 36th Ave, Fort Lauderdale, FL 33309 US": [
   26.1933829,
   -80.1996563
+ ],
+ "7141 N 9th Ave, Pensacola, FL 32504 US": [
+  30.498295,
+  -87.187096
+ ],
+ "819 Pickens Industrial Dr, Marietta, GA 30062 USA": [
+  33.9693393,
+  -84.5255726
  ]
 }

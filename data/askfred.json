@@ -259,6 +259,222 @@
  },
  {
   "source": "askfred",
+  "id": "c798312e-e648-43a1-bd4c-1ba252796c63",
+  "name": "USF 14th Annual Fall Tournament",
+  "address": "12301 USF Genshaft Dr, Tampa, FL 33620 USA",
+  "venue": "Tampa, FL 33620 USA",
+  "start": "2026-12-05",
+  "end": "2026-12-06",
+  "distance": 51,
+  "url": "https://www.askfred.net/tournaments/c798312e-e648-43a1-bd4c-1ba252796c63",
+  "register_url": "",
+  "whos_coming_url": "https://www.askfred.net/tournaments/c798312e-e648-43a1-bd4c-1ba252796c63/preregistrations",
+  "registration_open": false,
+  "prereg_close": "2026-12-04",
+  "venue_name": "USF Rec Center North Gym",
+  "events": [
+   {
+    "name": "Div 1A Senior Mixed Epee",
+    "when": "Dec 5 8:45AM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "mixed",
+    "age": "Senior",
+    "rating_limit": "Div1A",
+    "start": "2026-12-05T08:45"
+   },
+   {
+    "name": "Div 1A Senior Women's Epee",
+    "when": "Dec 5 10:15AM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "women",
+    "age": "Senior",
+    "rating_limit": "Div1A",
+    "start": "2026-12-05T10:15"
+   },
+   {
+    "name": "C & Under (Div 2) Senior Mixed Epee",
+    "when": "Dec 5 2:15PM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "mixed",
+    "age": "Senior",
+    "rating_limit": "Div2",
+    "start": "2026-12-05T14:15"
+   },
+   {
+    "name": "Div 1A Senior Mixed Foil",
+    "when": "Dec 6 8:45AM",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "mixed",
+    "age": "Senior",
+    "rating_limit": "Div1A",
+    "start": "2026-12-06T08:45"
+   },
+   {
+    "name": "Div 1A Senior Mixed Saber",
+    "when": "Dec 6 10:15AM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Senior",
+    "rating_limit": "Div1A",
+    "start": "2026-12-06T10:15"
+   },
+   {
+    "name": "C & Under (Div 2) Senior Mixed Foil",
+    "when": "Dec 6 1:45PM",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "mixed",
+    "age": "Senior",
+    "rating_limit": "Div2",
+    "start": "2026-12-06T13:45"
+   },
+   {
+    "name": "D & Under (Div 3) Senior Mixed Saber",
+    "when": "Dec 6 2:45PM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Senior",
+    "rating_limit": "Div3",
+    "start": "2026-12-06T14:45"
+   }
+  ]
+ },
+ {
+  "source": "askfred",
+  "id": "58658855-c1ee-4bbe-b9a5-951a060790ce",
+  "name": "7th ANNUAL SWORD MASTER CUP \"Holiday Cheer\" 2026",
+  "address": "1915 S. Dean Rd., Orlando, Florida 32825 US",
+  "venue": "Orlando, Florida",
+  "start": "2026-12-19",
+  "end": "2026-12-20",
+  "distance": 109,
+  "url": "https://www.askfred.net/tournaments/58658855-c1ee-4bbe-b9a5-951a060790ce",
+  "register_url": "https://www.askfred.net/tournaments/58658855-c1ee-4bbe-b9a5-951a060790ce/preregister",
+  "whos_coming_url": "https://www.askfred.net/tournaments/58658855-c1ee-4bbe-b9a5-951a060790ce/preregistrations",
+  "registration_open": true,
+  "prereg_close": "2026-12-18",
+  "venue_name": "SWORD MASTERS CLUB, ORLANDO",
+  "events": [
+   {
+    "name": "Cadet Mixed Epee",
+    "when": "Dec 19 1:00PM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "mixed",
+    "age": "Cadet",
+    "rating_limit": "Open",
+    "start": "2026-12-19T13:00"
+   },
+   {
+    "name": "Junior Mixed Epee",
+    "when": "Dec 19 3:00PM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "mixed",
+    "age": "Junior",
+    "rating_limit": "Open",
+    "start": "2026-12-19T15:00"
+   },
+   {
+    "name": "Senior Mixed Epee",
+    "when": "Dec 19 5:00PM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "mixed",
+    "age": "Senior",
+    "rating_limit": "Open",
+    "start": "2026-12-19T17:00"
+   },
+   {
+    "name": "Vet Combined Men's Epee",
+    "when": "Dec 20 9:00AM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "men",
+    "age": "VetCombined",
+    "rating_limit": "Open",
+    "start": "2026-12-20T09:00"
+   },
+   {
+    "name": "Mixed Epee",
+    "when": "Dec 20 9:00AM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "mixed",
+    "age": "None",
+    "rating_limit": "Open",
+    "start": "2026-12-20T09:00"
+   },
+   {
+    "name": "Vet Combined Women's Epee",
+    "when": "Dec 20 9:00AM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "women",
+    "age": "VetCombined",
+    "rating_limit": "Open",
+    "start": "2026-12-20T09:00"
+   },
+   {
+    "name": "Y8 Mixed Epee",
+    "when": "Dec 20 11:00AM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "mixed",
+    "age": "Y8",
+    "rating_limit": "Open",
+    "start": "2026-12-20T11:00"
+   },
+   {
+    "name": "Senior Mixed Saber",
+    "when": "Dec 20 11:00AM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Senior",
+    "rating_limit": "Open",
+    "start": "2026-12-20T11:00"
+   },
+   {
+    "name": "Y10 Mixed Epee",
+    "when": "Dec 20 1:00PM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "mixed",
+    "age": "Y10",
+    "rating_limit": "Open",
+    "start": "2026-12-20T13:00"
+   },
+   {
+    "name": "Y12 Mixed Epee",
+    "when": "Dec 20 3:00PM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "mixed",
+    "age": "Y12",
+    "rating_limit": "Open",
+    "start": "2026-12-20T15:00"
+   },
+   {
+    "name": "Y14 Mixed Epee",
+    "when": "Dec 20 5:00PM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "mixed",
+    "age": "Y14",
+    "rating_limit": "Open",
+    "start": "2026-12-20T17:00"
+   }
+  ]
+ },
+ {
+  "source": "askfred",
   "id": "1a0876f7-13fd-44e6-9748-7257105f8b49",
   "name": "Super Hero Showdown",
   "address": "360 N State Rd 434, Altamonte Springs, FL 32714 US",
@@ -367,6 +583,300 @@
  },
  {
   "source": "askfred",
+  "id": "f6c9cf7b-47de-47e1-ae49-a6177b95334e",
+  "name": "Deland Open 2027",
+  "address": "520 S Clara Ave, Deland, FL 32720",
+  "venue": "Deland, FL",
+  "start": "2027-03-27",
+  "end": "2027-03-28",
+  "distance": 138,
+  "url": "https://www.askfred.net/tournaments/f6c9cf7b-47de-47e1-ae49-a6177b95334e",
+  "register_url": "https://www.askfred.net/tournaments/f6c9cf7b-47de-47e1-ae49-a6177b95334e/preregister",
+  "whos_coming_url": "https://www.askfred.net/tournaments/f6c9cf7b-47de-47e1-ae49-a6177b95334e/preregistrations",
+  "registration_open": true,
+  "prereg_close": "2027-03-27",
+  "venue_name": "Chisholm Community Center",
+  "events": [
+   {
+    "name": "Senior Mixed Foil",
+    "when": "Mar 27 9:00AM",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "mixed",
+    "age": "Senior",
+    "rating_limit": "Open",
+    "start": "2027-03-27T09:00"
+   },
+   {
+    "name": "Y14 Mixed Foil",
+    "when": "Mar 27 9:00AM",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "mixed",
+    "age": "Y14",
+    "rating_limit": "Open",
+    "start": "2027-03-27T09:00"
+   },
+   {
+    "name": "Y10 Mixed Foil",
+    "when": "Mar 27 9:00AM",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "mixed",
+    "age": "Y10",
+    "rating_limit": "Open",
+    "start": "2027-03-27T09:00"
+   },
+   {
+    "name": "Y12 Mixed Foil",
+    "when": "Mar 27 1:00PM",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "mixed",
+    "age": "Y12",
+    "rating_limit": "Open",
+    "start": "2027-03-27T13:00"
+   },
+   {
+    "name": "C & Under (Div 2) Senior Mixed Foil",
+    "when": "Mar 27 1:00PM",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "mixed",
+    "age": "Senior",
+    "rating_limit": "Div2",
+    "start": "2027-03-27T13:00"
+   },
+   {
+    "name": "Senior Mixed Saber",
+    "when": "Mar 28 9:00AM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Senior",
+    "rating_limit": "Open",
+    "start": "2027-03-28T09:00"
+   },
+   {
+    "name": "Senior Mixed Epee",
+    "when": "Mar 28 9:00AM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "mixed",
+    "age": "Senior",
+    "rating_limit": "Open",
+    "start": "2027-03-28T09:00"
+   },
+   {
+    "name": "C & Under (Div 2) Senior Mixed Saber",
+    "when": "Mar 28 1:00PM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Senior",
+    "rating_limit": "Div2",
+    "start": "2027-03-28T13:00"
+   },
+   {
+    "name": "C & Under (Div 2) Senior Mixed Epee",
+    "when": "Mar 28 1:00PM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "mixed",
+    "age": "Senior",
+    "rating_limit": "Div2",
+    "start": "2027-03-28T13:00"
+   }
+  ]
+ },
+ {
+  "source": "askfred",
+  "id": "97a9eb82-a820-49c4-9134-571ec1c0ae7b",
+  "name": "8th Annual Connor Porter Memorial Tournament (3 Weapons)",
+  "address": "520 S Clara Ave, Deland, FL 32720",
+  "venue": "Deland, FL",
+  "start": "2027-02-20",
+  "end": "2027-02-21",
+  "distance": 138,
+  "url": "https://www.askfred.net/tournaments/97a9eb82-a820-49c4-9134-571ec1c0ae7b",
+  "register_url": "https://www.askfred.net/tournaments/97a9eb82-a820-49c4-9134-571ec1c0ae7b/preregister",
+  "whos_coming_url": "https://www.askfred.net/tournaments/97a9eb82-a820-49c4-9134-571ec1c0ae7b/preregistrations",
+  "registration_open": true,
+  "prereg_close": "2027-02-20",
+  "venue_name": "Chisholm Community Center",
+  "events": [
+   {
+    "name": "Senior Mixed Foil",
+    "when": "Feb 20 9:00AM",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "mixed",
+    "age": "Senior",
+    "rating_limit": "Open",
+    "start": "2027-02-20T09:00"
+   },
+   {
+    "name": "Y10 Mixed Foil",
+    "when": "Feb 20 9:00AM",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "mixed",
+    "age": "Y10",
+    "rating_limit": "Open",
+    "start": "2027-02-20T09:00"
+   },
+   {
+    "name": "Y14 Mixed Foil",
+    "when": "Feb 20 9:00AM",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "mixed",
+    "age": "Y14",
+    "rating_limit": "Open",
+    "start": "2027-02-20T09:00"
+   },
+   {
+    "name": "C & Under (Div 2) Senior Mixed Foil",
+    "when": "Feb 20 1:00PM",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "mixed",
+    "age": "Senior",
+    "rating_limit": "Div2",
+    "start": "2027-02-20T13:00"
+   },
+   {
+    "name": "Y12 Mixed Foil",
+    "when": "Feb 20 1:00PM",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "mixed",
+    "age": "Y12",
+    "rating_limit": "Open",
+    "start": "2027-02-20T13:00"
+   },
+   {
+    "name": "Senior Mixed Saber",
+    "when": "Feb 21 9:00AM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Senior",
+    "rating_limit": "Open",
+    "start": "2027-02-21T09:00"
+   },
+   {
+    "name": "Y12 Mixed Epee",
+    "when": "Feb 21 9:00AM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "mixed",
+    "age": "Y12",
+    "rating_limit": "Open",
+    "start": "2027-02-21T09:00"
+   },
+   {
+    "name": "Senior Mixed Epee",
+    "when": "Feb 21 9:00AM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "mixed",
+    "age": "Senior",
+    "rating_limit": "Open",
+    "start": "2027-02-21T09:00"
+   },
+   {
+    "name": "C & Under (Div 2) Senior Mixed Epee",
+    "when": "Feb 21 1:00PM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "mixed",
+    "age": "Senior",
+    "rating_limit": "Div2",
+    "start": "2027-02-21T13:00"
+   },
+   {
+    "name": "C & Under (Div 2) Senior Mixed Saber",
+    "when": "Feb 21 1:00PM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Senior",
+    "rating_limit": "Div2",
+    "start": "2027-02-21T13:00"
+   },
+   {
+    "name": "Y14 Mixed Epee",
+    "when": "Feb 21 1:00PM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "mixed",
+    "age": "Y14",
+    "rating_limit": "Open",
+    "start": "2027-02-21T13:00"
+   }
+  ]
+ },
+ {
+  "source": "askfred",
+  "id": "714db701-ad97-496c-9616-8d78445d287c",
+  "name": "ALLE Spring Saber Cup'27 (CDT- Mx, JNR- Mx, Senior Mx, E & Under senior Mx)",
+  "address": "5402 NW 36th Ave, Fort Lauderdale, FL 33309 US",
+  "venue": "Fort Lauderdale, FL",
+  "start": "2027-06-13",
+  "end": "2027-06-13",
+  "distance": 164,
+  "url": "https://www.askfred.net/tournaments/714db701-ad97-496c-9616-8d78445d287c",
+  "register_url": "https://www.askfred.net/tournaments/714db701-ad97-496c-9616-8d78445d287c/preregister",
+  "whos_coming_url": "https://www.askfred.net/tournaments/714db701-ad97-496c-9616-8d78445d287c/preregistrations",
+  "registration_open": true,
+  "prereg_close": "2027-06-13",
+  "venue_name": "Alle Fencing Club",
+  "events": [
+   {
+    "name": "Cadet Mixed Saber",
+    "when": "Jun 13 9:00AM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Cadet",
+    "rating_limit": "Open",
+    "start": "2027-06-13T09:00"
+   },
+   {
+    "name": "Junior Mixed Saber",
+    "when": "Jun 13 11:00AM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Junior",
+    "rating_limit": "Open",
+    "start": "2027-06-13T11:00"
+   },
+   {
+    "name": "Senior Mixed Saber",
+    "when": "Jun 13 1:00PM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Senior",
+    "rating_limit": "Open",
+    "start": "2027-06-13T13:00"
+   },
+   {
+    "name": "E & Under Senior Mixed Saber",
+    "when": "Jun 13 3:00PM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Senior",
+    "rating_limit": "EUnder",
+    "start": "2027-06-13T15:00"
+   }
+  ]
+ },
+ {
+  "source": "askfred",
   "id": "1cc1eaf5-3229-4a65-ade5-e7670252e647",
   "name": "ALLE Spring Saber Cup'27 (Y-8 Mx, Y-10 Mx, Y-12 Mx, Y-14 Mx)",
   "address": "5402 NW 36th Ave, Fort Lauderdale, FL 33309 US",
@@ -420,6 +930,64 @@
     "age": "Y14",
     "rating_limit": "Open",
     "start": "2027-05-23T15:00"
+   }
+  ]
+ },
+ {
+  "source": "askfred",
+  "id": "7f1d4834-0c17-4a36-9639-bedfd69354a3",
+  "name": "ALLE Spring Saber Cup'27 (CDT- Mx, JNR- Mx, Senior Mx, E & Under senior Mx)",
+  "address": "5402 NW 36th Ave, Fort Lauderdale, FL 33309 US",
+  "venue": "Fort Lauderdale, FL",
+  "start": "2027-05-02",
+  "end": "2027-05-02",
+  "distance": 164,
+  "url": "https://www.askfred.net/tournaments/7f1d4834-0c17-4a36-9639-bedfd69354a3",
+  "register_url": "https://www.askfred.net/tournaments/7f1d4834-0c17-4a36-9639-bedfd69354a3/preregister",
+  "whos_coming_url": "https://www.askfred.net/tournaments/7f1d4834-0c17-4a36-9639-bedfd69354a3/preregistrations",
+  "registration_open": true,
+  "prereg_close": "2027-05-02",
+  "venue_name": "Alle Fencing Club",
+  "events": [
+   {
+    "name": "Cadet Mixed Saber",
+    "when": "May 2 9:00AM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Cadet",
+    "rating_limit": "Open",
+    "start": "2027-05-02T09:00"
+   },
+   {
+    "name": "Junior Mixed Saber",
+    "when": "May 2 11:00AM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Junior",
+    "rating_limit": "Open",
+    "start": "2027-05-02T11:00"
+   },
+   {
+    "name": "Senior Mixed Saber",
+    "when": "May 2 1:00PM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Senior",
+    "rating_limit": "Open",
+    "start": "2027-05-02T13:00"
+   },
+   {
+    "name": "E & Under Senior Mixed Saber",
+    "when": "May 2 3:00PM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Senior",
+    "rating_limit": "EUnder",
+    "start": "2027-05-02T15:00"
    }
   ]
  },
@@ -483,6 +1051,64 @@
  },
  {
   "source": "askfred",
+  "id": "e100b706-74b7-4091-99b9-23b2edea645b",
+  "name": "ALLE Spring Saber Cup'27 (CDT- Mx, JNR- Mx, Senior Mx, E & Under senior Mx)",
+  "address": "5402 NW 36th Ave, Fort Lauderdale, FL 33309 US",
+  "venue": "Fort Lauderdale, FL",
+  "start": "2027-03-14",
+  "end": "2027-03-14",
+  "distance": 164,
+  "url": "https://www.askfred.net/tournaments/e100b706-74b7-4091-99b9-23b2edea645b",
+  "register_url": "https://www.askfred.net/tournaments/e100b706-74b7-4091-99b9-23b2edea645b/preregister",
+  "whos_coming_url": "https://www.askfred.net/tournaments/e100b706-74b7-4091-99b9-23b2edea645b/preregistrations",
+  "registration_open": true,
+  "prereg_close": "2027-03-14",
+  "venue_name": "Alle Fencing Club",
+  "events": [
+   {
+    "name": "Cadet Mixed Saber",
+    "when": "Mar 14 9:00AM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Cadet",
+    "rating_limit": "Open",
+    "start": "2027-03-14T09:00"
+   },
+   {
+    "name": "Junior Mixed Saber",
+    "when": "Mar 14 11:00AM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Junior",
+    "rating_limit": "Open",
+    "start": "2027-03-14T11:00"
+   },
+   {
+    "name": "Senior Mixed Saber",
+    "when": "Mar 14 1:00PM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Senior",
+    "rating_limit": "Open",
+    "start": "2027-03-14T13:00"
+   },
+   {
+    "name": "E & Under Senior Mixed Saber",
+    "when": "Mar 14 3:00PM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Senior",
+    "rating_limit": "EUnder",
+    "start": "2027-03-14T15:00"
+   }
+  ]
+ },
+ {
+  "source": "askfred",
   "id": "321e801d-fc0b-48fb-958a-d916377d9df9",
   "name": "ALLE Winter Saber Cup'27 (Y-8 Mx, Y-10 Mx, Y-12 Mx, Y-14 Mx)",
   "address": "5402 NW 36th Ave, Fort Lauderdale, FL 33309 US",
@@ -541,6 +1167,64 @@
  },
  {
   "source": "askfred",
+  "id": "f70c8bf5-0a01-4af0-b051-0415b9501153",
+  "name": "ALLE Winter Saber Cup'27 (CDT- Mx, JNR- Mx, Senior Mx, E & Under senior Mx)",
+  "address": "5402 NW 36th Ave, Fort Lauderdale, FL 33309 US",
+  "venue": "Fort Lauderdale, FL",
+  "start": "2027-01-24",
+  "end": "2027-01-24",
+  "distance": 164,
+  "url": "https://www.askfred.net/tournaments/f70c8bf5-0a01-4af0-b051-0415b9501153",
+  "register_url": "https://www.askfred.net/tournaments/f70c8bf5-0a01-4af0-b051-0415b9501153/preregister",
+  "whos_coming_url": "https://www.askfred.net/tournaments/f70c8bf5-0a01-4af0-b051-0415b9501153/preregistrations",
+  "registration_open": true,
+  "prereg_close": "2027-01-24",
+  "venue_name": "Alle Fencing Club",
+  "events": [
+   {
+    "name": "Cadet Mixed Saber",
+    "when": "Jan 20 9:00AM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Cadet",
+    "rating_limit": "Open",
+    "start": "2027-01-20T09:00"
+   },
+   {
+    "name": "Junior Mixed Saber",
+    "when": "Jan 20 11:00AM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Junior",
+    "rating_limit": "Open",
+    "start": "2027-01-20T11:00"
+   },
+   {
+    "name": "Senior Mixed Saber",
+    "when": "Jan 20 1:00PM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Senior",
+    "rating_limit": "Open",
+    "start": "2027-01-20T13:00"
+   },
+   {
+    "name": "E & Under Senior Mixed Saber",
+    "when": "Jan 20 3:00PM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Senior",
+    "rating_limit": "EUnder",
+    "start": "2027-01-20T15:00"
+   }
+  ]
+ },
+ {
+  "source": "askfred",
   "id": "7e5c7a16-04a1-4d3a-8e82-195e1144d487",
   "name": "ALLE Fall Saber Cup'26 (Y-8 Mx, Y-10 Mx, Y-12 Mx, Y-14 Mx)",
   "address": "5402 NW 36th Ave, Fort Lauderdale, FL 33309 US",
@@ -594,6 +1278,34 @@
     "age": "Y14",
     "rating_limit": "Open",
     "start": "2026-12-06T15:00"
+   }
+  ]
+ },
+ {
+  "source": "askfred",
+  "id": "6e772de8-2e24-44c4-b6c1-999897a8f017",
+  "name": "Santa Fe Winter Wake-up",
+  "address": "15400 Peggy Rd, Alachua, FL 32615 US",
+  "venue": "Alachua, FL",
+  "start": "2026-12-14",
+  "end": "2026-12-14",
+  "distance": 169,
+  "url": "https://www.askfred.net/tournaments/6e772de8-2e24-44c4-b6c1-999897a8f017",
+  "register_url": "https://www.askfred.net/tournaments/6e772de8-2e24-44c4-b6c1-999897a8f017/preregister",
+  "whos_coming_url": "https://www.askfred.net/tournaments/6e772de8-2e24-44c4-b6c1-999897a8f017/preregistrations",
+  "registration_open": true,
+  "prereg_close": "2026-12-14",
+  "venue_name": "Legacy Park Multipurpose Center",
+  "events": [
+   {
+    "name": "Unrated Senior Mixed Saber",
+    "when": "Dec 14 6:15PM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Senior",
+    "rating_limit": "Unrated",
+    "start": "2026-12-14T18:15"
    }
   ]
  },
@@ -1185,6 +1897,474 @@
  },
  {
   "source": "askfred",
+  "id": "205de112-826e-4d63-8f29-a0cf2e931c54",
+  "name": "Jacksonville Sabre Winter Fencing Camp",
+  "address": "1422 San Marco Blvd, Jacksonville, FL 32207 US",
+  "venue": "Jacksonville, FL",
+  "start": "2026-12-27",
+  "end": "2026-12-30",
+  "distance": 212,
+  "url": "https://www.askfred.net/tournaments/205de112-826e-4d63-8f29-a0cf2e931c54",
+  "register_url": "https://www.askfred.net/tournaments/205de112-826e-4d63-8f29-a0cf2e931c54/preregister",
+  "whos_coming_url": "https://www.askfred.net/tournaments/205de112-826e-4d63-8f29-a0cf2e931c54/preregistrations",
+  "registration_open": true,
+  "prereg_close": "2026-12-25",
+  "venue_name": "Jacksonville Fencing Club",
+  "events": [
+   {
+    "name": "Mixed Saber",
+    "when": "Dec 27 9:00AM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "None",
+    "rating_limit": "Open",
+    "start": "2026-12-27T09:00"
+   }
+  ]
+ },
+ {
+  "source": "askfred",
+  "id": "7cb92007-d762-4a0a-b2cd-30e9fbace1e8",
+  "name": "UFA Road to \"A\" Ranking Unrated Tournament",
+  "address": "7141 N 9th Ave, Pensacola, FL 32504 US",
+  "venue": "Pensacola, FL",
+  "start": "2027-01-16",
+  "end": "2027-01-16",
+  "distance": 356,
+  "url": "https://www.askfred.net/tournaments/7cb92007-d762-4a0a-b2cd-30e9fbace1e8",
+  "register_url": "https://www.askfred.net/tournaments/7cb92007-d762-4a0a-b2cd-30e9fbace1e8/preregister",
+  "whos_coming_url": "https://www.askfred.net/tournaments/7cb92007-d762-4a0a-b2cd-30e9fbace1e8/preregistrations",
+  "registration_open": true,
+  "prereg_close": "2027-01-16",
+  "venue_name": "Unity Fencing Academy",
+  "events": [
+   {
+    "name": "Unsanctioned Y14 Mixed Epee",
+    "when": "Jan 16 9:30AM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "mixed",
+    "age": "Y14",
+    "rating_limit": "Open",
+    "start": "2027-01-16T09:30"
+   },
+   {
+    "name": "Unrated Senior Mixed Foil",
+    "when": "Jan 16 9:30AM",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "mixed",
+    "age": "Senior",
+    "rating_limit": "Unrated",
+    "start": "2027-01-16T09:30"
+   },
+   {
+    "name": "Unrated Senior Mixed Epee",
+    "when": "Jan 16 12:00PM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "mixed",
+    "age": "Senior",
+    "rating_limit": "Unrated",
+    "start": "2027-01-16T12:00"
+   },
+   {
+    "name": "Unrated Senior Mixed Saber",
+    "when": "Jan 16 3:30PM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Senior",
+    "rating_limit": "Unrated",
+    "start": "2027-01-16T15:30"
+   },
+   {
+    "name": "Unsanctioned Y14 Mixed Foil",
+    "when": "Jan 16 3:30PM",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "mixed",
+    "age": "Y14",
+    "rating_limit": "Open",
+    "start": "2027-01-16T15:30"
+   }
+  ]
+ },
+ {
+  "source": "askfred",
+  "id": "a84429e4-4004-4619-beb3-fa6832a71f7a",
+  "name": "Spring Fling",
+  "address": "464b Greene St, Augusta, GA 30901 US",
+  "venue": "Augusta, GA",
+  "start": "2027-04-17",
+  "end": "2027-04-18",
+  "distance": 426,
+  "url": "https://www.askfred.net/tournaments/a84429e4-4004-4619-beb3-fa6832a71f7a",
+  "register_url": "https://www.askfred.net/tournaments/a84429e4-4004-4619-beb3-fa6832a71f7a/preregister",
+  "whos_coming_url": "https://www.askfred.net/tournaments/a84429e4-4004-4619-beb3-fa6832a71f7a/preregistrations",
+  "registration_open": true,
+  "prereg_close": "2027-04-17",
+  "venue_name": "Augusta Fencers Club ",
+  "events": [
+   {
+    "name": "E & Under Mixed Foil",
+    "when": "Apr 17 9:00AM",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "mixed",
+    "age": "None",
+    "rating_limit": "EUnder",
+    "start": "2027-04-17T09:00"
+   },
+   {
+    "name": "Mixed Saber",
+    "when": "Apr 17 10:00AM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "None",
+    "rating_limit": "Open",
+    "start": "2027-04-17T10:00"
+   },
+   {
+    "name": "Y12 Mixed Foil",
+    "when": "Apr 17 12:00PM",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "mixed",
+    "age": "Y12",
+    "rating_limit": "Open",
+    "start": "2027-04-17T12:00"
+   },
+   {
+    "name": "Y12 Mixed Saber",
+    "when": "Apr 17 1:30PM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Y12",
+    "rating_limit": "Open",
+    "start": "2027-04-17T13:30"
+   },
+   {
+    "name": "Mixed Foil",
+    "when": "Apr 17 2:00PM",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "mixed",
+    "age": "None",
+    "rating_limit": "Open",
+    "start": "2027-04-17T14:00"
+   },
+   {
+    "name": "E & Under Mixed Epee",
+    "when": "Apr 18 9:30AM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "mixed",
+    "age": "None",
+    "rating_limit": "EUnder",
+    "start": "2027-04-18T09:30"
+   },
+   {
+    "name": "Mixed Epee",
+    "when": "Apr 18 12:30PM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "mixed",
+    "age": "None",
+    "rating_limit": "Open",
+    "start": "2027-04-18T12:30"
+   },
+   {
+    "name": "Y12 Mixed Epee",
+    "when": "Apr 18 3:00PM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "mixed",
+    "age": "Y12",
+    "rating_limit": "Open",
+    "start": "2027-04-18T15:00"
+   }
+  ]
+ },
+ {
+  "source": "askfred",
+  "id": "d2c8390f-0dd9-40bb-a260-4ab7bc28a0e3",
+  "name": "SIFA Championships 2027 (College only)",
+  "address": "3700 Atlanta Hwy, Athens, GA 30606 US",
+  "venue": "Athens, GA",
+  "start": "2027-01-30",
+  "end": "2027-01-31",
+  "distance": 460,
+  "url": "https://www.askfred.net/tournaments/d2c8390f-0dd9-40bb-a260-4ab7bc28a0e3",
+  "register_url": "https://www.askfred.net/tournaments/d2c8390f-0dd9-40bb-a260-4ab7bc28a0e3/preregister",
+  "whos_coming_url": "https://www.askfred.net/tournaments/d2c8390f-0dd9-40bb-a260-4ab7bc28a0e3/preregistrations",
+  "registration_open": true,
+  "prereg_close": "2027-01-18",
+  "venue_name": "Georgia Square Mall",
+  "events": [
+   {
+    "name": "Unsanctioned Women's Foil Team",
+    "when": "Jan 30 6:00AM",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "women",
+    "age": "None",
+    "rating_limit": "Open",
+    "start": "2027-01-30T06:00"
+   },
+   {
+    "name": "Unsanctioned Men's Saber",
+    "when": "Jan 30 6:00AM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "men",
+    "age": "None",
+    "rating_limit": "Open",
+    "start": "2027-01-30T06:00"
+   },
+   {
+    "name": "Unsanctioned Men's Epee Team",
+    "when": "Jan 30 6:00AM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "men",
+    "age": "None",
+    "rating_limit": "Open",
+    "start": "2027-01-30T06:00"
+   },
+   {
+    "name": "Unsanctioned Men's Saber Team",
+    "when": "Jan 30 6:00AM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "men",
+    "age": "None",
+    "rating_limit": "Open",
+    "start": "2027-01-30T06:00"
+   },
+   {
+    "name": "Unsanctioned Women's Foil",
+    "when": "Jan 30 6:00AM",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "women",
+    "age": "None",
+    "rating_limit": "Open",
+    "start": "2027-01-30T06:00"
+   },
+   {
+    "name": "Unsanctioned Men's Epee",
+    "when": "Jan 30 6:00AM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "men",
+    "age": "None",
+    "rating_limit": "Open",
+    "start": "2027-01-30T06:00"
+   },
+   {
+    "name": "Unsanctioned Women's Saber Team",
+    "when": "Jan 31 6:00AM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "women",
+    "age": "None",
+    "rating_limit": "Open",
+    "start": "2027-01-31T06:00"
+   },
+   {
+    "name": "Unsanctioned Women's Saber",
+    "when": "Jan 31 6:00AM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "women",
+    "age": "None",
+    "rating_limit": "Open",
+    "start": "2027-01-31T06:00"
+   },
+   {
+    "name": "Unsanctioned Women's Epee Team",
+    "when": "Jan 31 6:00AM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "women",
+    "age": "None",
+    "rating_limit": "Open",
+    "start": "2027-01-31T06:00"
+   },
+   {
+    "name": "Unsanctioned Men's Foil Team",
+    "when": "Jan 31 6:00AM",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "men",
+    "age": "None",
+    "rating_limit": "Open",
+    "start": "2027-01-31T06:00"
+   },
+   {
+    "name": "Unsanctioned Men's Foil",
+    "when": "Jan 31 6:00AM",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "men",
+    "age": "None",
+    "rating_limit": "Open",
+    "start": "2027-01-31T06:00"
+   },
+   {
+    "name": "Unsanctioned Women's Epee",
+    "when": "Jan 31 6:00AM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "women",
+    "age": "None",
+    "rating_limit": "Open",
+    "start": "2027-01-31T06:00"
+   }
+  ]
+ },
+ {
+  "source": "askfred",
+  "id": "900b42d7-908c-472a-9aea-e3de4d4daf68",
+  "name": "Athens Fencing Open 2027",
+  "address": "3700 Atlanta Hwy, Athens, GA 30606 US",
+  "venue": "Athens, GA",
+  "start": "2027-01-23",
+  "end": "2027-01-24",
+  "distance": 460,
+  "url": "https://www.askfred.net/tournaments/900b42d7-908c-472a-9aea-e3de4d4daf68",
+  "register_url": "https://www.askfred.net/tournaments/900b42d7-908c-472a-9aea-e3de4d4daf68/preregister",
+  "whos_coming_url": "https://www.askfred.net/tournaments/900b42d7-908c-472a-9aea-e3de4d4daf68/preregistrations",
+  "registration_open": true,
+  "prereg_close": "2027-01-22",
+  "venue_name": "Georgia Square Mall",
+  "events": [
+   {
+    "name": "Senior Mixed Foil",
+    "when": "Jan 23 9:00AM",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "mixed",
+    "age": "Senior",
+    "rating_limit": "Open",
+    "start": "2027-01-23T09:00"
+   },
+   {
+    "name": "D & Under (Div 3) Senior Men's Saber",
+    "when": "Jan 23 11:00AM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "men",
+    "age": "Senior",
+    "rating_limit": "Div3",
+    "start": "2027-01-23T11:00"
+   },
+   {
+    "name": "Senior Women's Saber",
+    "when": "Jan 23 12:00PM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "women",
+    "age": "Senior",
+    "rating_limit": "Open",
+    "start": "2027-01-23T12:00"
+   },
+   {
+    "name": "Senior Mixed Saber",
+    "when": "Jan 23 2:30PM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Senior",
+    "rating_limit": "Open",
+    "start": "2027-01-23T14:30"
+   },
+   {
+    "name": "D & Under (Div 3) Senior Men's Epee",
+    "when": "Jan 24 10:00AM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "men",
+    "age": "Senior",
+    "rating_limit": "Div3",
+    "start": "2027-01-24T10:00"
+   },
+   {
+    "name": "Senior Women's Epee",
+    "when": "Jan 24 11:00AM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "women",
+    "age": "Senior",
+    "rating_limit": "Open",
+    "start": "2027-01-24T11:00"
+   },
+   {
+    "name": "Senior Mixed Epee",
+    "when": "Jan 24 2:00PM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "mixed",
+    "age": "Senior",
+    "rating_limit": "Open",
+    "start": "2027-01-24T14:00"
+   }
+  ]
+ },
+ {
+  "source": "askfred",
+  "id": "8fa02ec8-5dc9-42a4-95c7-cc58c8082f2c",
+  "name": "Novice Youth Epee Saber",
+  "address": "819 Pickens Industrial Dr, Marietta, GA 30062 USA",
+  "venue": "Marietta, GA 30062 USA",
+  "start": "2027-01-16",
+  "end": "2027-01-17",
+  "distance": 473,
+  "url": "https://www.askfred.net/tournaments/8fa02ec8-5dc9-42a4-95c7-cc58c8082f2c",
+  "register_url": "https://www.askfred.net/tournaments/8fa02ec8-5dc9-42a4-95c7-cc58c8082f2c/preregister",
+  "whos_coming_url": "https://www.askfred.net/tournaments/8fa02ec8-5dc9-42a4-95c7-cc58c8082f2c/preregistrations",
+  "registration_open": true,
+  "prereg_close": "2027-01-17",
+  "venue_name": "Premier Fencing Alliance",
+  "events": [
+   {
+    "name": "Unsanctioned Y12 Mixed Saber",
+    "when": "Jan 16 1:00PM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Y12",
+    "rating_limit": "Open",
+    "start": "2027-01-16T13:00"
+   },
+   {
+    "name": "Unsanctioned Y12 Mixed Epee",
+    "when": "Jan 17 9:30AM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "mixed",
+    "age": "Y12",
+    "rating_limit": "Open",
+    "start": "2027-01-17T09:30"
+   },
+   {
+    "name": "Unsanctioned Y14 Mixed Epee",
+    "when": "Jan 17 9:30AM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "mixed",
+    "age": "Y14",
+    "rating_limit": "Open",
+    "start": "2027-01-17T09:30"
+   }
+  ]
+ },
+ {
+  "source": "askfred",
   "id": "dc4dcb0a-bfa3-49c0-a8c5-96cfd16fc96d",
   "name": "The Southern Y8/RYC/RJCC/ROC (VET/D1A/DV2)/RPC/TEAM",
   "address": "2115 Sports Center Way, Myrtle Beach, South Carolina 29577 US",
@@ -1698,6 +2878,112 @@
     "age": "Junior",
     "rating_limit": "Open",
     "start": "2026-12-13T08:00"
+   }
+  ]
+ },
+ {
+  "source": "askfred",
+  "id": "6e3cfc58-83eb-4e19-ac22-77defadd1755",
+  "name": "LA Div: Rodolph Memorial 3 weapon Open w/ U rated epee",
+  "address": "2340 Severn Ave, Metairie, LA 70001 US",
+  "venue": "Metairie, LA",
+  "start": "2026-12-19",
+  "end": "2026-12-19",
+  "distance": 498,
+  "url": "https://www.askfred.net/tournaments/6e3cfc58-83eb-4e19-ac22-77defadd1755",
+  "register_url": "https://www.askfred.net/tournaments/6e3cfc58-83eb-4e19-ac22-77defadd1755/preregister",
+  "whos_coming_url": "https://www.askfred.net/tournaments/6e3cfc58-83eb-4e19-ac22-77defadd1755/preregistrations",
+  "registration_open": true,
+  "prereg_close": "2026-12-17",
+  "venue_name": "Italian American Bocce Club",
+  "events": [
+   {
+    "name": "Senior Mixed Saber",
+    "when": "Dec 19 9:00AM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Senior",
+    "rating_limit": "Open",
+    "start": "2026-12-19T09:00"
+   },
+   {
+    "name": "Senior Mixed Foil",
+    "when": "Dec 19 9:45AM",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "mixed",
+    "age": "Senior",
+    "rating_limit": "Open",
+    "start": "2026-12-19T09:45"
+   },
+   {
+    "name": "Senior Mixed Epee",
+    "when": "Dec 19 11:45AM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "mixed",
+    "age": "Senior",
+    "rating_limit": "Open",
+    "start": "2026-12-19T11:45"
+   },
+   {
+    "name": "Unrated Senior Mixed Epee",
+    "when": "Dec 19 1:15PM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "mixed",
+    "age": "Senior",
+    "rating_limit": "Unrated",
+    "start": "2026-12-19T13:15"
+   }
+  ]
+ },
+ {
+  "source": "askfred",
+  "id": "5a554c9b-d1c6-4eff-901e-05ba728253b9",
+  "name": "The Rudolph Memorial Youth 3 Weapon Demo",
+  "address": "2340 Severn Ave, Metairie, LA 70001 US",
+  "venue": "Metairie, LA",
+  "start": "2026-12-19",
+  "end": "2026-12-19",
+  "distance": 498,
+  "url": "https://www.askfred.net/tournaments/5a554c9b-d1c6-4eff-901e-05ba728253b9",
+  "register_url": "https://www.askfred.net/tournaments/5a554c9b-d1c6-4eff-901e-05ba728253b9/preregister",
+  "whos_coming_url": "https://www.askfred.net/tournaments/5a554c9b-d1c6-4eff-901e-05ba728253b9/preregistrations",
+  "registration_open": true,
+  "prereg_close": "2026-12-16",
+  "venue_name": "Italian American Bocce Club",
+  "events": [
+   {
+    "name": "Unsanctioned Y12 Mixed Foil",
+    "when": "Dec 19 8:30AM",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "mixed",
+    "age": "Y12",
+    "rating_limit": "Open",
+    "start": "2026-12-19T08:30"
+   },
+   {
+    "name": "Unsanctioned Y12 Mixed Epee",
+    "when": "Dec 19 9:15AM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "mixed",
+    "age": "Y12",
+    "rating_limit": "Open",
+    "start": "2026-12-19T09:15"
+   },
+   {
+    "name": "Unsanctioned Y12 Mixed Saber",
+    "when": "Dec 19 11:00AM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "Y12",
+    "rating_limit": "Open",
+    "start": "2026-12-19T11:00"
    }
   ]
  }
