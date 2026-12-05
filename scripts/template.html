@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!--PUBLIC--><title>Y14 Women's Saber · Tournament Finder</title>
-<meta name="description" content="Upcoming Y14 women's saber tournaments: local, Region 6 circuit and national. Updated daily."><!--/PUBLIC-->
+<!--PUBLIC--><title>Women's Saber (born 2013) · Tournament Finder</title>
+<meta name="description" content="Upcoming women's saber tournaments for a fencer born in 2013: local, Region 6 circuit and national. Updated daily."><!--/PUBLIC-->
 <!--STATS--><title>{{NAME}} · Fencing</title>
 <meta name="robots" content="noindex, nofollow"><!--/STATS-->
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -174,7 +174,7 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:13px}
 <body>
 <header class="hero">
   <div class="wrap">
-    <!--PUBLIC--><div class="eyebrow">Y14 Women's Saber · {{SEASON}} season</div>
+    <!--PUBLIC--><div class="eyebrow">Women's Saber · born 2013 · {{SEASON}} season</div>
     <h1>Tournament finder</h1>
     <div class="meta">Local, {{HL_LABEL}} circuit and national events · updated daily</div>
     <div class="refreshed">Last refreshed {{UPDATED}}</div>
@@ -189,7 +189,7 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:13px}
 <!--STATS--><div class="wrap"><div class="tiles">{{TILES}}</div>
 </div><!--/STATS-->
 <nav class="sections"><div class="wrap">
-  <!--STATS--><a href="#results">Results</a><a href="#strength">Strength</a><a href="#stats">Season stats</a><!--/STATS--><!--PUBLIC--><a href="#soon">Next 6 months</a><a href="#upcoming">Local · Y14 ({{N_UP}})</a><a href="#circuit">Regional circuit</a><a href="#national">National</a><!--/PUBLIC-->
+  <!--STATS--><a href="#results">Results</a><a href="#strength">Strength</a><a href="#stats">Season stats</a><!--/STATS--><!--PUBLIC--><a href="#soon">Next 6 months</a><a href="#upcoming">Local ({{N_UP}})</a><a href="#circuit">Regional circuit</a><a href="#national">National</a><!--/PUBLIC-->
 </div></nav>
 
 <!--STATS--><p id="newbuild" hidden class="wrap stale" style="margin-top:12px">Newer data is available. <a href="" onclick="location.reload();return false">Reload</a> and enter the password.</p><!--/STATS-->
@@ -223,7 +223,7 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:13px}
   <aside class="side" id="soon">
     <div class="side-inner">
       <div class="kicker k-loc">Local</div><h2>AskFRED · next 6 months</h2>
-      <p class="lede small">Y14 saber tournaments. Tap one for details. <span class="hl-key">Blue</span> marks {{HL_LABEL}}.</p>
+      <p class="lede small">Saber tournaments with events she can enter. Tap one for details. <span class="hl-key">Blue</span> marks {{HL_LABEL}}.</p>
       <nav class="archive">{{SOON}}</nav>
     </div>
   </aside>
@@ -238,8 +238,8 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:13px}
   {{STALE}}
 
   <section id="upcoming">
-    <div class="kicker k-loc">Local</div><h2>Upcoming Y14 women's saber</h2>
-    <p class="lede">From AskFRED, within {{RADIUS}} miles of {{HOME}}. Only Y14 saber events open to girls (women's or mixed) are listed. Times shown are when check-in closes. <span class="hl-key">Blue</span> marks {{HL_LABEL}}. Within {{LOCAL_MI}} miles: {{N_LOCAL}}.</p>
+    <div class="kicker k-loc">Local</div><h2>Upcoming women's saber · born 2013</h2>
+    <p class="lede">From AskFRED, within {{RADIUS}} miles of {{HOME}}. Every saber event a girl born in 2013 can enter is listed (Y14, Cadet, Junior, Division, Unrated and Open; women's or mixed, within her rating). Times shown are when check-in closes. <span class="hl-key">Blue</span> marks {{HL_LABEL}}. Within {{LOCAL_MI}} miles: {{N_LOCAL}}.</p>
     <div class="filters" role="group" aria-label="Filter tournaments">
       <button class="chip" data-filter="all" aria-pressed="true">All</button>
       <button class="chip" data-filter="local" aria-pressed="false">Within {{LOCAL_MI}} mi</button>

@@ -19,9 +19,7 @@
     "longitude": -82.5307
   },
   "upcoming_filter": {
-    "ages": [
-      "Y14"
-    ],
+    "ages": [],
     "genders": [
       "women",
       "mixed"
