@@ -1,285 +1,6 @@
 {
- "generated": "2026-12-07T03:30:41.417982+00:00",
+ "generated": "2026-12-07T23:48:11.511224+00:00",
  "askfred": [
-  {
-   "source": "askfred",
-   "id": "c798312e-e648-43a1-bd4c-1ba252796c63",
-   "name": "USF 14th Annual Fall Tournament",
-   "address": "12301 USF Genshaft Dr, Tampa, FL 33620 USA",
-   "venue": "Tampa, FL 33620 USA",
-   "start": "2026-12-05",
-   "end": "2026-12-06",
-   "distance": 51,
-   "url": "https://www.askfred.net/tournaments/c798312e-e648-43a1-bd4c-1ba252796c63",
-   "register_url": "",
-   "whos_coming_url": "https://www.askfred.net/tournaments/c798312e-e648-43a1-bd4c-1ba252796c63/preregistrations",
-   "registration_open": false,
-   "prereg_close": "2026-12-04",
-   "venue_name": "USF Rec Center North Gym",
-   "events": [
-    {
-     "name": "Div 1A Senior Mixed Epee",
-     "when": "Dec 5 8:45AM",
-     "estimate": "",
-     "weapon": "epee",
-     "gender": "mixed",
-     "age": "Senior",
-     "rating_limit": "Div1A",
-     "start": "2026-12-05T08:45"
-    },
-    {
-     "name": "Div 1A Senior Women's Epee",
-     "when": "Dec 5 10:15AM",
-     "estimate": "",
-     "weapon": "epee",
-     "gender": "women",
-     "age": "Senior",
-     "rating_limit": "Div1A",
-     "start": "2026-12-05T10:15"
-    },
-    {
-     "name": "C & Under (Div 2) Senior Mixed Epee",
-     "when": "Dec 5 2:15PM",
-     "estimate": "",
-     "weapon": "epee",
-     "gender": "mixed",
-     "age": "Senior",
-     "rating_limit": "Div2",
-     "start": "2026-12-05T14:15"
-    },
-    {
-     "name": "Div 1A Senior Mixed Foil",
-     "when": "Dec 6 8:45AM",
-     "estimate": "",
-     "weapon": "foil",
-     "gender": "mixed",
-     "age": "Senior",
-     "rating_limit": "Div1A",
-     "start": "2026-12-06T08:45"
-    },
-    {
-     "name": "Div 1A Senior Mixed Saber",
-     "when": "Dec 6 10:15AM",
-     "estimate": "",
-     "weapon": "saber",
-     "gender": "mixed",
-     "age": "Senior",
-     "rating_limit": "Div1A",
-     "start": "2026-12-06T10:15"
-    },
-    {
-     "name": "C & Under (Div 2) Senior Mixed Foil",
-     "when": "Dec 6 1:45PM",
-     "estimate": "",
-     "weapon": "foil",
-     "gender": "mixed",
-     "age": "Senior",
-     "rating_limit": "Div2",
-     "start": "2026-12-06T13:45"
-    },
-    {
-     "name": "D & Under (Div 3) Senior Mixed Saber",
-     "when": "Dec 6 2:45PM",
-     "estimate": "",
-     "weapon": "saber",
-     "gender": "mixed",
-     "age": "Senior",
-     "rating_limit": "Div3",
-     "start": "2026-12-06T14:45"
-    }
-   ],
-   "eligible": [
-    {
-     "name": "Div 1A Senior Mixed Saber",
-     "when": "Dec 6 10:15AM",
-     "estimate": "",
-     "weapon": "saber",
-     "gender": "mixed",
-     "age": "Senior",
-     "rating_limit": "Div1A",
-     "start": "2026-12-06T10:15"
-    },
-    {
-     "name": "D & Under (Div 3) Senior Mixed Saber",
-     "when": "Dec 6 2:45PM",
-     "estimate": "",
-     "weapon": "saber",
-     "gender": "mixed",
-     "age": "Senior",
-     "rating_limit": "Div3",
-     "start": "2026-12-06T14:45"
-    }
-   ],
-   "tags": [],
-   "tier": "local",
-   "hl": true
-  },
-  {
-   "source": "askfred",
-   "id": "7e5c7a16-04a1-4d3a-8e82-195e1144d487",
-   "name": "ALLE Fall Saber Cup'26 (Y-8 Mx, Y-10 Mx, Y-12 Mx, Y-14 Mx)",
-   "address": "5402 NW 36th Ave, Fort Lauderdale, FL 33309 US",
-   "venue": "Fort Lauderdale, FL",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "distance": 164,
-   "url": "https://www.askfred.net/tournaments/7e5c7a16-04a1-4d3a-8e82-195e1144d487",
-   "register_url": "https://www.askfred.net/tournaments/7e5c7a16-04a1-4d3a-8e82-195e1144d487/preregister",
-   "whos_coming_url": "https://www.askfred.net/tournaments/7e5c7a16-04a1-4d3a-8e82-195e1144d487/preregistrations",
-   "registration_open": true,
-   "prereg_close": "2026-12-06",
-   "venue_name": "Alle Fencing Club",
-   "events": [
-    {
-     "name": "Y8 Mixed Saber",
-     "when": "Dec 6 9:00AM",
-     "estimate": "",
-     "weapon": "saber",
-     "gender": "mixed",
-     "age": "Y8",
-     "rating_limit": "Open",
-     "start": "2026-12-06T09:00"
-    },
-    {
-     "name": "Y10 Mixed Saber",
-     "when": "Dec 6 11:00AM",
-     "estimate": "",
-     "weapon": "saber",
-     "gender": "mixed",
-     "age": "Y10",
-     "rating_limit": "Open",
-     "start": "2026-12-06T11:00"
-    },
-    {
-     "name": "Y12 Mixed Saber",
-     "when": "Dec 6 1:00PM",
-     "estimate": "",
-     "weapon": "saber",
-     "gender": "mixed",
-     "age": "Y12",
-     "rating_limit": "Open",
-     "start": "2026-12-06T13:00"
-    },
-    {
-     "name": "Y14 Mixed Saber",
-     "when": "Dec 6 3:00PM",
-     "estimate": "",
-     "weapon": "saber",
-     "gender": "mixed",
-     "age": "Y14",
-     "rating_limit": "Open",
-     "start": "2026-12-06T15:00"
-    }
-   ],
-   "eligible": [
-    {
-     "name": "Y14 Mixed Saber",
-     "when": "Dec 6 3:00PM",
-     "estimate": "",
-     "weapon": "saber",
-     "gender": "mixed",
-     "age": "Y14",
-     "rating_limit": "Open",
-     "start": "2026-12-06T15:00"
-    }
-   ],
-   "tags": [],
-   "tier": "regional",
-   "hl": true
-  },
-  {
-   "source": "askfred",
-   "id": "c04347e4-62b7-45d9-a0e4-608fda886687",
-   "name": "****NFFC CLUB MEMBERS ONLY****NFFC CUP I 2026-2027",
-   "address": "190 Thomas Industry Wy  St. Augustine, FL 32095, Si. Augustine, FL 32095 US",
-   "venue": "Si. Augustine, FL",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "distance": null,
-   "url": "https://www.askfred.net/tournaments/c04347e4-62b7-45d9-a0e4-608fda886687",
-   "register_url": "https://www.askfred.net/tournaments/c04347e4-62b7-45d9-a0e4-608fda886687/preregister",
-   "whos_coming_url": "https://www.askfred.net/tournaments/c04347e4-62b7-45d9-a0e4-608fda886687/preregistrations",
-   "registration_open": true,
-   "prereg_close": "2026-12-06",
-   "venue_name": "Holey Ballz",
-   "events": [
-    {
-     "name": "Unsanctioned Y8 Mixed Saber",
-     "when": "Dec 6 9:00AM",
-     "estimate": "",
-     "weapon": "saber",
-     "gender": "mixed",
-     "age": "Y8",
-     "rating_limit": "Open",
-     "start": "2026-12-06T09:00"
-    },
-    {
-     "name": "Unsanctioned Y12 Mixed Saber",
-     "when": "Dec 6 9:00AM",
-     "estimate": "",
-     "weapon": "saber",
-     "gender": "mixed",
-     "age": "Y12",
-     "rating_limit": "Open",
-     "start": "2026-12-06T09:00"
-    },
-    {
-     "name": "Unsanctioned Y14 Mixed Saber",
-     "when": "Dec 6 10:30AM",
-     "estimate": "",
-     "weapon": "saber",
-     "gender": "mixed",
-     "age": "Y14",
-     "rating_limit": "Open",
-     "start": "2026-12-06T10:30"
-    },
-    {
-     "name": "Unsanctioned Y10 Mixed Saber",
-     "when": "Dec 6 10:30AM",
-     "estimate": "",
-     "weapon": "saber",
-     "gender": "mixed",
-     "age": "Y10",
-     "rating_limit": "Open",
-     "start": "2026-12-06T10:30"
-    },
-    {
-     "name": "Unsanctioned Senior Mixed Saber",
-     "when": "Dec 6 10:30AM",
-     "estimate": "",
-     "weapon": "saber",
-     "gender": "mixed",
-     "age": "Senior",
-     "rating_limit": "Open",
-     "start": "2026-12-06T10:30"
-    }
-   ],
-   "eligible": [
-    {
-     "name": "Unsanctioned Y14 Mixed Saber",
-     "when": "Dec 6 10:30AM",
-     "estimate": "",
-     "weapon": "saber",
-     "gender": "mixed",
-     "age": "Y14",
-     "rating_limit": "Open",
-     "start": "2026-12-06T10:30"
-    },
-    {
-     "name": "Unsanctioned Senior Mixed Saber",
-     "when": "Dec 6 10:30AM",
-     "estimate": "",
-     "weapon": "saber",
-     "gender": "mixed",
-     "age": "Senior",
-     "rating_limit": "Open",
-     "start": "2026-12-06T10:30"
-    }
-   ],
-   "tags": [],
-   "tier": "regional",
-   "hl": true
-  },
   {
    "source": "askfred",
    "id": "dc4dcb0a-bfa3-49c0-a8c5-96cfd16fc96d",
@@ -1155,6 +876,109 @@
    ],
    "tags": [],
    "tier": "regional",
+   "hl": true
+  },
+  {
+   "source": "askfred",
+   "id": "e0612f5a-091b-4e89-b8d4-0e2f29da67bb",
+   "name": "Bergen Saber Cup",
+   "address": "2427 Porter Lake Dr Unit 7&8, Sarasota, FL 34238 US",
+   "venue": "Sarasota, FL",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "distance": 0,
+   "url": "https://www.askfred.net/tournaments/e0612f5a-091b-4e89-b8d4-0e2f29da67bb",
+   "register_url": "https://www.askfred.net/tournaments/e0612f5a-091b-4e89-b8d4-0e2f29da67bb/preregister",
+   "whos_coming_url": "https://www.askfred.net/tournaments/e0612f5a-091b-4e89-b8d4-0e2f29da67bb/preregistrations",
+   "registration_open": true,
+   "prereg_close": "2027-01-03",
+   "venue_name": "Bergen Fencing Club ",
+   "events": [
+    {
+     "name": "Y10 Mixed Saber",
+     "when": "Jan 3 9:30AM",
+     "estimate": "",
+     "weapon": "saber",
+     "gender": "mixed",
+     "age": "Y10",
+     "rating_limit": "Open",
+     "start": "2027-01-03T09:30"
+    },
+    {
+     "name": "Y14 Mixed Saber",
+     "when": "Jan 3 10:00AM",
+     "estimate": "",
+     "weapon": "saber",
+     "gender": "mixed",
+     "age": "Y14",
+     "rating_limit": "Open",
+     "start": "2027-01-03T10:00"
+    },
+    {
+     "name": "Y12 Mixed Saber",
+     "when": "Jan 3 11:30AM",
+     "estimate": "",
+     "weapon": "saber",
+     "gender": "mixed",
+     "age": "Y12",
+     "rating_limit": "Open",
+     "start": "2027-01-03T11:30"
+    },
+    {
+     "name": "Cadet Mixed Saber",
+     "when": "Jan 3 11:30AM",
+     "estimate": "",
+     "weapon": "saber",
+     "gender": "mixed",
+     "age": "Cadet",
+     "rating_limit": "Open",
+     "start": "2027-01-03T11:30"
+    },
+    {
+     "name": "Senior Mixed Saber",
+     "when": "Jan 3 2:15PM",
+     "estimate": "",
+     "weapon": "saber",
+     "gender": "mixed",
+     "age": "Senior",
+     "rating_limit": "Open",
+     "start": "2027-01-03T14:15"
+    }
+   ],
+   "eligible": [
+    {
+     "name": "Y14 Mixed Saber",
+     "when": "Jan 3 10:00AM",
+     "estimate": "",
+     "weapon": "saber",
+     "gender": "mixed",
+     "age": "Y14",
+     "rating_limit": "Open",
+     "start": "2027-01-03T10:00"
+    },
+    {
+     "name": "Cadet Mixed Saber",
+     "when": "Jan 3 11:30AM",
+     "estimate": "",
+     "weapon": "saber",
+     "gender": "mixed",
+     "age": "Cadet",
+     "rating_limit": "Open",
+     "start": "2027-01-03T11:30"
+    },
+    {
+     "name": "Senior Mixed Saber",
+     "when": "Jan 3 2:15PM",
+     "estimate": "",
+     "weapon": "saber",
+     "gender": "mixed",
+     "age": "Senior",
+     "rating_limit": "Open",
+     "start": "2027-01-03T14:15"
+    }
+   ],
+   "tags": [],
+   "tier": "local",
    "hl": true
   },
   {
@@ -3545,29 +3369,6 @@
   }
  ],
  "circuit": [
-  {
-   "source": "usaf-regional",
-   "name": "December SJCC",
-   "start": "2026-12-04",
-   "end": "2026-12-06",
-   "region": "National",
-   "circuits": [],
-   "contested": [
-    "CDT",
-    "JNR"
-   ],
-   "other": "",
-   "city": "Milwaukee",
-   "state": "WI",
-   "notes": "",
-   "eligible_codes": [
-    "CDT",
-    "JNR"
-   ],
-   "own_region": false,
-   "notes_extra": [],
-   "askfred": null
-  },
   {
    "source": "usaf-regional",
    "name": "The Southern Y8/RYC/RJCC/ROC (VET/D1A/DV2)/RPC/TEAM",
@@ -7952,23 +7753,6 @@
  "national": [
   {
    "source": "usaf",
-   "name": "December 2026 SJCC",
-   "when": "Dec. 4–6, 2026",
-   "location": "Milwaukee, Wis.",
-   "start": "2026-12-04",
-   "end": "2026-12-06",
-   "categories": "Junior, Cadet",
-   "notes": [
-    "Baird Center"
-   ],
-   "url": "https://www.usafencing.org/2026-december-sjcc",
-   "fits": [
-    "Cadet",
-    "Junior"
-   ]
-  },
-  {
-   "source": "usaf",
    "name": "2027 Junior Olympics and Para NAC",
    "when": "Jan. 8–11, 2027",
    "location": "Oklahoma City",
@@ -8099,6 +7883,18 @@
    "start": "2027-11-12",
    "end": "2027-11-15",
    "categories": "Las Vegas Convention Center",
+   "notes": [],
+   "url": "",
+   "fits": []
+  },
+  {
+   "source": "usaf",
+   "name": "December 2027 SJCC",
+   "when": "Dec. 3–5, 2027",
+   "location": "Raleigh, N.C.",
+   "start": "2027-12-03",
+   "end": "2027-12-05",
+   "categories": "Atlantic Union Bank Convention Center",
    "notes": [],
    "url": "",
    "fits": []

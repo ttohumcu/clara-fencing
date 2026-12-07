@@ -141,5 +141,16 @@
   "categories": "Las Vegas Convention Center",
   "notes": [],
   "url": ""
+ },
+ {
+  "source": "usaf",
+  "name": "December 2027 SJCC",
+  "when": "Dec. 3–5, 2027",
+  "location": "Raleigh, N.C.",
+  "start": "2027-12-03",
+  "end": "2027-12-05",
+  "categories": "Atlantic Union Bank Convention Center",
+  "notes": [],
+  "url": ""
  }
 ]
