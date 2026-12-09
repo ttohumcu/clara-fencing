@@ -327,94 +327,6 @@
  },
  {
   "source": "askfred",
-  "id": "c798312e-e648-43a1-bd4c-1ba252796c63",
-  "name": "USF 14th Annual Fall Tournament",
-  "address": "12301 USF Genshaft Dr, Tampa, FL 33620 USA",
-  "venue": "Tampa, FL 33620 USA",
-  "start": "2026-12-05",
-  "end": "2026-12-06",
-  "distance": 51,
-  "url": "https://www.askfred.net/tournaments/c798312e-e648-43a1-bd4c-1ba252796c63",
-  "register_url": "",
-  "whos_coming_url": "https://www.askfred.net/tournaments/c798312e-e648-43a1-bd4c-1ba252796c63/preregistrations",
-  "registration_open": false,
-  "prereg_close": "2026-12-04",
-  "venue_name": "USF Rec Center North Gym",
-  "events": [
-   {
-    "name": "Div 1A Senior Mixed Epee",
-    "when": "Dec 5 8:45AM",
-    "estimate": "A2",
-    "weapon": "epee",
-    "gender": "mixed",
-    "age": "Senior",
-    "rating_limit": "Div1A",
-    "start": "2026-12-05T08:45"
-   },
-   {
-    "name": "Div 1A Senior Women's Epee",
-    "when": "Dec 5 10:15AM",
-    "estimate": "E1",
-    "weapon": "epee",
-    "gender": "women",
-    "age": "Senior",
-    "rating_limit": "Div1A",
-    "start": "2026-12-05T10:15"
-   },
-   {
-    "name": "C & Under (Div 2) Senior Mixed Epee",
-    "when": "Dec 5 2:15PM",
-    "estimate": "E1",
-    "weapon": "epee",
-    "gender": "mixed",
-    "age": "Senior",
-    "rating_limit": "Div2",
-    "start": "2026-12-05T14:15"
-   },
-   {
-    "name": "Div 1A Senior Mixed Foil",
-    "when": "Dec 6 8:45AM",
-    "estimate": "B1",
-    "weapon": "foil",
-    "gender": "mixed",
-    "age": "Senior",
-    "rating_limit": "Div1A",
-    "start": "2026-12-06T08:45"
-   },
-   {
-    "name": "Div 1A Senior Mixed Saber",
-    "when": "Dec 6 10:15AM",
-    "estimate": "C2",
-    "weapon": "saber",
-    "gender": "mixed",
-    "age": "Senior",
-    "rating_limit": "Div1A",
-    "start": "2026-12-06T10:15"
-   },
-   {
-    "name": "C & Under (Div 2) Senior Mixed Foil",
-    "when": "Dec 6 1:45PM",
-    "estimate": "E1",
-    "weapon": "foil",
-    "gender": "mixed",
-    "age": "Senior",
-    "rating_limit": "Div2",
-    "start": "2026-12-06T13:45"
-   },
-   {
-    "name": "D & Under (Div 3) Senior Mixed Saber",
-    "when": "Dec 6 2:45PM",
-    "estimate": "D1",
-    "weapon": "saber",
-    "gender": "mixed",
-    "age": "Senior",
-    "rating_limit": "Div3",
-    "start": "2026-12-06T14:45"
-   }
-  ]
- },
- {
-  "source": "askfred",
   "id": "58658855-c1ee-4bbe-b9a5-951a060790ce",
   "name": "7th ANNUAL SWORD MASTER CUP \"Holiday Cheer\" 2026",
   "address": "1915 S. Dean Rd., Orlando, Florida 32825 US",
@@ -2428,6 +2340,44 @@
     "age": "Y14",
     "rating_limit": "Open",
     "start": "2027-01-17T09:30"
+   }
+  ]
+ },
+ {
+  "source": "askfred",
+  "id": "6c54e137-ee0d-4225-8424-64a22f8588ca",
+  "name": "Winter Georgia Fencing Duel (Saber and Epee)",
+  "address": "11130 State Bridge Rd, Johns Creek, GA 30022 US",
+  "venue": "Johns Creek, GA",
+  "start": "2026-12-27",
+  "end": "2026-12-27",
+  "distance": 475,
+  "url": "https://www.askfred.net/tournaments/6c54e137-ee0d-4225-8424-64a22f8588ca",
+  "register_url": "https://www.askfred.net/tournaments/6c54e137-ee0d-4225-8424-64a22f8588ca/preregister",
+  "whos_coming_url": "https://www.askfred.net/tournaments/6c54e137-ee0d-4225-8424-64a22f8588ca/preregistrations",
+  "registration_open": true,
+  "prereg_close": "2026-12-26",
+  "venue_name": "Alpha Fencing Academy",
+  "events": [
+   {
+    "name": "Unsanctioned Mixed Saber",
+    "when": "Dec 27 10:00AM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "None",
+    "rating_limit": "Open",
+    "start": "2026-12-27T10:00"
+   },
+   {
+    "name": "Unsanctioned Mixed Epee",
+    "when": "Dec 27 1:00PM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "mixed",
+    "age": "None",
+    "rating_limit": "Open",
+    "start": "2026-12-27T13:00"
    }
   ]
  },

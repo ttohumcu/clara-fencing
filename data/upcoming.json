@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T01:55:01.670620+00:00",
+ "generated": "2026-12-09T06:45:07.145500+00:00",
  "askfred": [
   {
    "source": "askfred",
@@ -872,6 +872,59 @@
      "age": "None",
      "rating_limit": "Open",
      "start": "2026-12-27T09:00"
+    }
+   ],
+   "tags": [],
+   "tier": "regional",
+   "hl": true
+  },
+  {
+   "source": "askfred",
+   "id": "6c54e137-ee0d-4225-8424-64a22f8588ca",
+   "name": "Winter Georgia Fencing Duel (Saber and Epee)",
+   "address": "11130 State Bridge Rd, Johns Creek, GA 30022 US",
+   "venue": "Johns Creek, GA",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "distance": 475,
+   "url": "https://www.askfred.net/tournaments/6c54e137-ee0d-4225-8424-64a22f8588ca",
+   "register_url": "https://www.askfred.net/tournaments/6c54e137-ee0d-4225-8424-64a22f8588ca/preregister",
+   "whos_coming_url": "https://www.askfred.net/tournaments/6c54e137-ee0d-4225-8424-64a22f8588ca/preregistrations",
+   "registration_open": true,
+   "prereg_close": "2026-12-26",
+   "venue_name": "Alpha Fencing Academy",
+   "events": [
+    {
+     "name": "Unsanctioned Mixed Saber",
+     "when": "Dec 27 10:00AM",
+     "estimate": "",
+     "weapon": "saber",
+     "gender": "mixed",
+     "age": "None",
+     "rating_limit": "Open",
+     "start": "2026-12-27T10:00"
+    },
+    {
+     "name": "Unsanctioned Mixed Epee",
+     "when": "Dec 27 1:00PM",
+     "estimate": "",
+     "weapon": "epee",
+     "gender": "mixed",
+     "age": "None",
+     "rating_limit": "Open",
+     "start": "2026-12-27T13:00"
+    }
+   ],
+   "eligible": [
+    {
+     "name": "Unsanctioned Mixed Saber",
+     "when": "Dec 27 10:00AM",
+     "estimate": "",
+     "weapon": "saber",
+     "gender": "mixed",
+     "age": "None",
+     "rating_limit": "Open",
+     "start": "2026-12-27T10:00"
     }
    ],
    "tags": [],
