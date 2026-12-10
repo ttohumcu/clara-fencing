@@ -1205,64 +1205,6 @@
  },
  {
   "source": "askfred",
-  "id": "7e5c7a16-04a1-4d3a-8e82-195e1144d487",
-  "name": "ALLE Fall Saber Cup'26 (Y-8 Mx, Y-10 Mx, Y-12 Mx, Y-14 Mx)",
-  "address": "5402 NW 36th Ave, Fort Lauderdale, FL 33309 US",
-  "venue": "Fort Lauderdale, FL",
-  "start": "2026-12-06",
-  "end": "2026-12-06",
-  "distance": 164,
-  "url": "https://www.askfred.net/tournaments/7e5c7a16-04a1-4d3a-8e82-195e1144d487",
-  "register_url": "",
-  "whos_coming_url": "https://www.askfred.net/tournaments/7e5c7a16-04a1-4d3a-8e82-195e1144d487/preregistrations",
-  "registration_open": false,
-  "prereg_close": "2026-12-06",
-  "venue_name": "Alle Fencing Club",
-  "events": [
-   {
-    "name": "Y8 Mixed Saber",
-    "when": "Dec 6 9:00AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
-    "age": "Y8",
-    "rating_limit": "Open",
-    "start": "2026-12-06T09:00"
-   },
-   {
-    "name": "Y10 Mixed Saber",
-    "when": "Dec 6 11:00AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
-    "age": "Y10",
-    "rating_limit": "Open",
-    "start": "2026-12-06T11:00"
-   },
-   {
-    "name": "Y12 Mixed Saber",
-    "when": "Dec 6 1:00PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
-    "age": "Y12",
-    "rating_limit": "Open",
-    "start": "2026-12-06T13:00"
-   },
-   {
-    "name": "Y14 Mixed Saber",
-    "when": "Dec 6 3:00PM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
-    "age": "Y14",
-    "rating_limit": "Open",
-    "start": "2026-12-06T15:00"
-   }
-  ]
- },
- {
-  "source": "askfred",
   "id": "6e772de8-2e24-44c4-b6c1-999897a8f017",
   "name": "Santa Fe Winter Wake-up",
   "address": "15400 Peggy Rd, Alachua, FL 32615 US",
@@ -1286,74 +1228,6 @@
     "age": "Senior",
     "rating_limit": "Unrated",
     "start": "2026-12-14T18:15"
-   }
-  ]
- },
- {
-  "source": "askfred",
-  "id": "c04347e4-62b7-45d9-a0e4-608fda886687",
-  "name": "****NFFC CLUB MEMBERS ONLY****NFFC CUP I 2026-2027",
-  "address": "190 Thomas Industry Wy  St. Augustine, FL 32095, Si. Augustine, FL 32095 US",
-  "venue": "Si. Augustine, FL",
-  "start": "2026-12-06",
-  "end": "2026-12-06",
-  "distance": null,
-  "url": "https://www.askfred.net/tournaments/c04347e4-62b7-45d9-a0e4-608fda886687",
-  "register_url": "",
-  "whos_coming_url": "https://www.askfred.net/tournaments/c04347e4-62b7-45d9-a0e4-608fda886687/preregistrations",
-  "registration_open": false,
-  "prereg_close": "2026-12-06",
-  "venue_name": "Holey Ballz",
-  "events": [
-   {
-    "name": "Unsanctioned Y8 Mixed Saber",
-    "when": "Dec 6 9:00AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
-    "age": "Y8",
-    "rating_limit": "Open",
-    "start": "2026-12-06T09:00"
-   },
-   {
-    "name": "Unsanctioned Y12 Mixed Saber",
-    "when": "Dec 6 9:00AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
-    "age": "Y12",
-    "rating_limit": "Open",
-    "start": "2026-12-06T09:00"
-   },
-   {
-    "name": "Unsanctioned Y14 Mixed Saber",
-    "when": "Dec 6 10:30AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
-    "age": "Y14",
-    "rating_limit": "Open",
-    "start": "2026-12-06T10:30"
-   },
-   {
-    "name": "Unsanctioned Y10 Mixed Saber",
-    "when": "Dec 6 10:30AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
-    "age": "Y10",
-    "rating_limit": "Open",
-    "start": "2026-12-06T10:30"
-   },
-   {
-    "name": "Unsanctioned Senior Mixed Saber",
-    "when": "Dec 6 10:30AM",
-    "estimate": "",
-    "weapon": "saber",
-    "gender": "mixed",
-    "age": "Senior",
-    "rating_limit": "Open",
-    "start": "2026-12-06T10:30"
    }
   ]
  },
