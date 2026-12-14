@@ -2257,6 +2257,84 @@
  },
  {
   "source": "askfred",
+  "id": "7237d372-4a5d-4f00-8df3-fe6c98ca72e6",
+  "name": "UGA Open 2027",
+  "address": "Mathis Dr, Gainesville, GA 30504 US",
+  "venue": "Gainesville, GA",
+  "start": "2027-03-13",
+  "end": "2027-03-14",
+  "distance": 487,
+  "url": "https://www.askfred.net/tournaments/7237d372-4a5d-4f00-8df3-fe6c98ca72e6",
+  "register_url": "https://www.askfred.net/tournaments/7237d372-4a5d-4f00-8df3-fe6c98ca72e6/preregister",
+  "whos_coming_url": "https://www.askfred.net/tournaments/7237d372-4a5d-4f00-8df3-fe6c98ca72e6/preregistrations",
+  "registration_open": true,
+  "prereg_close": "2027-03-10",
+  "venue_name": "Hugh Mills Fitness Center",
+  "events": [
+   {
+    "name": "Mixed Foil",
+    "when": "Mar 13 8:15AM",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "mixed",
+    "age": "None",
+    "rating_limit": "Open",
+    "start": "2027-03-13T08:15"
+   },
+   {
+    "name": "Mixed Saber",
+    "when": "Mar 13 9:15AM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "None",
+    "rating_limit": "Open",
+    "start": "2027-03-13T09:15"
+   },
+   {
+    "name": "D & Under (Div 3) Mixed Foil",
+    "when": "Mar 13 12:45PM",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "mixed",
+    "age": "None",
+    "rating_limit": "Div3",
+    "start": "2027-03-13T12:45"
+   },
+   {
+    "name": "D & Under (Div 3) Mixed Saber",
+    "when": "Mar 13 2:00PM",
+    "estimate": "",
+    "weapon": "saber",
+    "gender": "mixed",
+    "age": "None",
+    "rating_limit": "Div3",
+    "start": "2027-03-13T14:00"
+   },
+   {
+    "name": "Mixed Epee",
+    "when": "Mar 14 8:15AM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "mixed",
+    "age": "None",
+    "rating_limit": "Open",
+    "start": "2027-03-14T08:15"
+   },
+   {
+    "name": "D & Under (Div 3) Mixed Epee",
+    "when": "Mar 14 12:45PM",
+    "estimate": "",
+    "weapon": "epee",
+    "gender": "mixed",
+    "age": "None",
+    "rating_limit": "Div3",
+    "start": "2027-03-14T12:45"
+   }
+  ]
+ },
+ {
+  "source": "askfred",
   "id": "dc4dcb0a-bfa3-49c0-a8c5-96cfd16fc96d",
   "name": "The Southern Y8/RYC/RJCC/ROC (VET/D1A/DV2)/RPC/TEAM",
   "address": "2115 Sports Center Way, Myrtle Beach, South Carolina 29577 US",

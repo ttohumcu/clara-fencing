@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T09:40:37.427158+00:00",
+ "generated": "2026-12-14T01:52:25.220620+00:00",
  "askfred": [
   {
    "source": "askfred",
@@ -2713,6 +2713,109 @@
      "age": "Y14",
      "rating_limit": "Open",
      "start": "2027-02-21T15:00"
+    }
+   ],
+   "tags": [],
+   "tier": "regional",
+   "hl": true
+  },
+  {
+   "source": "askfred",
+   "id": "7237d372-4a5d-4f00-8df3-fe6c98ca72e6",
+   "name": "UGA Open 2027",
+   "address": "Mathis Dr, Gainesville, GA 30504 US",
+   "venue": "Gainesville, GA",
+   "start": "2027-03-13",
+   "end": "2027-03-14",
+   "distance": 487,
+   "url": "https://www.askfred.net/tournaments/7237d372-4a5d-4f00-8df3-fe6c98ca72e6",
+   "register_url": "https://www.askfred.net/tournaments/7237d372-4a5d-4f00-8df3-fe6c98ca72e6/preregister",
+   "whos_coming_url": "https://www.askfred.net/tournaments/7237d372-4a5d-4f00-8df3-fe6c98ca72e6/preregistrations",
+   "registration_open": true,
+   "prereg_close": "2027-03-10",
+   "venue_name": "Hugh Mills Fitness Center",
+   "events": [
+    {
+     "name": "Mixed Foil",
+     "when": "Mar 13 8:15AM",
+     "estimate": "",
+     "weapon": "foil",
+     "gender": "mixed",
+     "age": "None",
+     "rating_limit": "Open",
+     "start": "2027-03-13T08:15"
+    },
+    {
+     "name": "Mixed Saber",
+     "when": "Mar 13 9:15AM",
+     "estimate": "",
+     "weapon": "saber",
+     "gender": "mixed",
+     "age": "None",
+     "rating_limit": "Open",
+     "start": "2027-03-13T09:15"
+    },
+    {
+     "name": "D & Under (Div 3) Mixed Foil",
+     "when": "Mar 13 12:45PM",
+     "estimate": "",
+     "weapon": "foil",
+     "gender": "mixed",
+     "age": "None",
+     "rating_limit": "Div3",
+     "start": "2027-03-13T12:45"
+    },
+    {
+     "name": "D & Under (Div 3) Mixed Saber",
+     "when": "Mar 13 2:00PM",
+     "estimate": "",
+     "weapon": "saber",
+     "gender": "mixed",
+     "age": "None",
+     "rating_limit": "Div3",
+     "start": "2027-03-13T14:00"
+    },
+    {
+     "name": "Mixed Epee",
+     "when": "Mar 14 8:15AM",
+     "estimate": "",
+     "weapon": "epee",
+     "gender": "mixed",
+     "age": "None",
+     "rating_limit": "Open",
+     "start": "2027-03-14T08:15"
+    },
+    {
+     "name": "D & Under (Div 3) Mixed Epee",
+     "when": "Mar 14 12:45PM",
+     "estimate": "",
+     "weapon": "epee",
+     "gender": "mixed",
+     "age": "None",
+     "rating_limit": "Div3",
+     "start": "2027-03-14T12:45"
+    }
+   ],
+   "eligible": [
+    {
+     "name": "Mixed Saber",
+     "when": "Mar 13 9:15AM",
+     "estimate": "",
+     "weapon": "saber",
+     "gender": "mixed",
+     "age": "None",
+     "rating_limit": "Open",
+     "start": "2027-03-13T09:15"
+    },
+    {
+     "name": "D & Under (Div 3) Mixed Saber",
+     "when": "Mar 13 2:00PM",
+     "estimate": "",
+     "weapon": "saber",
+     "gender": "mixed",
+     "age": "None",
+     "rating_limit": "Div3",
+     "start": "2027-03-13T14:00"
     }
    ],
    "tags": [],
