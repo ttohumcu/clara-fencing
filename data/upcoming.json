@@ -1,49 +1,6 @@
 {
- "generated": "2026-12-14T09:59:28.899255+00:00",
+ "generated": "2026-12-15T07:37:21.603802+00:00",
  "askfred": [
-  {
-   "source": "askfred",
-   "id": "6e772de8-2e24-44c4-b6c1-999897a8f017",
-   "name": "Santa Fe Winter Wake-up",
-   "address": "15400 Peggy Rd, Alachua, FL 32615 US",
-   "venue": "Alachua, FL",
-   "start": "2026-12-14",
-   "end": "2026-12-14",
-   "distance": 169,
-   "url": "https://www.askfred.net/tournaments/6e772de8-2e24-44c4-b6c1-999897a8f017",
-   "register_url": "https://www.askfred.net/tournaments/6e772de8-2e24-44c4-b6c1-999897a8f017/preregister",
-   "whos_coming_url": "https://www.askfred.net/tournaments/6e772de8-2e24-44c4-b6c1-999897a8f017/preregistrations",
-   "registration_open": true,
-   "prereg_close": "2026-12-14",
-   "venue_name": "Legacy Park Multipurpose Center",
-   "events": [
-    {
-     "name": "Unrated Senior Mixed Saber",
-     "when": "Dec 14 6:15PM",
-     "estimate": "",
-     "weapon": "saber",
-     "gender": "mixed",
-     "age": "Senior",
-     "rating_limit": "Unrated",
-     "start": "2026-12-14T18:15"
-    }
-   ],
-   "eligible": [
-    {
-     "name": "Unrated Senior Mixed Saber",
-     "when": "Dec 14 6:15PM",
-     "estimate": "",
-     "weapon": "saber",
-     "gender": "mixed",
-     "age": "Senior",
-     "rating_limit": "Unrated",
-     "start": "2026-12-14T18:15"
-    }
-   ],
-   "tags": [],
-   "tier": "regional",
-   "hl": true
-  },
   {
    "source": "askfred",
    "id": "58658855-c1ee-4bbe-b9a5-951a060790ce",
@@ -2146,6 +2103,129 @@
   },
   {
    "source": "askfred",
+   "id": "b9e7f21a-5b03-4fd3-baf1-6949bc0f60f4",
+   "name": "Super Villain Showdown",
+   "address": "360 N State Rd 434, Altamonte Springs, FL 32714 US",
+   "venue": "Altamonte Springs, FL",
+   "start": "2027-02-27",
+   "end": "2027-02-28",
+   "distance": 115,
+   "url": "https://www.askfred.net/tournaments/b9e7f21a-5b03-4fd3-baf1-6949bc0f60f4",
+   "register_url": "https://www.askfred.net/tournaments/b9e7f21a-5b03-4fd3-baf1-6949bc0f60f4/preregister",
+   "whos_coming_url": "https://www.askfred.net/tournaments/b9e7f21a-5b03-4fd3-baf1-6949bc0f60f4/preregistrations",
+   "registration_open": true,
+   "prereg_close": "2027-02-26",
+   "venue_name": "Stoccata Fencing Academy",
+   "events": [
+    {
+     "name": "Senior Mixed Epee",
+     "when": "Feb 27 9:00AM",
+     "estimate": "",
+     "weapon": "epee",
+     "gender": "mixed",
+     "age": "Senior",
+     "rating_limit": "Open",
+     "start": "2027-02-27T09:00"
+    },
+    {
+     "name": "Unrated Senior Mixed Epee",
+     "when": "Feb 27 12:00PM",
+     "estimate": "",
+     "weapon": "epee",
+     "gender": "mixed",
+     "age": "Senior",
+     "rating_limit": "Unrated",
+     "start": "2027-02-27T12:00"
+    },
+    {
+     "name": "Unrated Y14 Mixed Saber",
+     "when": "Feb 27 12:00PM",
+     "estimate": "",
+     "weapon": "saber",
+     "gender": "mixed",
+     "age": "Y14",
+     "rating_limit": "Unrated",
+     "start": "2027-02-27T12:00"
+    },
+    {
+     "name": "Senior Mixed Saber",
+     "when": "Feb 27 2:30PM",
+     "estimate": "",
+     "weapon": "saber",
+     "gender": "mixed",
+     "age": "Senior",
+     "rating_limit": "Open",
+     "start": "2027-02-27T14:30"
+    },
+    {
+     "name": "Unrated Senior Mixed Foil",
+     "when": "Feb 28 9:00AM",
+     "estimate": "",
+     "weapon": "foil",
+     "gender": "mixed",
+     "age": "Senior",
+     "rating_limit": "Unrated",
+     "start": "2027-02-28T09:00"
+    },
+    {
+     "name": "Y10 Mixed Foil",
+     "when": "Feb 28 9:00AM",
+     "estimate": "",
+     "weapon": "foil",
+     "gender": "mixed",
+     "age": "Y10",
+     "rating_limit": "Open",
+     "start": "2027-02-28T09:00"
+    },
+    {
+     "name": "Y12 Mixed Foil",
+     "when": "Feb 28 11:30AM",
+     "estimate": "",
+     "weapon": "foil",
+     "gender": "mixed",
+     "age": "Y12",
+     "rating_limit": "Open",
+     "start": "2027-02-28T11:30"
+    },
+    {
+     "name": "Senior Mixed Foil",
+     "when": "Feb 28 2:30PM",
+     "estimate": "",
+     "weapon": "foil",
+     "gender": "mixed",
+     "age": "Senior",
+     "rating_limit": "Open",
+     "start": "2027-02-28T14:30"
+    }
+   ],
+   "eligible": [
+    {
+     "name": "Unrated Y14 Mixed Saber",
+     "when": "Feb 27 12:00PM",
+     "estimate": "",
+     "weapon": "saber",
+     "gender": "mixed",
+     "age": "Y14",
+     "rating_limit": "Unrated",
+     "start": "2027-02-27T12:00"
+    },
+    {
+     "name": "Senior Mixed Saber",
+     "when": "Feb 27 2:30PM",
+     "estimate": "",
+     "weapon": "saber",
+     "gender": "mixed",
+     "age": "Senior",
+     "rating_limit": "Open",
+     "start": "2027-02-27T14:30"
+    }
+   ],
+   "tags": [],
+   "tier": "regional",
+   "hl": true
+  },
+  {
+   "source": "askfred",
    "id": "7237d372-4a5d-4f00-8df3-fe6c98ca72e6",
    "name": "UGA Open 2027",
    "address": "Mathis Dr, Gainesville, GA 30504 US",
@@ -2485,6 +2565,129 @@
   },
   {
    "source": "askfred",
+   "id": "061bacb1-3816-4c14-8e9f-33ea50eb30d2",
+   "name": "Crazy Sox Challenge",
+   "address": "360 N State Rd 434, Altamonte Springs, FL 32714 US",
+   "venue": "Altamonte Springs, FL",
+   "start": "2027-04-03",
+   "end": "2027-04-04",
+   "distance": 115,
+   "url": "https://www.askfred.net/tournaments/061bacb1-3816-4c14-8e9f-33ea50eb30d2",
+   "register_url": "",
+   "whos_coming_url": "https://www.askfred.net/tournaments/061bacb1-3816-4c14-8e9f-33ea50eb30d2/preregistrations",
+   "registration_open": false,
+   "prereg_close": "2027-04-04",
+   "venue_name": "Stoccata Fencing Academy",
+   "events": [
+    {
+     "name": "Senior Mixed Epee",
+     "when": "Apr 3 9:00AM",
+     "estimate": "",
+     "weapon": "epee",
+     "gender": "mixed",
+     "age": "Senior",
+     "rating_limit": "Open",
+     "start": "2027-04-03T09:00"
+    },
+    {
+     "name": "Unrated Senior Mixed Epee",
+     "when": "Apr 3 12:00PM",
+     "estimate": "",
+     "weapon": "epee",
+     "gender": "mixed",
+     "age": "Senior",
+     "rating_limit": "Unrated",
+     "start": "2027-04-03T12:00"
+    },
+    {
+     "name": "Unrated Y14 Mixed Saber",
+     "when": "Apr 3 12:00PM",
+     "estimate": "",
+     "weapon": "saber",
+     "gender": "mixed",
+     "age": "Y14",
+     "rating_limit": "Unrated",
+     "start": "2027-04-03T12:00"
+    },
+    {
+     "name": "Senior Mixed Saber",
+     "when": "Apr 3 2:30PM",
+     "estimate": "",
+     "weapon": "saber",
+     "gender": "mixed",
+     "age": "Senior",
+     "rating_limit": "Open",
+     "start": "2027-04-03T14:30"
+    },
+    {
+     "name": "Y10 Mixed Foil",
+     "when": "Apr 4 9:00AM",
+     "estimate": "",
+     "weapon": "foil",
+     "gender": "mixed",
+     "age": "Y10",
+     "rating_limit": "Open",
+     "start": "2027-04-04T09:00"
+    },
+    {
+     "name": "Unrated Senior Mixed Foil",
+     "when": "Apr 4 9:00AM",
+     "estimate": "",
+     "weapon": "foil",
+     "gender": "mixed",
+     "age": "Senior",
+     "rating_limit": "Unrated",
+     "start": "2027-04-04T09:00"
+    },
+    {
+     "name": "Y12 Mixed Foil",
+     "when": "Apr 4 11:30AM",
+     "estimate": "",
+     "weapon": "foil",
+     "gender": "mixed",
+     "age": "Y12",
+     "rating_limit": "Open",
+     "start": "2027-04-04T11:30"
+    },
+    {
+     "name": "Senior Mixed Foil",
+     "when": "Apr 4 2:30PM",
+     "estimate": "",
+     "weapon": "foil",
+     "gender": "mixed",
+     "age": "Senior",
+     "rating_limit": "Open",
+     "start": "2027-04-04T14:30"
+    }
+   ],
+   "eligible": [
+    {
+     "name": "Unrated Y14 Mixed Saber",
+     "when": "Apr 3 12:00PM",
+     "estimate": "",
+     "weapon": "saber",
+     "gender": "mixed",
+     "age": "Y14",
+     "rating_limit": "Unrated",
+     "start": "2027-04-03T12:00"
+    },
+    {
+     "name": "Senior Mixed Saber",
+     "when": "Apr 3 2:30PM",
+     "estimate": "",
+     "weapon": "saber",
+     "gender": "mixed",
+     "age": "Senior",
+     "rating_limit": "Open",
+     "start": "2027-04-03T14:30"
+    }
+   ],
+   "tags": [],
+   "tier": "regional",
+   "hl": true
+  },
+  {
+   "source": "askfred",
    "id": "a84429e4-4004-4619-beb3-fa6832a71f7a",
    "name": "Spring Fling",
    "address": "464b Greene St, Augusta, GA 30901 US",
@@ -2766,6 +2969,129 @@
      "age": "Senior",
      "rating_limit": "EUnder",
      "start": "2027-05-02T15:00"
+    }
+   ],
+   "tags": [],
+   "tier": "regional",
+   "hl": true
+  },
+  {
+   "source": "askfred",
+   "id": "3deb5eff-a772-4f5f-a541-22aec4965585",
+   "name": "Season Finale",
+   "address": "360 N State Rd 434, Altamonte Springs, FL 32714 US",
+   "venue": "Altamonte Springs, FL",
+   "start": "2027-05-08",
+   "end": "2027-05-09",
+   "distance": 115,
+   "url": "https://www.askfred.net/tournaments/3deb5eff-a772-4f5f-a541-22aec4965585",
+   "register_url": "https://www.askfred.net/tournaments/3deb5eff-a772-4f5f-a541-22aec4965585/preregister",
+   "whos_coming_url": "https://www.askfred.net/tournaments/3deb5eff-a772-4f5f-a541-22aec4965585/preregistrations",
+   "registration_open": true,
+   "prereg_close": "2027-05-07",
+   "venue_name": "Stoccata Fencing Academy",
+   "events": [
+    {
+     "name": "Senior Mixed Epee",
+     "when": "May 8 9:00AM",
+     "estimate": "",
+     "weapon": "epee",
+     "gender": "mixed",
+     "age": "Senior",
+     "rating_limit": "Open",
+     "start": "2027-05-08T09:00"
+    },
+    {
+     "name": "Unrated Y14 Mixed Saber",
+     "when": "May 8 12:00PM",
+     "estimate": "",
+     "weapon": "saber",
+     "gender": "mixed",
+     "age": "Y14",
+     "rating_limit": "Unrated",
+     "start": "2027-05-08T12:00"
+    },
+    {
+     "name": "Unrated Senior Mixed Epee",
+     "when": "May 8 12:00PM",
+     "estimate": "",
+     "weapon": "epee",
+     "gender": "mixed",
+     "age": "Senior",
+     "rating_limit": "Unrated",
+     "start": "2027-05-08T12:00"
+    },
+    {
+     "name": "Senior Mixed Saber",
+     "when": "May 8 2:30PM",
+     "estimate": "",
+     "weapon": "saber",
+     "gender": "mixed",
+     "age": "Senior",
+     "rating_limit": "Open",
+     "start": "2027-05-08T14:30"
+    },
+    {
+     "name": "Y10 Mixed Foil",
+     "when": "May 9 9:00AM",
+     "estimate": "",
+     "weapon": "foil",
+     "gender": "mixed",
+     "age": "Y10",
+     "rating_limit": "Open",
+     "start": "2027-05-09T09:00"
+    },
+    {
+     "name": "Unrated Senior Mixed Foil",
+     "when": "May 9 9:00AM",
+     "estimate": "",
+     "weapon": "foil",
+     "gender": "mixed",
+     "age": "Senior",
+     "rating_limit": "Unrated",
+     "start": "2027-05-09T09:00"
+    },
+    {
+     "name": "Y12 Mixed Foil",
+     "when": "May 9 11:30AM",
+     "estimate": "",
+     "weapon": "foil",
+     "gender": "mixed",
+     "age": "Y12",
+     "rating_limit": "Open",
+     "start": "2027-05-09T11:30"
+    },
+    {
+     "name": "Senior Mixed Foil",
+     "when": "May 9 2:30PM",
+     "estimate": "",
+     "weapon": "foil",
+     "gender": "mixed",
+     "age": "Senior",
+     "rating_limit": "Open",
+     "start": "2027-05-09T14:30"
+    }
+   ],
+   "eligible": [
+    {
+     "name": "Unrated Y14 Mixed Saber",
+     "when": "May 8 12:00PM",
+     "estimate": "",
+     "weapon": "saber",
+     "gender": "mixed",
+     "age": "Y14",
+     "rating_limit": "Unrated",
+     "start": "2027-05-08T12:00"
+    },
+    {
+     "name": "Senior Mixed Saber",
+     "when": "May 8 2:30PM",
+     "estimate": "",
+     "weapon": "saber",
+     "gender": "mixed",
+     "age": "Senior",
+     "rating_limit": "Open",
+     "start": "2027-05-08T14:30"
     }
    ],
    "tags": [],
