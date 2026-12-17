@@ -2695,9 +2695,9 @@
   "end": "2026-12-19",
   "distance": 498,
   "url": "https://www.askfred.net/tournaments/5a554c9b-d1c6-4eff-901e-05ba728253b9",
-  "register_url": "https://www.askfred.net/tournaments/5a554c9b-d1c6-4eff-901e-05ba728253b9/preregister",
+  "register_url": "",
   "whos_coming_url": "https://www.askfred.net/tournaments/5a554c9b-d1c6-4eff-901e-05ba728253b9/preregistrations",
-  "registration_open": true,
+  "registration_open": false,
   "prereg_close": "2026-12-16",
   "venue_name": "Italian American Bocce Club",
   "events": [
