@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T01:29:28.175076+00:00",
+ "generated": "2026-12-18T16:13:34.874363+00:00",
  "askfred": [
   {
    "source": "askfred",
@@ -157,7 +157,7 @@
    "register_url": "https://www.askfred.net/tournaments/6e3cfc58-83eb-4e19-ac22-77defadd1755/preregister",
    "whos_coming_url": "https://www.askfred.net/tournaments/6e3cfc58-83eb-4e19-ac22-77defadd1755/preregistrations",
    "registration_open": true,
-   "prereg_close": "2026-12-17",
+   "prereg_close": "2026-12-18",
    "venue_name": "Italian American Bocce Club",
    "events": [
     {
@@ -2022,6 +2022,109 @@
      "age": "Senior",
      "rating_limit": "Div2",
      "start": "2027-02-21T13:00"
+    }
+   ],
+   "tags": [],
+   "tier": "regional",
+   "hl": true
+  },
+  {
+   "source": "askfred",
+   "id": "296c5526-07c4-4615-a9d0-4acbbc9c8e91",
+   "name": "17th Annual Yellow Jacket Open",
+   "address": "750 Ferst Dr, Atlanta, GA 30318, Atlanta, GA 30332 USA",
+   "venue": "Atlanta, GA 30332 USA",
+   "start": "2027-02-20",
+   "end": "2027-02-21",
+   "distance": 456,
+   "url": "https://www.askfred.net/tournaments/296c5526-07c4-4615-a9d0-4acbbc9c8e91",
+   "register_url": "https://www.askfred.net/tournaments/296c5526-07c4-4615-a9d0-4acbbc9c8e91/preregister",
+   "whos_coming_url": "https://www.askfred.net/tournaments/296c5526-07c4-4615-a9d0-4acbbc9c8e91/preregistrations",
+   "registration_open": true,
+   "prereg_close": "2027-02-18",
+   "venue_name": "Georgia Tech Campus Recreation Center: Atlanta, GA",
+   "events": [
+    {
+     "name": "Senior Mixed Foil",
+     "when": "Feb 20 9:00AM",
+     "estimate": "",
+     "weapon": "foil",
+     "gender": "mixed",
+     "age": "Senior",
+     "rating_limit": "Open",
+     "start": "2027-02-20T09:00"
+    },
+    {
+     "name": "Senior Mixed Saber",
+     "when": "Feb 20 12:30PM",
+     "estimate": "",
+     "weapon": "saber",
+     "gender": "mixed",
+     "age": "Senior",
+     "rating_limit": "Open",
+     "start": "2027-02-20T12:30"
+    },
+    {
+     "name": "D & Under (Div 3) Senior Mixed Foil",
+     "when": "Feb 20 3:00PM",
+     "estimate": "",
+     "weapon": "foil",
+     "gender": "mixed",
+     "age": "Senior",
+     "rating_limit": "Div3",
+     "start": "2027-02-20T15:00"
+    },
+    {
+     "name": "D & Under (Div 3) Senior Mixed Saber",
+     "when": "Feb 20 4:30PM",
+     "estimate": "",
+     "weapon": "saber",
+     "gender": "mixed",
+     "age": "Senior",
+     "rating_limit": "Div3",
+     "start": "2027-02-20T16:30"
+    },
+    {
+     "name": "Senior Mixed Epee",
+     "when": "Feb 21 9:00AM",
+     "estimate": "",
+     "weapon": "epee",
+     "gender": "mixed",
+     "age": "Senior",
+     "rating_limit": "Open",
+     "start": "2027-02-21T09:00"
+    },
+    {
+     "name": "D & Under (Div 3) Senior Mixed Epee",
+     "when": "Feb 21 3:00PM",
+     "estimate": "",
+     "weapon": "epee",
+     "gender": "mixed",
+     "age": "Senior",
+     "rating_limit": "Div3",
+     "start": "2027-02-21T15:00"
+    }
+   ],
+   "eligible": [
+    {
+     "name": "Senior Mixed Saber",
+     "when": "Feb 20 12:30PM",
+     "estimate": "",
+     "weapon": "saber",
+     "gender": "mixed",
+     "age": "Senior",
+     "rating_limit": "Open",
+     "start": "2027-02-20T12:30"
+    },
+    {
+     "name": "D & Under (Div 3) Senior Mixed Saber",
+     "when": "Feb 20 4:30PM",
+     "estimate": "",
+     "weapon": "saber",
+     "gender": "mixed",
+     "age": "Senior",
+     "rating_limit": "Div3",
+     "start": "2027-02-20T16:30"
     }
    ],
    "tags": [],
