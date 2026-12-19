@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T01:16:51.300031+00:00",
+ "generated": "2026-12-19T15:27:19.460524+00:00",
  "askfred": [
   {
    "source": "askfred",
@@ -11,9 +11,9 @@
    "end": "2026-12-20",
    "distance": 109,
    "url": "https://www.askfred.net/tournaments/58658855-c1ee-4bbe-b9a5-951a060790ce",
-   "register_url": "https://www.askfred.net/tournaments/58658855-c1ee-4bbe-b9a5-951a060790ce/preregister",
+   "register_url": "",
    "whos_coming_url": "https://www.askfred.net/tournaments/58658855-c1ee-4bbe-b9a5-951a060790ce/preregistrations",
-   "registration_open": true,
+   "registration_open": false,
    "prereg_close": "2026-12-18",
    "venue_name": "SWORD MASTERS CLUB, ORLANDO",
    "events": [
@@ -154,9 +154,9 @@
    "end": "2026-12-19",
    "distance": 498,
    "url": "https://www.askfred.net/tournaments/6e3cfc58-83eb-4e19-ac22-77defadd1755",
-   "register_url": "https://www.askfred.net/tournaments/6e3cfc58-83eb-4e19-ac22-77defadd1755/preregister",
+   "register_url": "",
    "whos_coming_url": "https://www.askfred.net/tournaments/6e3cfc58-83eb-4e19-ac22-77defadd1755/preregistrations",
-   "registration_open": true,
+   "registration_open": false,
    "prereg_close": "2026-12-18",
    "venue_name": "Italian American Bocce Club",
    "events": [
