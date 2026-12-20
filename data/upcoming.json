@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T00:56:16.908452+00:00",
+ "generated": "2026-12-20T15:40:41.334399+00:00",
  "askfred": [
   {
    "source": "askfred",
@@ -143,79 +143,6 @@
    "tags": [],
    "tier": "regional",
    "hl": true
-  },
-  {
-   "source": "askfred",
-   "id": "6e3cfc58-83eb-4e19-ac22-77defadd1755",
-   "name": "LA Div: Rodolph Memorial 3 weapon Open w/ U rated epee",
-   "address": "2340 Severn Ave, Metairie, LA 70001 US",
-   "venue": "Metairie, LA",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "distance": 498,
-   "url": "https://www.askfred.net/tournaments/6e3cfc58-83eb-4e19-ac22-77defadd1755",
-   "register_url": "",
-   "whos_coming_url": "https://www.askfred.net/tournaments/6e3cfc58-83eb-4e19-ac22-77defadd1755/preregistrations",
-   "registration_open": false,
-   "prereg_close": "2026-12-18",
-   "venue_name": "Italian American Bocce Club",
-   "events": [
-    {
-     "name": "Senior Mixed Saber",
-     "when": "Dec 19 9:00AM",
-     "estimate": "E1",
-     "weapon": "saber",
-     "gender": "mixed",
-     "age": "Senior",
-     "rating_limit": "Open",
-     "start": "2026-12-19T09:00"
-    },
-    {
-     "name": "Senior Mixed Foil",
-     "when": "Dec 19 9:45AM",
-     "estimate": "E1",
-     "weapon": "foil",
-     "gender": "mixed",
-     "age": "Senior",
-     "rating_limit": "Open",
-     "start": "2026-12-19T09:45"
-    },
-    {
-     "name": "Senior Mixed Epee",
-     "when": "Dec 19 11:45AM",
-     "estimate": "E1",
-     "weapon": "epee",
-     "gender": "mixed",
-     "age": "Senior",
-     "rating_limit": "Open",
-     "start": "2026-12-19T11:45"
-    },
-    {
-     "name": "Unrated Senior Mixed Epee",
-     "when": "Dec 19 1:15PM",
-     "estimate": "E1",
-     "weapon": "epee",
-     "gender": "mixed",
-     "age": "Senior",
-     "rating_limit": "Unrated",
-     "start": "2026-12-19T13:15"
-    }
-   ],
-   "eligible": [
-    {
-     "name": "Senior Mixed Saber",
-     "when": "Dec 19 9:00AM",
-     "estimate": "E1",
-     "weapon": "saber",
-     "gender": "mixed",
-     "age": "Senior",
-     "rating_limit": "Open",
-     "start": "2026-12-19T09:00"
-    }
-   ],
-   "tags": [],
-   "tier": "regional",
-   "hl": false
   },
   {
    "source": "askfred",
