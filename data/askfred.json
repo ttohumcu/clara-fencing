@@ -2696,7 +2696,7 @@
    {
     "name": "Senior Mixed Saber",
     "when": "Dec 19 9:00AM",
-    "estimate": "",
+    "estimate": "E1",
     "weapon": "saber",
     "gender": "mixed",
     "age": "Senior",
@@ -2706,7 +2706,7 @@
    {
     "name": "Senior Mixed Foil",
     "when": "Dec 19 9:45AM",
-    "estimate": "",
+    "estimate": "E1",
     "weapon": "foil",
     "gender": "mixed",
     "age": "Senior",
@@ -2716,7 +2716,7 @@
    {
     "name": "Senior Mixed Epee",
     "when": "Dec 19 11:45AM",
-    "estimate": "",
+    "estimate": "E1",
     "weapon": "epee",
     "gender": "mixed",
     "age": "Senior",
@@ -2726,7 +2726,7 @@
    {
     "name": "Unrated Senior Mixed Epee",
     "when": "Dec 19 1:15PM",
-    "estimate": "",
+    "estimate": "E1",
     "weapon": "epee",
     "gender": "mixed",
     "age": "Senior",

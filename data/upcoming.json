@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T19:52:10.166632+00:00",
+ "generated": "2026-12-20T00:56:16.908452+00:00",
  "askfred": [
   {
    "source": "askfred",
@@ -163,7 +163,7 @@
     {
      "name": "Senior Mixed Saber",
      "when": "Dec 19 9:00AM",
-     "estimate": "",
+     "estimate": "E1",
      "weapon": "saber",
      "gender": "mixed",
      "age": "Senior",
@@ -173,7 +173,7 @@
     {
      "name": "Senior Mixed Foil",
      "when": "Dec 19 9:45AM",
-     "estimate": "",
+     "estimate": "E1",
      "weapon": "foil",
      "gender": "mixed",
      "age": "Senior",
@@ -183,7 +183,7 @@
     {
      "name": "Senior Mixed Epee",
      "when": "Dec 19 11:45AM",
-     "estimate": "",
+     "estimate": "E1",
      "weapon": "epee",
      "gender": "mixed",
      "age": "Senior",
@@ -193,7 +193,7 @@
     {
      "name": "Unrated Senior Mixed Epee",
      "when": "Dec 19 1:15PM",
-     "estimate": "",
+     "estimate": "E1",
      "weapon": "epee",
      "gender": "mixed",
      "age": "Senior",
@@ -205,7 +205,7 @@
     {
      "name": "Senior Mixed Saber",
      "when": "Dec 19 9:00AM",
-     "estimate": "",
+     "estimate": "E1",
      "weapon": "saber",
      "gender": "mixed",
      "age": "Senior",
