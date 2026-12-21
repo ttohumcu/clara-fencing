@@ -2694,6 +2694,16 @@
   "venue_name": "Italian American Bocce Club",
   "events": [
    {
+    "name": "Mixed Foil",
+    "when": "",
+    "estimate": "",
+    "weapon": "foil",
+    "gender": "mixed",
+    "age": "None",
+    "rating_limit": "Open",
+    "start": ""
+   },
+   {
     "name": "Senior Mixed Saber",
     "when": "Dec 19 9:00AM",
     "estimate": "E1",
