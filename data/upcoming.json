@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T02:20:23.499603+00:00",
+ "generated": "2026-12-26T16:18:37.855036+00:00",
  "askfred": [
   {
    "source": "askfred",
@@ -11,9 +11,9 @@
    "end": "2026-12-30",
    "distance": 212,
    "url": "https://www.askfred.net/tournaments/205de112-826e-4d63-8f29-a0cf2e931c54",
-   "register_url": "https://www.askfred.net/tournaments/205de112-826e-4d63-8f29-a0cf2e931c54/preregister",
+   "register_url": "",
    "whos_coming_url": "https://www.askfred.net/tournaments/205de112-826e-4d63-8f29-a0cf2e931c54/preregistrations",
-   "registration_open": true,
+   "registration_open": false,
    "prereg_close": "2026-12-25",
    "venue_name": "Jacksonville Fencing Club",
    "events": [
