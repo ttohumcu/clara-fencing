@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T20:11:16.145096+00:00",
+ "generated": "2026-12-27T01:29:39.386674+00:00",
  "askfred": [
   {
    "source": "askfred",
@@ -582,7 +582,7 @@
   {
    "source": "askfred",
    "id": "3041587e-cabc-4c31-a054-6a9fefd56f20",
-   "name": "Battle At The Beach 5",
+   "name": "Battle At The Beach 5 ROC/RJCC/RYC/RPC/Y8",
    "address": "13601 Normandy Boulevard, Jacksonville, Florida 32221 US",
    "venue": "Jacksonville, Florida",
    "start": "2027-01-29",
@@ -1149,9 +1149,9 @@
     }
    ],
    "tags": [
-    "RYC",
     "ROC",
     "RJCC",
+    "RYC",
     "RPC"
    ],
    "tier": "regional",
