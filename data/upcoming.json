@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T02:41:26.523650+00:00",
+ "generated": "2026-12-30T17:39:41.044162+00:00",
  "askfred": [
   {
    "source": "askfred",
@@ -1927,6 +1927,79 @@
      "weapon": "saber",
      "gender": "mixed",
      "age": "Y14",
+     "rating_limit": "Open",
+     "start": "2027-02-21T15:00"
+    }
+   ],
+   "tags": [],
+   "tier": "regional",
+   "hl": true
+  },
+  {
+   "source": "askfred",
+   "id": "ded749b8-8969-4027-8f8f-5339e059469c",
+   "name": "Valentin Nikolov Memorial Tournament",
+   "address": "1422 San Marco Blvd, Jacksonville, FL 32207 US",
+   "venue": "Jacksonville, FL",
+   "start": "2027-02-21",
+   "end": "2027-02-21",
+   "distance": 212,
+   "url": "https://www.askfred.net/tournaments/ded749b8-8969-4027-8f8f-5339e059469c",
+   "register_url": "https://www.askfred.net/tournaments/ded749b8-8969-4027-8f8f-5339e059469c/preregister",
+   "whos_coming_url": "https://www.askfred.net/tournaments/ded749b8-8969-4027-8f8f-5339e059469c/preregistrations",
+   "registration_open": true,
+   "prereg_close": "2027-02-19",
+   "venue_name": "Jacksonville Fencing Club",
+   "events": [
+    {
+     "name": "Senior Mixed Epee",
+     "when": "Feb 21 9:00AM",
+     "estimate": "",
+     "weapon": "epee",
+     "gender": "mixed",
+     "age": "Senior",
+     "rating_limit": "Open",
+     "start": "2027-02-21T09:00"
+    },
+    {
+     "name": "Y12 Mixed Saber",
+     "when": "Feb 21 12:00PM",
+     "estimate": "",
+     "weapon": "saber",
+     "gender": "mixed",
+     "age": "Y12",
+     "rating_limit": "Open",
+     "start": "2027-02-21T12:00"
+    },
+    {
+     "name": "Senior Mixed Foil",
+     "when": "Feb 21 12:00PM",
+     "estimate": "",
+     "weapon": "foil",
+     "gender": "mixed",
+     "age": "Senior",
+     "rating_limit": "Open",
+     "start": "2027-02-21T12:00"
+    },
+    {
+     "name": "Senior Mixed Saber",
+     "when": "Feb 21 3:00PM",
+     "estimate": "",
+     "weapon": "saber",
+     "gender": "mixed",
+     "age": "Senior",
+     "rating_limit": "Open",
+     "start": "2027-02-21T15:00"
+    }
+   ],
+   "eligible": [
+    {
+     "name": "Senior Mixed Saber",
+     "when": "Feb 21 3:00PM",
+     "estimate": "",
+     "weapon": "saber",
+     "gender": "mixed",
+     "age": "Senior",
      "rating_limit": "Open",
      "start": "2027-02-21T15:00"
     }
