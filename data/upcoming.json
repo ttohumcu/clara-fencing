@@ -1,49 +1,6 @@
 {
- "generated": "2026-12-31T02:41:35.213046+00:00",
+ "generated": "2026-12-31T17:52:20.215118+00:00",
  "askfred": [
-  {
-   "source": "askfred",
-   "id": "205de112-826e-4d63-8f29-a0cf2e931c54",
-   "name": "Jacksonville Sabre Winter Fencing Camp",
-   "address": "1422 San Marco Blvd, Jacksonville, FL 32207 US",
-   "venue": "Jacksonville, FL",
-   "start": "2026-12-27",
-   "end": "2026-12-30",
-   "distance": 212,
-   "url": "https://www.askfred.net/tournaments/205de112-826e-4d63-8f29-a0cf2e931c54",
-   "register_url": "",
-   "whos_coming_url": "https://www.askfred.net/tournaments/205de112-826e-4d63-8f29-a0cf2e931c54/preregistrations",
-   "registration_open": false,
-   "prereg_close": "2026-12-25",
-   "venue_name": "Jacksonville Fencing Club",
-   "events": [
-    {
-     "name": "Mixed Saber",
-     "when": "Dec 27 9:00AM",
-     "estimate": "",
-     "weapon": "saber",
-     "gender": "mixed",
-     "age": "None",
-     "rating_limit": "Open",
-     "start": "2026-12-27T09:00"
-    }
-   ],
-   "eligible": [
-    {
-     "name": "Mixed Saber",
-     "when": "Dec 27 9:00AM",
-     "estimate": "",
-     "weapon": "saber",
-     "gender": "mixed",
-     "age": "None",
-     "rating_limit": "Open",
-     "start": "2026-12-27T09:00"
-    }
-   ],
-   "tags": [],
-   "tier": "regional",
-   "hl": true
-  },
   {
    "source": "askfred",
    "id": "e0612f5a-091b-4e89-b8d4-0e2f29da67bb",
