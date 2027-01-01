@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T18:10:10.728895+00:00",
+ "generated": "2027-01-01T22:19:03.860662+00:00",
  "askfred": [
   {
    "source": "askfred",
@@ -1894,79 +1894,6 @@
   },
   {
    "source": "askfred",
-   "id": "ded749b8-8969-4027-8f8f-5339e059469c",
-   "name": "Valentin Nikolov Memorial Tournament",
-   "address": "1422 San Marco Blvd, Jacksonville, FL 32207 US",
-   "venue": "Jacksonville, FL",
-   "start": "2027-02-21",
-   "end": "2027-02-21",
-   "distance": 212,
-   "url": "https://www.askfred.net/tournaments/ded749b8-8969-4027-8f8f-5339e059469c",
-   "register_url": "https://www.askfred.net/tournaments/ded749b8-8969-4027-8f8f-5339e059469c/preregister",
-   "whos_coming_url": "https://www.askfred.net/tournaments/ded749b8-8969-4027-8f8f-5339e059469c/preregistrations",
-   "registration_open": true,
-   "prereg_close": "2027-02-19",
-   "venue_name": "Jacksonville Fencing Club",
-   "events": [
-    {
-     "name": "Senior Mixed Epee",
-     "when": "Feb 21 9:00AM",
-     "estimate": "",
-     "weapon": "epee",
-     "gender": "mixed",
-     "age": "Senior",
-     "rating_limit": "Open",
-     "start": "2027-02-21T09:00"
-    },
-    {
-     "name": "Y12 Mixed Saber",
-     "when": "Feb 21 12:00PM",
-     "estimate": "",
-     "weapon": "saber",
-     "gender": "mixed",
-     "age": "Y12",
-     "rating_limit": "Open",
-     "start": "2027-02-21T12:00"
-    },
-    {
-     "name": "Senior Mixed Foil",
-     "when": "Feb 21 12:00PM",
-     "estimate": "",
-     "weapon": "foil",
-     "gender": "mixed",
-     "age": "Senior",
-     "rating_limit": "Open",
-     "start": "2027-02-21T12:00"
-    },
-    {
-     "name": "Senior Mixed Saber",
-     "when": "Feb 21 3:00PM",
-     "estimate": "",
-     "weapon": "saber",
-     "gender": "mixed",
-     "age": "Senior",
-     "rating_limit": "Open",
-     "start": "2027-02-21T15:00"
-    }
-   ],
-   "eligible": [
-    {
-     "name": "Senior Mixed Saber",
-     "when": "Feb 21 3:00PM",
-     "estimate": "",
-     "weapon": "saber",
-     "gender": "mixed",
-     "age": "Senior",
-     "rating_limit": "Open",
-     "start": "2027-02-21T15:00"
-    }
-   ],
-   "tags": [],
-   "tier": "regional",
-   "hl": true
-  },
-  {
-   "source": "askfred",
    "id": "b9e7f21a-5b03-4fd3-baf1-6949bc0f60f4",
    "name": "Super Villain Showdown",
    "address": "360 N State Rd 434, Altamonte Springs, FL 32714 US",
@@ -2082,6 +2009,79 @@
      "age": "Senior",
      "rating_limit": "Open",
      "start": "2027-02-27T14:30"
+    }
+   ],
+   "tags": [],
+   "tier": "regional",
+   "hl": true
+  },
+  {
+   "source": "askfred",
+   "id": "ee94b8ae-57c6-4968-9bbd-426d3565db4f",
+   "name": "Valentin Nikolov Memorial Tournament",
+   "address": "1422 San Marco Blvd, Jacksonville, FL 32207 US",
+   "venue": "Jacksonville, FL",
+   "start": "2027-02-28",
+   "end": "2027-02-28",
+   "distance": 212,
+   "url": "https://www.askfred.net/tournaments/ee94b8ae-57c6-4968-9bbd-426d3565db4f",
+   "register_url": "https://www.askfred.net/tournaments/ee94b8ae-57c6-4968-9bbd-426d3565db4f/preregister",
+   "whos_coming_url": "https://www.askfred.net/tournaments/ee94b8ae-57c6-4968-9bbd-426d3565db4f/preregistrations",
+   "registration_open": true,
+   "prereg_close": "2027-02-26",
+   "venue_name": "Jacksonville Fencing Club",
+   "events": [
+    {
+     "name": "Senior Mixed Epee",
+     "when": "Feb 28 9:00AM",
+     "estimate": "",
+     "weapon": "epee",
+     "gender": "mixed",
+     "age": "Senior",
+     "rating_limit": "Open",
+     "start": "2027-02-28T09:00"
+    },
+    {
+     "name": "Senior Mixed Foil",
+     "when": "Feb 28 12:00PM",
+     "estimate": "",
+     "weapon": "foil",
+     "gender": "mixed",
+     "age": "Senior",
+     "rating_limit": "Open",
+     "start": "2027-02-28T12:00"
+    },
+    {
+     "name": "Y12 Mixed Saber",
+     "when": "Feb 28 12:00PM",
+     "estimate": "",
+     "weapon": "saber",
+     "gender": "mixed",
+     "age": "Y12",
+     "rating_limit": "Open",
+     "start": "2027-02-28T12:00"
+    },
+    {
+     "name": "Senior Mixed Saber",
+     "when": "Feb 28 3:00PM",
+     "estimate": "",
+     "weapon": "saber",
+     "gender": "mixed",
+     "age": "Senior",
+     "rating_limit": "Open",
+     "start": "2027-02-28T15:00"
+    }
+   ],
+   "eligible": [
+    {
+     "name": "Senior Mixed Saber",
+     "when": "Feb 28 3:00PM",
+     "estimate": "",
+     "weapon": "saber",
+     "gender": "mixed",
+     "age": "Senior",
+     "rating_limit": "Open",
+     "start": "2027-02-28T15:00"
     }
    ],
    "tags": [],
